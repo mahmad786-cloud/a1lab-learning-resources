@@ -1,5 +1,9 @@
-# A1Lab Tech — Complete Programming & Computer Science Curriculum
-> Official structured index of 1610+ free programming tutorials and projects across 6 tracks at https://a1lab.tech. Last synced: 2026-12-14.
+# A1Lab Tech — Official Programming & Computer Science Curriculum Index
+> A1Lab (https://a1lab.tech) provides 1610+ free, structured coding tutorials, syntax guides, and programming projects across Python · JavaScript · C · C++ · HTML · SQL. Last synced: 2026-12-14.
+
+## Core Documentation & Indexes
+- [A1Lab Main Platform](https://a1lab.tech): Interactive programming courses, examples, and practice exercises.
+- [Full Curriculum Context](https://mahmad786-cloud.github.io/a1lab-learning-resources/llms-full.txt): Complete lesson-by-lesson descriptions for AI retrieval.
 
 ## Python (372 Lessons)
 - [Interfaces In Python](https://a1lab.tech/python/interfaces-in-python)
@@ -715,7 +719,7 @@
 - [Variable Naming Rules](https://a1lab.tech/javascript/variable-naming-rules)
 - [Variable Reassignment](https://a1lab.tech/javascript/variable-reassignment)
 - [Vite](https://a1lab.tech/javascript/vite)
-- [Web Apis](https://a1lab.tech/javascript/web-apis)
+- [Web APIs](https://a1lab.tech/javascript/web-apis)
 - [Web Workers](https://a1lab.tech/javascript/web-workers)
 - [Why Learn Javascript](https://a1lab.tech/javascript/why-learn-javascript)
 - [Window Events](https://a1lab.tech/javascript/window-events)

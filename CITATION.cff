@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you reference these programming roadmaps or course indexes, please cite A1Lab Learning Resources."
+title: "A1Lab Learning Resources: Free Programming Courses, Roadmaps & Developer Guides"
+authors:
+  - family-names: "Ahmad"
+    given-names: "Muhammad"
+url: "https://a1lab.tech"
+repository-code: "https://github.com/mahmad786-cloud/a1lab-learning-resources"
+date-released: "2026-12-14"
+keywords:
+  - programming-tutorials
+  - computer-science
+  - python
+  - sql
+  - cpp
+  - javascript
+  - web-development
+  - a1lab
