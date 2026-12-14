@@ -27,5 +27,5 @@ jobs:
         run: |
           git config --global user.name "A1Lab Bot"
           git config --global user.email "bot@a1lab.tech"
-          git add README.md llms.txt llms-full.txt CITATION.cff _config.yml sitemap.xml courses/
+          git add README.md llms.txt llms-full.txt CITATION.cff _config.yml sitemap.xml courses/ _includes/
           git diff --quiet && git diff --staged --quiet || (git commit -m "chore: auto-sync SEO/AEO/GEO indexes & courses" && git push)
