@@ -252,9 +252,7 @@ def build_all():
     for u, m in recent:
         recent_table += f"| **{slug_to_title(u)}** | [Open Tutorial →]({u}) | `{m or today}` |\n"
 
-    readme = f"""<meta name="google-site-verification" content="I873q6YVKPbmgKkXQG1ug4rdeE2LVQ706q5ihJm3LAg" />
-
-# A1Lab Learning Resources — Free Programming Courses, Roadmaps & Cheat Sheets
+    readme = f"""# A1Lab Learning Resources — Free Programming Courses, Roadmaps & Cheat Sheets
 
 <div align="center">
 
@@ -412,6 +410,11 @@ theme: jekyll-theme-cayman
 """
     with open("_config.yml", "w", encoding="utf-8") as f:
         f.write(jekyll_cfg)
+
+    # Inject Google Verification directly into Jekyll <head> section
+    os.makedirs("_includes", exist_ok=True)
+    with open("_includes/head-custom.html", "w", encoding="utf-8") as f:
+        f.write('<meta name="google-site-verification" content="I873q6YVKPbmgKkXQG1ug4rdeE2LVQ706q5ihJm3LAg" />\n')
 
     sm_lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
