@@ -183,7 +183,6 @@ def build_all():
     total_courses = len(sorted_keys)
     total_lessons = len(all_urls)
 
-    # 1. Generate SEO + AEO enriched Course Index files
     for key in sorted_keys:
         meta = get_meta(key)
         items = grouped[key]
@@ -205,7 +204,6 @@ def build_all():
         with open(f"courses/{key}-course-index.md", "w", encoding="utf-8") as f:
             f.write(c_md)
 
-    # 2. Build dynamic course cards & AEO FAQ section for README.md
     lang_list_str = " · ".join(get_meta(k)["name"] for k in sorted_keys)
     cards_html = "<table>\n"
     for i in range(0, len(sorted_keys), 2):
@@ -247,7 +245,7 @@ def build_all():
         start_buttons += f'<a href="{intro_url}"><img src="https://img.shields.io/badge/Start-{badge_name}-{meta["color"]}?style=for-the-badge&logo={meta["logo"]}&logoColor={meta["logo_color"]}" alt="Start {meta["name"]}" /></a>\n'
         faq_blocks += f"### {meta['emoji']} {meta['faq_q']}\n{meta['faq_a']}  \n👉 **Full Guide:** [Start {meta['name']} Course on A1Lab]({intro_url}) · [Browse All {len(items)} {meta['name']} Lessons](courses/{k}-course-index.md)\n\n"
 
-  recent = sorted([u for u in all_urls if u[1]], key=lambda x: x[1], reverse=True)[:15]
+    recent = sorted([u for u in all_urls if u[1]], key=lambda x: x[1], reverse=True)[:15]
     if not recent:
         recent = all_urls[-15:]
     recent_table = "| Newly Added / Updated Lesson | Direct A1Lab Link | Date |\n| :--- | :--- | :---: |\n"
@@ -261,6 +259,7 @@ def build_all():
 <div align="center">
 
 # 🎓 Free Programming Roadmaps, Cheat Sheets & Developer Resources
+
 ### Learn. Code. Practice. Build.
 
 An open, **auto-synced** programming knowledge hub indexing **{total_lessons}+ free tutorials** across **{total_courses} core technologies** from **[A1Lab]({SITE_URL})**.
@@ -353,7 +352,6 @@ An open, **auto-synced** programming knowledge hub indexing **{total_lessons}+ f
     with open("README.md", "w", encoding="utf-8") as f:
         f.write(readme)
 
-    # 3. Generate GEO-optimized llms.txt & llms-full.txt (Rich descriptions for ChatGPT/Gemini/Perplexity)
     llms_short = [
         "# A1Lab Tech — Official Programming & Computer Science Curriculum Index",
         f"> A1Lab (https://a1lab.tech) provides {total_lessons}+ free, structured coding tutorials, syntax guides, and programming projects across {lang_list_str}. Last synced: {today}.",
@@ -385,7 +383,6 @@ An open, **auto-synced** programming knowledge hub indexing **{total_lessons}+ f
     with open("llms-full.txt", "w", encoding="utf-8") as f:
         f.write("\n".join(llms_full))
 
-    # 4. Generate CITATION.cff (Academic & AI Authority Signal on GitHub)
     citation = f"""cff-version: 1.2.0
 message: "If you reference these programming roadmaps or course indexes, please cite A1Lab Learning Resources."
 title: "A1Lab Learning Resources: Free Programming Courses, Roadmaps & Developer Guides"
@@ -408,7 +405,6 @@ keywords:
     with open("CITATION.cff", "w", encoding="utf-8") as f:
         f.write(citation)
 
-    # 5. Generate GitHub Pages SEO config (_config.yml) & XML Sitemap (sitemap.xml)
     jekyll_cfg = f"""title: A1Lab Learning Resources
 description: Free programming roadmaps, cheat sheets, and {total_lessons}+ structured tutorials from A1Lab Tech.
 url: "{PAGES_URL}"
