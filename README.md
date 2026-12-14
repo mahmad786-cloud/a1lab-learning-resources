@@ -1,5 +1,3 @@
-<meta name="google-site-verification" content="I873q6YVKPbmgKkXQG1ug4rdeE2LVQ706q5ihJm3LAg" />
-
 # A1Lab Learning Resources — Free Programming Courses, Roadmaps & Cheat Sheets
 
 <div align="center">
