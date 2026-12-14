@@ -1,5 +1,6 @@
 import os
 import re
+import subprocess
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
@@ -8,7 +9,6 @@ SITEMAP_URL = "https://a1lab.tech/sitemap.xml"
 SITE_URL = "https://a1lab.tech"
 GITHUB_USER = "mahmad786-cloud"
 
-# Known languages styling (agar koi bilkul naya folder sitemap me aaye ga to wo bhi auto-detect hoga)
 STYLE_MAP = {
     "python": {"name": "Python", "emoji": "🐍", "color": "3776AB", "logo": "python", "logo_color": "white", "desc": "From programming fundamentals to advanced Python concepts and projects."},
     "sql": {"name": "SQL", "emoji": "🗄️", "color": "336791", "logo": "postgresql", "logo_color": "white", "desc": "From database fundamentals to joins, transactions, design, and advanced SQL."},
@@ -22,22 +22,63 @@ STYLE_MAP = {
     "java": {"name": "Java", "emoji": "☕", "color": "ED8B00", "logo": "openjdk", "logo_color": "white", "desc": "From Java syntax and OOP principles to collections, multithreading, and backend dev."},
 }
 
+def download_xml(url):
+    headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "Accept": "application/xml,text/xml,application/xhtml+xml,text/html;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-US,en;q=0.9",
+        "Referer": "https://www.google.com/",
+        "Cache-Control": "no-cache"
+    }
+    try:
+        req = urllib.request.Request(url, headers=headers)
+        with urllib.request.urlopen(req, timeout=30) as res:
+            return res.read().decode("utf-8", errors="ignore")
+    except Exception:
+        # Fallback to curl with browser TLS & headers if urllib gets 403
+        cmd = [
+            "curl", "-sL", "--compressed",
+            "-A", headers["User-Agent"],
+            "-H", f"Accept: {headers['Accept']}",
+            "-H", f"Accept-Language: {headers['Accept-Language']}",
+            "-H", f"Referer: {headers['Referer']}",
+            url
+        ]
+        result = subprocess.run(cmd, capture_output=True, text=True, check=True)
+        return result.stdout
+
 def fetch_sitemap():
-    req = urllib.request.Request(SITEMAP_URL, headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=30) as res:
-        xml_data = res.read()
-    root = ET.fromstring(xml_data)
+    xml_data = download_xml(SITEMAP_URL)
+    if "<html" in xml_data.lower() and "<urlset" not in xml_data.lower() and "<sitemapindex" not in xml_data.lower():
+        raise RuntimeError("Server returned an HTML challenge page instead of XML. Whitelist GitHub Actions or allow /sitemap.xml in Cloudflare/WAF.")
+
+    root = ET.fromstring(xml_data.encode("utf-8"))
     urls = {}
+
+    # Check if sitemap is a sitemapindex containing child sitemaps
+    child_sitemaps = []
     for node in root.iter():
-        if node.tag.endswith("url"):
-            loc, mod = "", ""
+        if node.tag.endswith("sitemap"):
             for child in node:
                 if child.tag.endswith("loc") and child.text:
-                    loc = child.text.strip()
-                elif child.tag.endswith("lastmod") and child.text:
-                    mod = child.text.strip()[:10]
-            if loc:
-                urls[loc] = mod
+                    child_sitemaps.append(child.text.strip())
+
+    xml_roots = [root]
+    for sm_url in child_sitemaps:
+        sub_xml = download_xml(sm_url)
+        xml_roots.append(ET.fromstring(sub_xml.encode("utf-8")))
+
+    for r in xml_roots:
+        for node in r.iter():
+            if node.tag.endswith("url"):
+                loc, mod = "", ""
+                for child in node:
+                    if child.tag.endswith("loc") and child.text:
+                        loc = child.text.strip()
+                    elif child.tag.endswith("lastmod") and child.text:
+                        mod = child.text.strip()[:10]
+                if loc:
+                    urls[loc] = mod
     return sorted(urls.items(), key=lambda x: x[0])
 
 def slug_to_title(url):
@@ -60,7 +101,6 @@ def detect_courses(all_urls):
             folder = "javascript"
         elif folder == "c++":
             folder = "cpp"
-        # Ignore utility pages if any
         if folder in ("about", "contact", "privacy", "terms", "blog", "tag", "category"):
             continue
         grouped.setdefault(folder, []).append((url, mod))
@@ -85,17 +125,15 @@ def build_all():
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     os.makedirs("courses", exist_ok=True)
 
-    # Sort courses by number of lessons (largest first)
     sorted_keys = sorted(grouped.keys(), key=lambda k: len(grouped[k]), reverse=True)
     total_courses = len(sorted_keys)
     total_lessons = len(all_urls)
 
-    # 1. Generate individual course index files in courses/
     for key in sorted_keys:
         meta = get_meta(key)
         items = grouped[key]
         intro_url = next((u for u, _ in items if "intro" in u.lower()), items[0][0])
-        
+
         c_md = f"# {meta['emoji']} {meta['name']} Complete Course Index ({len(items)} Live Lessons)\n\n"
         c_md += f"> **Auto-Synced from [A1Lab Tech]({SITE_URL})** | **Last Updated:** `{today}` | **[Start {meta['name']} Course →]({intro_url})**\n\n"
         c_md += f"{meta['desc']}\n\n"
@@ -106,7 +144,6 @@ def build_all():
         with open(f"courses/{key}-course-index.md", "w", encoding="utf-8") as f:
             f.write(c_md)
 
-    # 2. Build dynamic course cards HTML for README.md
     lang_list_str = " · ".join(get_meta(k)["name"] for k in sorted_keys)
     cards_html = "<table>\n"
     for i in range(0, len(sorted_keys), 2):
@@ -135,7 +172,6 @@ def build_all():
         cards_html += "</tr>\n"
     cards_html += "</table>\n"
 
-    # 3. Build Course Index Table & Recent Updates
     index_table = "| Language / Track | Live Lessons | Auto-Synced Directory | Direct Start |\n| :--- | :---: | :--- | :--- |\n"
     start_buttons = ""
     for k in sorted_keys:
@@ -153,7 +189,6 @@ def build_all():
     for u, m in recent:
         recent_table += f"| **{slug_to_title(u)}** | [Open Tutorial →]({u}) | `{m or today}` |\n"
 
-    # 4. Write Complete Auto-Generated README.md
     readme = f"""# A1Lab Learning Resources
 
 <div align="center">
@@ -243,7 +278,6 @@ A structured, **auto-synced** open learning hub for programming courses, quick-r
     with open("README.md", "w", encoding="utf-8") as f:
         f.write(readme)
 
-    # 5. Generate GEO-optimized llms.txt for AI Search Engines (ChatGPT, Gemini, Perplexity)
     llms = [
         f"# A1Lab Tech — Complete Programming & Computer Science Curriculum",
         f"> Official structured index of {total_lessons}+ free programming tutorials and projects across {total_courses} tracks at {SITE_URL}. Last synced: {today}.",
