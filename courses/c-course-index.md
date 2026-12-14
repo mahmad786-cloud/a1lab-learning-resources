@@ -1,561 +1,250 @@
-# A1Lab C Course Index
-
-<div align="center">
-
-# 🔵 Complete C Programming Learning Index
-
-### Beginner-to-Advanced C Course Directory
-
-Follow the complete A1Lab C learning sequence with direct links
-to individual lessons.
-
-<br>
-
-<a href="https://a1lab.tech/c/introduction">
-  <img
-    src="https://img.shields.io/badge/Start_Learning_C-A1Lab-A8B9CC?style=for-the-badge&logo=c&logoColor=black"
-    alt="Start Learning C on A1Lab"
-  />
-</a>
-
-<a href="../roadmaps/c-roadmap.md">
-  <img
-    src="https://img.shields.io/badge/View-C_Roadmap-283593?style=for-the-badge&logo=c&logoColor=white"
-    alt="C Roadmap"
-  />
-</a>
-
-<a href="../cheat-sheets/c-cheat-sheet.md">
-  <img
-    src="https://img.shields.io/badge/View-C_Cheat_Sheet-5C6BC0?style=for-the-badge&logo=c&logoColor=white"
-    alt="C Cheat Sheet"
-  />
-</a>
-
-</div>
-
----
-
-## 📚 Course Navigation
-
-| # | Section |
-|---:|---|
-| 01 | C Basics |
-| 02 | C Output |
-| 03 | C Input |
-| 04 | C Variables |
-| 05 | C Data Types |
-| 06 | C Operators |
-| 07 | C Decision Making |
-| 08 | C Loops |
-| 09 | C Functions |
-| 10 | C Scope & Storage |
-| 11 | C Arrays |
-| 12 | C Strings |
-| 13 | C Pointers |
-| 14 | C Dynamic Memory |
-| 15 | C Structures |
-| 16 | C Unions |
-| 17 | C Enumerations |
-| 18 | C typedef |
-| 19 | C Files |
-| 20 | C Preprocessor |
-| 21 | C Error Handling |
-| 22 | C Bit Manipulation |
-| 23 | C Memory Concepts |
-| 24 | C Command Line |
-| 25 | C Multi File Programs |
-| 26 | C Standard Library |
-| 27 | Intermediate C Concepts |
-| 28 | C Projects |
-
----
-
-# 01 — C Basics
-
-| Topic | A1Lab Lesson |
-|---|---|
-| C Introduction | [Open Lesson →](https://a1lab.tech/c/introduction) |
-| C History | [Open Lesson →](https://a1lab.tech/c/history) |
-| C Features | [Open Lesson →](https://a1lab.tech/c/features) |
-| C Applications | [Open Lesson →](https://a1lab.tech/c/applications) |
-| C Compiler | [Open Lesson →](https://a1lab.tech/c/compiler) |
-| C First Program | [Open Lesson →](https://a1lab.tech/c/first-program) |
-| C Syntax | [Open Lesson →](https://a1lab.tech/c/syntax) |
-| C Program Structure | [Open Lesson →](https://a1lab.tech/c/program-structure) |
-| C Statements | [Open Lesson →](https://a1lab.tech/c/statements) |
-| C Keywords | [Open Lesson →](https://a1lab.tech/c/keywords) |
-| C Identifiers | [Open Lesson →](https://a1lab.tech/c/identifiers) |
-| C Tokens | [Open Lesson →](https://a1lab.tech/c/tokens) |
-| C Character Set | [Open Lesson →](https://a1lab.tech/c/character-set) |
-| C Comments | [Open Lesson →](https://a1lab.tech/c/comments) |
-
----
-
-# 02 — C Output
-
-| Topic | A1Lab Lesson |
-|---|---|
-| C Output | [Open Lesson →](https://a1lab.tech/c/output) |
-| C Escape Sequences | [Open Lesson →](https://a1lab.tech/c/escape-sequences) |
-| C New Line | [Open Lesson →](https://a1lab.tech/c/new-line) |
-| C Format Specifiers | [Open Lesson →](https://a1lab.tech/c/format-specifiers) |
-| C Print Variables | [Open Lesson →](https://a1lab.tech/c/print-variables) |
-| C Print Text | [Open Lesson →](https://a1lab.tech/c/print-text) |
-| C Multiple Output | [Open Lesson →](https://a1lab.tech/c/multiple-outputs) |
-| C Output Code Challenge | [Open Challenge →](https://a1lab.tech/c/output-code-challenge) |
-
----
-
-# 03 — C Input
-
-| Topic | A1Lab Lesson |
-|---|---|
-| C Input | [Open Lesson →](https://a1lab.tech/c/input) |
-| C Scanf | [Open Lesson →](https://a1lab.tech/c/scanf) |
-| C Reading Multiple Inputs | [Open Lesson →](https://a1lab.tech/c/reading-multiple-inputs) |
-| C Reading Characters | [Open Lesson →](https://a1lab.tech/c/reading-characters) |
-| C Reading Strings | [Open Lesson →](https://a1lab.tech/c/reading-strings) |
-| C Input Validation | [Open Lesson →](https://a1lab.tech/c/input-validation) |
-| C Input Code Challenge | [Open Challenge →](https://a1lab.tech/c/input-code-challenge) |
-
----
-
-# 04 — C Variables
-
-| Topic | A1Lab Lesson |
-|---|---|
-| C Variables | [Open Lesson →](https://a1lab.tech/c/variables) |
-| C Variable Declaration | [Open Lesson →](https://a1lab.tech/c/variable-declaration) |
-| C Variable Initialization | [Open Lesson →](https://a1lab.tech/c/variable-initialization) |
-| C variable Values | [Open Lesson →](https://a1lab.tech/c/variables-values) |
-| C Multiple Variables | [Open Lesson →](https://a1lab.tech/c/multiple-variables) |
-| C Variable Names | [Open Lesson →](https://a1lab.tech/c/variable-names) |
-| C Constants | [Open Lesson →](https://a1lab.tech/c/constants) |
-| C const Keyword | [Open Lesson →](https://a1lab.tech/c/const-keyword) |
-| C Variable Scope | [Open Lesson →](https://a1lab.tech/c/variables-scope) |
-| C Lifetime of Variables | [Open Lesson →](https://a1lab.tech/c/lifetime-of-variables) |
-| C Storage Classes | [Open Lesson →](https://a1lab.tech/c/storage-classes) |
-| C Auto | [Open Lesson →](https://a1lab.tech/c/auto) |
-| C Register | [Open Lesson →](https://a1lab.tech/c/register) |
-| C Static | [Open Lesson →](https://a1lab.tech/c/statis) |
-| C Extern | [Open Lesson →](https://a1lab.tech/c/extern) |
-
----
-
-# 05 — C Data Types
-
-| Topic | A1Lab Lesson |
-|---|---|
-| C Data | [Open Lesson →](https://a1lab.tech/c/data-types) |
-| C Int | [Open Lesson →](https://a1lab.tech/c/int) |
-| C Float | [Open Lesson →](https://a1lab.tech/c/float) |
-| C Double | [Open Lesson →](https://a1lab.tech/c/double) |
-| C Char | [Open Lesson →](https://a1lab.tech/c/char) |
-| C Void | [Open Lesson →](https://a1lab.tech/c/void) |
-| C Bool | [Open Lesson →](https://a1lab.tech/c/bool) |
-| C Short | [Open Lesson →](https://a1lab.tech/c/short) |
-| C Long | [Open Lesson →](https://a1lab.tech/c/long) |
-| C Long Long | [Open Lesson →](https://a1lab.tech/c/long-long) |
-| C Signed | [Open Lesson →](https://a1lab.tech/c/signed) |
-| C Unsigned | [Open Lesson →](https://a1lab.tech/c/unsigned) |
-| C Type Casting | [Open Lesson →](https://a1lab.tech/c/type-casting) |
-| C Type Conversion | [Open Lesson →](https://a1lab.tech/c/type-conversion) |
-
----
-
-# 06 — C Operators
-
-| Topic | A1Lab Lesson |
-|---|---|
-| C Operators | [Open Lesson →](https://a1lab.tech/c/operator) |
-| C Arithmetic Operators | [Open Lesson →](https://a1lab.tech/c/arithmetic-operators) |
-| C Assignment Operators | [Open Lesson →](https://a1lab.tech/c/assignment-operators) |
-| C Comparison Operators | [Open Lesson →](https://a1lab.tech/c/comparison-operators) |
-| C Logical Operators | [Open Lesson →](https://a1lab.tech/c/logical-operators) |
-| C Bitwise Operators | [Open Lesson →](https://a1lab.tech/c/bitwise-operators) |
-| C Increment & Decrement | [Open Lesson →](https://a1lab.tech/c/increment-decrement) |
-| C Conditional Operator | [Open Lesson →](https://a1lab.tech/c/conditional-operators) |
-| C Comma Operator | [Open Lesson →](https://a1lab.tech/c/comma-operator) |
-| C sizeof Operator | [Open Lesson →](https://a1lab.tech/c/sizeof-operator) |
-| C Operator Precedence | [Open Lesson →](https://a1lab.tech/c/operator-precedence) |
-| C Associativity | [Open Lesson →](https://a1lab.tech/c/associativity) |
-
----
-
-# 07 — C Decision Making
-
-| Topic | A1Lab Lesson |
-|---|---|
-| C If Statement | [Open Lesson →](https://a1lab.tech/c/if-statement) |
-| C If Else | [Open Lesson →](https://a1lab.tech/c/if-else) |
-| C Else If Ladder | [Open Lesson →](https://a1lab.tech/c/else-if-ladder) |
-| C Nested If | [Open Lesson →](https://a1lab.tech/c/nested-if) |
-| C Switch Statement | [Open Lesson →](https://a1lab.tech/c/switch-statement) |
-
----
-
-# 08 — C Loops
-
-| Topic | A1Lab Lesson |
-|---|---|
-| C Loop | [Open Lesson →](https://a1lab.tech/c/loop) |
-| C while Loop | [Open Lesson →](https://a1lab.tech/c/while-loop) |
-| C Do While Loop | [Open Lesson →](https://a1lab.tech/c/do-while-loop) |
-| C For Loop | [Open Lesson →](https://a1lab.tech/c/for-loop) |
-| C Nested Loop | [Open Lesson →](https://a1lab.tech/c/nested-loop) |
-| C Break | [Open Lesson →](https://a1lab.tech/c/break) |
-| C Continue | [Open Lesson →](https://a1lab.tech/c/continue) |
-| C Goto | [Open Lesson →](https://a1lab.tech/c/goto) |
-
----
-
-# 09 — C Functions
-
-| Topic | A1Lab Lesson |
-|---|---|
-| C Function | [Open Lesson →](https://a1lab.tech/c/function) |
-| C Function Declaration | [Open Lesson →](https://a1lab.tech/c/function-declaration) |
-| C Function Definition | [Open Lesson →](https://a1lab.tech/c/function-definition) |
-| C Function Call | [Open Lesson →](https://a1lab.tech/c/function-call) |
-| C Return statement | [Open Lesson →](https://a1lab.tech/c/return-statement) |
-| C Parameters | [Open Lesson →](https://a1lab.tech/c/parameters) |
-| C Argument | [Open Lesson →](https://a1lab.tech/c/argument) |
-| C Call By Value | [Open Lesson →](https://a1lab.tech/c/call-by-value) |
-| C Recursion | [Open Lesson →](https://a1lab.tech/c/recursion) |
-| C Inline Function | [Open Lesson →](https://a1lab.tech/c/inline-function) |
-| C Function Prototypes | [Open Lesson →](https://a1lab.tech/c/function-protoypes) |
-
----
-
-# 10 — C Scope & Storage
-
-| Topic | A1Lab Lesson |
-|---|---|
-| C Local Variables | [Open Lesson →](https://a1lab.tech/c/local-variables) |
-| C Global Variables | [Open Lesson →](https://a1lab.tech/c/global-variables) |
-| C Static Variables | [Open Lesson →](https://a1lab.tech/c/static-variables) |
-| C Extern Variables | [Open Lesson →](https://a1lab.tech/c/extern-variables) |
-| C Register Variables | [Open Lesson →](https://a1lab.tech/c/register-variables) |
-| C Variable Lifetime | [Open Lesson →](https://a1lab.tech/c/variable-lifetime) |
-| C Scope Rules | [Open Lesson →](https://a1lab.tech/c/scope-rules) |
-
----
-
-# 11 — C Arrays
-
-| Topic | A1Lab Lesson |
-|---|---|
-| C Array | [Open Lesson →](https://a1lab.tech/c/array) |
-| C One Dimensional Array | [Open Lesson →](https://a1lab.tech/c/one-dimensional-array) |
-| C Two Dimensional Array | [Open Lesson →](https://a1lab.tech/c/two-dimensional) |
-| C Multi Dimensional Array | [Open Lesson →](https://a1lab.tech/c/multi-dimensional-array) |
-| C Array Initialization | [Open Lesson →](https://a1lab.tech/c/array-initialization) |
-| C Access Elements | [Open Lesson →](https://a1lab.tech/c/access-element) |
-| C Passing Arrays to Functions | [Open Lesson →](https://a1lab.tech/c/passing-array-function) |
-| C Array of Strings | [Open Lesson →](https://a1lab.tech/c/array-string) |
-
----
-
-# 12 — C Strings
-
-| Topic | A1Lab Lesson |
-|---|---|
-| C Strings | [Open Lesson →](https://a1lab.tech/c/strings) |
-| C Character Arrays | [Open Lesson →](https://a1lab.tech/c/character-array) |
-| C String Input | [Open Lesson →](https://a1lab.tech/c/string-input) |
-| C String Output | [Open Lesson →](https://a1lab.tech/c/string-output) |
-| C strlen | [Open Lesson →](https://a1lab.tech/c/strlen) |
-| C strcpy | [Open Lesson →](https://a1lab.tech/c/strcpy) |
-| C strncpy | [Open Lesson →](https://a1lab.tech/c/strncpy) |
-| C strcat | [Open Lesson →](https://a1lab.tech/c/strcat) |
-| C strncat | [Open Lesson →](https://a1lab.tech/c/strncat) |
-| C strcmp | [Open Lesson →](https://a1lab.tech/c/strcmp) |
-| C strchr | [Open Lesson →](https://a1lab.tech/c/strchr) |
-| C strstr | [Open Lesson →](https://a1lab.tech/c/strstr) |
-| C strtok | [Open Lesson →](https://a1lab.tech/c/strtok) |
-
----
-
-# 13 — C Pointers
-
-| Topic | A1Lab Lesson |
-|---|---|
-| C Pointer | [Open Lesson →](https://a1lab.tech/c/pointer) |
-| C Pointer Declaration | [Open Lesson →](https://a1lab.tech/c/pointer-declaration) |
-| C Pointer Initialization | [Open Lesson →](https://a1lab.tech/c/poniter-initialization) |
-| C NULL Pointer | [Open Lesson →](https://a1lab.tech/c/null-pointer) |
-| C Void Pointer | [Open Lesson →](https://a1lab.tech/c/void-pointer) |
-| C Dangling Pointer | [Open Lesson →](https://a1lab.tech/c/dangling-pointer) |
-| C Pointer Arithmetic | [Open Lesson →](https://a1lab.tech/c/pointer-arithmetic) |
-| C Pointer to Pointer | [Open Lesson →](https://a1lab.tech/c/pointer-to-pointer) |
-| C Pointer and Arrays | [Open Lesson →](https://a1lab.tech/c/pointer-array) |
-| C Pointer and Strings | [Open Lesson →](https://a1lab.tech/c/pointer-strings) |
-| C Pointer to Function | [Open Lesson →](https://a1lab.tech/c/pointer-function) |
-| C Function Pointer | [Open Lesson →](https://a1lab.tech/c/function-pointer) |
-| C Dynamic Memory | [Open Lesson →](https://a1lab.tech/c/dynamic-memory) |
-
----
-
-# 14 — C Dynamic Memory
-
-| Topic | A1Lab Lesson |
-|---|---|
-| C malloc | [Open Lesson →](https://a1lab.tech/c/malloc) |
-| C calloc | [Open Lesson →](https://a1lab.tech/c/calloc) |
-| C realloc | [Open Lesson →](https://a1lab.tech/c/realloc) |
-| C free | [Open Lesson →](https://a1lab.tech/c/free) |
-| C Memory Leaks | [Open Lesson →](https://a1lab.tech/c/memory-leaks) |
-| C Best Practices | [Open Lesson →](https://a1lab.tech/c/best-practices) |
-
----
-
-# 15 — C Structures
-
-| Topic | A1Lab Lesson |
-|---|---|
-| C Structures | [Open Lesson →](https://a1lab.tech/c/structures) |
-| C Declare Structure | [Open Lesson →](https://a1lab.tech/c/declare-structure) |
-| C Access Members | [Open Lesson →](https://a1lab.tech/c/access-member) |
-| C Array of Structures | [Open Lesson →](https://a1lab.tech/c/array-of-structure) |
-| C Nested Structures | [Open Lesson →](https://a1lab.tech/c/nested-structure) |
-| C Structure and Function | [Open Lesson →](https://a1lab.tech/c/structure-function) |
-| C Structure Pointer | [Open Lesson →](https://a1lab.tech/c/structure-pointer) |
-| C Typedef with Structure | [Open Lesson →](https://a1lab.tech/c/typedef-with-structure) |
-
----
-
-# 16 — C Unions
-
-| Topic | A1Lab Lesson |
-|---|---|
-| Union | [Open Lesson →](https://a1lab.tech/c/union) |
-| C Union vs Structure | [Open Lesson →](https://a1lab.tech/c/union-vs-structure) |
-| C Memory Sharing | [Open Lesson →](https://a1lab.tech/c/memory-sharing) |
-| C Union Examples | [Open Lesson →](https://a1lab.tech/c/union-examples) |
-
----
-
-# 17 — C Enumerations
-
-| Topic | A1Lab Lesson |
-|---|---|
-| C Enumerations | [Open Lesson →](https://a1lab.tech/c/enumerations) |
-| C Enum Values | [Open Lesson →](https://a1lab.tech/c/enum-values) |
-| C Enum with Functions | [Open Lesson →](https://a1lab.tech/c/enum-with-functions) |
-| C Enum Best Practices | [Open Lesson →](https://a1lab.tech/c/enum-best-practices) |
-
----
-
-# 18 — C typedef
-
-| Topic | A1Lab Lesson |
-|---|---|
-| C Typedef | [Open Lesson →](https://a1lab.tech/c/typedef) |
-| C Typedef with Structures | [Open Lesson →](https://a1lab.tech/c/typedef-structures) |
-| C Typedef with Pointers | [Open Lesson →](https://a1lab.tech/c/typedef-with-pointer) |
-| C Typedef Examples | [Open Lesson →](https://a1lab.tech/c/typedef-examples) |
-
----
-
-# 19 — C Files
-
-| Topic | A1Lab Lesson |
-|---|---|
-| C File Handling | [Open Lesson →](https://a1lab.tech/c/file-handling) |
-| C Fopen | [Open Lesson →](https://a1lab.tech/c/fopen) |
-| C Fclose | [Open Lesson →](https://a1lab.tech/c/fclose) |
-| C Fprintf | [Open Lesson →](https://a1lab.tech/c/fprintf) |
-| C Fscanf | [Open Lesson →](https://a1lab.tech/c/fscanf) |
-| C Fgets | [Open Lesson →](https://a1lab.tech/c/fgets) |
-| C Fputs | [Open Lesson →](https://a1lab.tech/c/fputs) |
-| C Fread | [Open Lesson →](https://a1lab.tech/c/fread) |
-| C Fwrite | [Open Lesson →](https://a1lab.tech/c/fwrite) |
-| C Fseek | [Open Lesson →](https://a1lab.tech/c/fseek) |
-| C Ftell | [Open Lesson →](https://a1lab.tech/c/ftell) |
-| C Rewind | [Open Lesson →](https://a1lab.tech/c/rewind) |
-| C Remove | [Open Lesson →](https://a1lab.tech/c/remove) |
-| C Rename | [Open Lesson →](https://a1lab.tech/c/rename) |
-| C File Modes | [Open Lesson →](https://a1lab.tech/c/file-modes) |
-| C EOF | [Open Lesson →](https://a1lab.tech/c/eof) |
-
----
-
-# 20 — C Preprocessor
-
-| Topic | A1Lab Lesson |
-|---|---|
-| C Preprocessor | [Open Lesson →](https://a1lab.tech/c/preprocessor) |
-| C #include | [Open Lesson →](https://a1lab.tech/c/include) |
-| C #define | [Open Lesson →](https://a1lab.tech/c/define) |
-| C Macros | [Open Lesson →](https://a1lab.tech/c/macros) |
-| C Header Files | [Open Lesson →](https://a1lab.tech/c/header-files) |
-| C Conditional Compilation | [Open Lesson →](https://a1lab.tech/c/conditional-compilation) |
-| C #ifdef | [Open Lesson →](https://a1lab.tech/c/ifdef) |
-| C #ifndef | [Open Lesson →](https://a1lab.tech/c/ifndef) |
-| C #endif | [Open Lesson →](https://a1lab.tech/c/endif) |
-| C #pragma | [Open Lesson →](https://a1lab.tech/c/pragma) |
-
----
-
-# 21 — C Error Handling
-
-| Topic | A1Lab Lesson |
-|---|---|
-| C perror | [Open Lesson →](https://a1lab.tech/c/perror) |
-| C strerror | [Open Lesson →](https://a1lab.tech/c/strerror) |
-| C errno | [Open Lesson →](https://a1lab.tech/c/errno) |
-| C assert | [Open Lesson →](https://a1lab.tech/c/assert) |
-| C Common Errors | [Open Lesson →](https://a1lab.tech/c/common-errors) |
-| C Debugging Basics | [Open Lesson →](https://a1lab.tech/c/debugging-basics) |
-
----
-
-# 22 — C Bit Manipulation
-
-| Topic | A1Lab Lesson |
-|---|---|
-| C Bitwise Review | [Open Lesson →](https://a1lab.tech/c/bitwise-review) |
-| C Set Bit | [Open Lesson →](https://a1lab.tech/c/set-bit) |
-| C Clear Bit | [Open Lesson →](https://a1lab.tech/c/clear-bit) |
-| C Toggle Bit | [Open Lesson →](https://a1lab.tech/c/toggle-bit) |
-| C Check Bit | [Open Lesson →](https://a1lab.tech/c/check-bit) |
-| C Bit Masking | [Open Lesson →](https://a1lab.tech/c/bit-masking) |
-
----
-
-# 23 — C Memory Concepts
-
-| Topic | A1Lab Lesson |
-|---|---|
-| C Stack Memory | [Open Lesson →](https://a1lab.tech/c/stack-memory) |
-| C Heap Memory | [Open Lesson →](https://a1lab.tech/c/heap-memory) |
-| C Memory Layout | [Open Lesson →](https://a1lab.tech/c/memory-layout) |
-| C Storage Segments | [Open Lesson →](https://a1lab.tech/c/storage-segment) |
-
----
-
-# 24 — C Command Line
-
-| Topic | A1Lab Lesson |
-|---|---|
-| C Command Line Arguments | [Open Lesson →](https://a1lab.tech/c/command-line-arguments) |
-| C argc | [Open Lesson →](https://a1lab.tech/c/argc) |
-| C argv | [Open Lesson →](https://a1lab.tech/c/argv) |
-
----
-
-# 25 — C Multi File Programs
-
-| Topic | A1Lab Lesson |
-|---|---|
-| C Multiple Source Files | [Open Lesson →](https://a1lab.tech/c/multiple-source-file) |
-| C Separate Compilation | [Open Lesson →](https://a1lab.tech/c/separate-compilation) |
-| C Linking | [Open Lesson →](https://a1lab.tech/c/linking) |
-
----
-
-# 26 — C Standard Library
-
-## stdio.h
-
-| Topic | A1Lab Lesson |
-|---|---|
-| C stdio.h | [Open Lesson →](https://a1lab.tech/c/stdio-h) |
-| C printf | [Open Lesson →](https://a1lab.tech/c/printf) |
-| C getchar | [Open Lesson →](https://a1lab.tech/c/getchar) |
-| C putchar | [Open Lesson →](https://a1lab.tech/c/putchar) |
-| C puts | [Open Lesson →](https://a1lab.tech/c/puts) |
-
-## stdlib.h
-
-| Topic | A1Lab Lesson |
-|---|---|
-| C stdlib.h | [Open Lesson →](https://a1lab.tech/c/stdlib-h) |
-| C atoi | [Open Lesson →](https://a1lab.tech/c/atoi) |
-| C atof | [Open Lesson →](https://a1lab.tech/c/atof) |
-| C exit | [Open Lesson →](https://a1lab.tech/c/exit) |
-
-## string.h
-
-| Topic | A1Lab Lesson |
-|---|---|
-| C string.h | [Open Lesson →](https://a1lab.tech/c/string-h) |
-| C memset | [Open Lesson →](https://a1lab.tech/c/memset) |
-| C memcpy | [Open Lesson →](https://a1lab.tech/c/memcpy) |
-
-## math.h
-
-| Topic | A1Lab Lesson |
-|---|---|
-| C math.h | [Open Lesson →](https://a1lab.tech/c/math-h) |
-| C sqrt | [Open Lesson →](https://a1lab.tech/c/sqrt) |
-| C pow | [Open Lesson →](https://a1lab.tech/c/pow) |
-| C ceil | [Open Lesson →](https://a1lab.tech/c/ceil) |
-| C floor | [Open Lesson →](https://a1lab.tech/c/floor) |
-| C abs | [Open Lesson →](https://a1lab.tech/c/abs) |
-
-## ctype.h
-
-| Topic | A1Lab Lesson |
-|---|---|
-| C ctype.h | [Open Lesson →](https://a1lab.tech/c/ctype-h) |
-| C isalpha | [Open Lesson →](https://a1lab.tech/c/isalpha) |
-| C isdigit | [Open Lesson →](https://a1lab.tech/c/isdigit) |
-| C isupper | [Open Lesson →](https://a1lab.tech/c/isupper) |
-| C islower | [Open Lesson →](https://a1lab.tech/c/islower) |
-| C toupper | [Open Lesson →](https://a1lab.tech/c/toupper) |
-| C tolower | [Open Lesson →](https://a1lab.tech/c/tolower) |
-
-## time.h
-
-| Topic | A1Lab Lesson |
-|---|---|
-| C time.h | [Open Lesson →](https://a1lab.tech/c/time-h) |
-| C time | [Open Lesson →](https://a1lab.tech/c/time) |
-| C clock | [Open Lesson →](https://a1lab.tech/c/clock) |
-| C difftime | [Open Lesson →](https://a1lab.tech/c/difftime) |
-
----
-
-# 27 — Intermediate C Concepts
-
-| Topic | A1Lab Lesson |
-|---|---|
-| C Nested Functions | [Open Lesson →](https://a1lab.tech/c/nested-functions) |
-| C Volatile Keyword | [Open Lesson →](https://a1lab.tech/c/volatile-keyword) |
-| C Restrict Keyword | [Open Lesson →](https://a1lab.tech/c/restrict-keyword) |
-| C const with Pointer | [Open Lesson →](https://a1lab.tech/c/const-with-pointer) |
-| C Callback Functions | [Open Lesson →](https://a1lab.tech/c/callback-function) |
-| C Generic Macros | [Open Lesson →](https://a1lab.tech/c/generic-macros) |
-| C Flexible Array Members | [Open Lesson →](https://a1lab.tech/c/flexible-array-members) |
-
----
-
-# 28 — C Projects
-
-| Project | A1Lab Project |
-|---|---|
-| C Student Management System | [Open Project →](https://a1lab.tech/c/student-management-system) |
-| C Library Management System | [Open Project →](https://a1lab.tech/c/library-management-system) |
-
----
-
-# 🧭 How to Use This Index
-
-```text
-Choose a C Section
-        ↓
-Open the A1Lab Lesson
-        ↓
-Learn the Concept
-        ↓
-Study the Examples
-        ↓
-Run and Modify Code
-        ↓
-Complete Practice / MCQs
-        ↓
-Continue to the Next Topic
-        ↓
-Build the Projects
+# 🔵 C Complete Course Index (242 Live Lessons)
+
+> **Auto-Synced from [A1Lab Tech](https://a1lab.tech)** | **Last Updated:** `2026-12-14` | **[Start C Course →](https://a1lab.tech/c/c-dynamic-memory-introduction)**
+
+From C fundamentals to pointers, memory, structures, files, and system-level concepts.
+
+| # | Lesson / Topic | Direct Tutorial Link | Updated |
+| :--- | :--- | :--- | :---: |
+| 1 | **Applications Of C** | [Read Full Lesson →](https://a1lab.tech/c/applications-of-c) | `2026-11-04` |
+| 2 | **C Abs** | [Read Full Lesson →](https://a1lab.tech/c/c-abs) | `2026-11-10` |
+| 3 | **C Access Array Elements** | [Read Full Lesson →](https://a1lab.tech/c/c-access-array-elements) | `2026-11-04` |
+| 4 | **C Access Structure Members** | [Read Full Lesson →](https://a1lab.tech/c/c-access-structure-members) | `2026-11-08` |
+| 5 | **C Argc** | [Read Full Lesson →](https://a1lab.tech/c/c-argc) | `2026-11-10` |
+| 6 | **C Argv** | [Read Full Lesson →](https://a1lab.tech/c/c-argv) | `2026-11-10` |
+| 7 | **C Arithmetic Operators** | [Read Full Lesson →](https://a1lab.tech/c/c-arithmetic-operators) | `2026-11-04` |
+| 8 | **C Array Of Strings** | [Read Full Lesson →](https://a1lab.tech/c/c-array-of-strings) | `2026-11-04` |
+| 9 | **C Assignment Operators** | [Read Full Lesson →](https://a1lab.tech/c/c-assignment-operators) | `2026-11-04` |
+| 10 | **C Atof** | [Read Full Lesson →](https://a1lab.tech/c/c-atof) | `2026-11-10` |
+| 11 | **C Atoi** | [Read Full Lesson →](https://a1lab.tech/c/c-atoi) | `2026-11-10` |
+| 12 | **C Auto Storage Class** | [Read Full Lesson →](https://a1lab.tech/c/c-auto-storage-class) | `2026-11-04` |
+| 13 | **C Bit Masking** | [Read Full Lesson →](https://a1lab.tech/c/c-bit-masking) | `2026-11-10` |
+| 14 | **C Bitwise Operators** | [Read Full Lesson →](https://a1lab.tech/c/c-bitwise-operators) | `2026-11-04` |
+| 15 | **C Bitwise Review** | [Read Full Lesson →](https://a1lab.tech/c/c-bitwise-review) | `2026-11-10` |
+| 16 | **C Bool Bool** | [Read Full Lesson →](https://a1lab.tech/c/c-bool-bool) | `2026-11-04` |
+| 17 | **C Break Statement** | [Read Full Lesson →](https://a1lab.tech/c/c-break-statement) | `2026-11-04` |
+| 18 | **C Call By Value** | [Read Full Lesson →](https://a1lab.tech/c/c-call-by-value) | `2026-11-04` |
+| 19 | **C Callback Functions** | [Read Full Lesson →](https://a1lab.tech/c/c-callback-functions) | `2026-11-10` |
+| 20 | **C Ceil** | [Read Full Lesson →](https://a1lab.tech/c/c-ceil) | `2026-11-10` |
+| 21 | **C Character Arrays** | [Read Full Lesson →](https://a1lab.tech/c/c-character-arrays) | `2026-11-04` |
+| 22 | **C Character Set** | [Read Full Lesson →](https://a1lab.tech/c/c-character-set) | `2026-11-04` |
+| 23 | **C Check Bit** | [Read Full Lesson →](https://a1lab.tech/c/c-check-bit) | `2026-11-10` |
+| 24 | **C Clear Bit** | [Read Full Lesson →](https://a1lab.tech/c/c-clear-bit) | `2026-11-10` |
+| 25 | **C Clock** | [Read Full Lesson →](https://a1lab.tech/c/c-clock) | `2026-11-10` |
+| 26 | **C Comma Operator** | [Read Full Lesson →](https://a1lab.tech/c/c-comma-operator) | `2026-11-04` |
+| 27 | **C Command Line Arguments** | [Read Full Lesson →](https://a1lab.tech/c/c-command-line-arguments) | `2026-11-10` |
+| 28 | **C Comments** | [Read Full Lesson →](https://a1lab.tech/c/c-comments) | `2026-11-04` |
+| 29 | **C Common Errors** | [Read Full Lesson →](https://a1lab.tech/c/c-common-errors) | `2026-11-10` |
+| 30 | **C Comparison Operators** | [Read Full Lesson →](https://a1lab.tech/c/c-comparison-operators) | `2026-11-04` |
+| 31 | **C Compiler** | [Read Full Lesson →](https://a1lab.tech/c/c-compiler) | `2026-11-04` |
+| 32 | **C Conditional Compilation** | [Read Full Lesson →](https://a1lab.tech/c/c-conditional-compilation) | `2026-11-08` |
+| 33 | **C Conditional Operator** | [Read Full Lesson →](https://a1lab.tech/c/c-conditional-operator) | `2026-11-04` |
+| 34 | **C Const Keyword** | [Read Full Lesson →](https://a1lab.tech/c/c-const-keyword) | `2026-11-04` |
+| 35 | **C Const With Pointers** | [Read Full Lesson →](https://a1lab.tech/c/c-const-with-pointers) | `2026-11-10` |
+| 36 | **C Constants** | [Read Full Lesson →](https://a1lab.tech/c/c-constants) | `2026-11-04` |
+| 37 | **C Continue Statement** | [Read Full Lesson →](https://a1lab.tech/c/c-continue-statement) | `2026-11-04` |
+| 38 | **C Ctypeh** | [Read Full Lesson →](https://a1lab.tech/c/c-ctypeh) | `2026-11-10` |
+| 39 | **C Dangling Pointer** | [Read Full Lesson →](https://a1lab.tech/c/c-dangling-pointer) | `2026-11-08` |
+| 40 | **C Data Types** | [Read Full Lesson →](https://a1lab.tech/c/c-data-types) | `2026-11-04` |
+| 41 | **C Debugging Basics** | [Read Full Lesson →](https://a1lab.tech/c/c-debugging-basics) | `2026-11-10` |
+| 42 | **C Declare Structure** | [Read Full Lesson →](https://a1lab.tech/c/c-declare-structure) | `2026-11-08` |
+| 43 | **C Define** | [Read Full Lesson →](https://a1lab.tech/c/c-define) | `2026-11-08` |
+| 44 | **C Difftime** | [Read Full Lesson →](https://a1lab.tech/c/c-difftime) | `2026-11-10` |
+| 45 | **C Do While Loop** | [Read Full Lesson →](https://a1lab.tech/c/c-do-while-loop) | `2026-11-04` |
+| 46 | **C Double** | [Read Full Lesson →](https://a1lab.tech/c/c-double) | `2026-11-04` |
+| 47 | **C Dynamic Memory Best Practices** | [Read Full Lesson →](https://a1lab.tech/c/c-dynamic-memory-best-practices) | `2026-11-08` |
+| 48 | **C Dynamic Memory Introduction** | [Read Full Lesson →](https://a1lab.tech/c/c-dynamic-memory-introduction) | `2026-11-08` |
+| 49 | **C Else If Ladder** | [Read Full Lesson →](https://a1lab.tech/c/c-else-if-ladder) | `2026-11-04` |
+| 50 | **C Employee Management System Project** | [Read Full Lesson →](https://a1lab.tech/c/c-employee-management-system-project) | `2026-11-10` |
+| 51 | **C Endif** | [Read Full Lesson →](https://a1lab.tech/c/c-endif) | `2026-11-10` |
+| 52 | **C Enum Best Practices** | [Read Full Lesson →](https://a1lab.tech/c/c-enum-best-practices) | `2026-11-08` |
+| 53 | **C Enum Introduction** | [Read Full Lesson →](https://a1lab.tech/c/c-enum-introduction) | `2026-11-08` |
+| 54 | **C Enum Values** | [Read Full Lesson →](https://a1lab.tech/c/c-enum-values) | `2026-11-08` |
+| 55 | **C Enum With Functions** | [Read Full Lesson →](https://a1lab.tech/c/c-enum-with-functions) | `2026-11-08` |
+| 56 | **C Errno** | [Read Full Lesson →](https://a1lab.tech/c/c-errno) | `2026-11-10` |
+| 57 | **C Escape Sequences** | [Read Full Lesson →](https://a1lab.tech/c/c-escape-sequences) | `2026-11-04` |
+| 58 | **C Exit** | [Read Full Lesson →](https://a1lab.tech/c/c-exit) | `2026-11-10` |
+| 59 | **C Extern Storage Class** | [Read Full Lesson →](https://a1lab.tech/c/c-extern-storage-class) | `2026-11-04` |
+| 60 | **C Extern Variables** | [Read Full Lesson →](https://a1lab.tech/c/c-extern-variables) | `2026-11-04` |
+| 61 | **C Fclose** | [Read Full Lesson →](https://a1lab.tech/c/c-fclose) | `2026-11-08` |
+| 62 | **C Fgets** | [Read Full Lesson →](https://a1lab.tech/c/c-fgets) | `2026-11-08` |
+| 63 | **C Fgets Function** | [Read Full Lesson →](https://a1lab.tech/c/c-fgets-function) | `2026-11-10` |
+| 64 | **C File Handling Introduction** | [Read Full Lesson →](https://a1lab.tech/c/c-file-handling-introduction) | `2026-11-08` |
+| 65 | **C Flexible Array Members** | [Read Full Lesson →](https://a1lab.tech/c/c-flexible-array-members) | `2026-11-10` |
+| 66 | **C Float** | [Read Full Lesson →](https://a1lab.tech/c/c-float) | `2026-11-04` |
+| 67 | **C Floor** | [Read Full Lesson →](https://a1lab.tech/c/c-floor) | `2026-11-10` |
+| 68 | **C Fopen** | [Read Full Lesson →](https://a1lab.tech/c/c-fopen) | `2026-11-08` |
+| 69 | **C For Loop** | [Read Full Lesson →](https://a1lab.tech/c/c-for-loop) | `2026-11-04` |
+| 70 | **C Format Specifiers** | [Read Full Lesson →](https://a1lab.tech/c/c-format-specifiers) | `2026-11-04` |
+| 71 | **C Fprintf** | [Read Full Lesson →](https://a1lab.tech/c/c-fprintf) | `2026-11-08` |
+| 72 | **C Fputs** | [Read Full Lesson →](https://a1lab.tech/c/c-fputs) | `2026-11-08` |
+| 73 | **C Fread** | [Read Full Lesson →](https://a1lab.tech/c/c-fread) | `2026-11-08` |
+| 74 | **C Free** | [Read Full Lesson →](https://a1lab.tech/c/c-free) | `2026-11-08` |
+| 75 | **C Free Function** | [Read Full Lesson →](https://a1lab.tech/c/c-free-function) | `2026-11-10` |
+| 76 | **C Fscanf** | [Read Full Lesson →](https://a1lab.tech/c/c-fscanf) | `2026-11-08` |
+| 77 | **C Fseek** | [Read Full Lesson →](https://a1lab.tech/c/c-fseek) | `2026-11-08` |
+| 78 | **C Ftell** | [Read Full Lesson →](https://a1lab.tech/c/c-ftell) | `2026-11-08` |
+| 79 | **C Function Arguments** | [Read Full Lesson →](https://a1lab.tech/c/c-function-arguments) | `2026-11-04` |
+| 80 | **C Function Call** | [Read Full Lesson →](https://a1lab.tech/c/c-function-call) | `2026-11-04` |
+| 81 | **C Function Declaration** | [Read Full Lesson →](https://a1lab.tech/c/c-function-declaration) | `2026-11-04` |
+| 82 | **C Function Definition** | [Read Full Lesson →](https://a1lab.tech/c/c-function-definition) | `2026-11-04` |
+| 83 | **C Function Parameters** | [Read Full Lesson →](https://a1lab.tech/c/c-function-parameters) | `2026-11-04` |
+| 84 | **C Function Pointer** | [Read Full Lesson →](https://a1lab.tech/c/c-function-pointer) | `2026-11-08` |
+| 85 | **C Function Pointers** | [Read Full Lesson →](https://a1lab.tech/c/c-function-pointers) | `2026-11-10` |
+| 86 | **C Function Prototypes** | [Read Full Lesson →](https://a1lab.tech/c/c-function-prototypes) | `2026-11-04` |
+| 87 | **C Functions Introduction** | [Read Full Lesson →](https://a1lab.tech/c/c-functions-introduction) | `2026-11-04` |
+| 88 | **C Fwrite** | [Read Full Lesson →](https://a1lab.tech/c/c-fwrite) | `2026-11-08` |
+| 89 | **C Generic Macros** | [Read Full Lesson →](https://a1lab.tech/c/c-generic-macros) | `2026-11-10` |
+| 90 | **C Getchar** | [Read Full Lesson →](https://a1lab.tech/c/c-getchar) | `2026-11-10` |
+| 91 | **C Global Variables** | [Read Full Lesson →](https://a1lab.tech/c/c-global-variables) | `2026-11-04` |
+| 92 | **C Goto Statement** | [Read Full Lesson →](https://a1lab.tech/c/c-goto-statement) | `2026-11-04` |
+| 93 | **C Header Files** | [Read Full Lesson →](https://a1lab.tech/c/c-header-files) | `2026-11-08` |
+| 94 | **C Header Files In Projects** | [Read Full Lesson →](https://a1lab.tech/c/c-header-files-in-projects) | `2026-11-10` |
+| 95 | **C Heap Memory** | [Read Full Lesson →](https://a1lab.tech/c/c-heap-memory) | `2026-11-10` |
+| 96 | **C If Else** | [Read Full Lesson →](https://a1lab.tech/c/c-if-else) | `2026-11-04` |
+| 97 | **C If Statement** | [Read Full Lesson →](https://a1lab.tech/c/c-if-statement) | `2026-11-04` |
+| 98 | **C Ifdef** | [Read Full Lesson →](https://a1lab.tech/c/c-ifdef) | `2026-11-08` |
+| 99 | **C Ifndef** | [Read Full Lesson →](https://a1lab.tech/c/c-ifndef) | `2026-11-08` |
+| 100 | **C Include** | [Read Full Lesson →](https://a1lab.tech/c/c-include) | `2026-11-08` |
+| 101 | **C Increment And Decrement** | [Read Full Lesson →](https://a1lab.tech/c/c-increment-and-decrement) | `2026-11-04` |
+| 102 | **C Inline Function** | [Read Full Lesson →](https://a1lab.tech/c/c-inline-function) | `2026-11-04` |
+| 103 | **C Input** | [Read Full Lesson →](https://a1lab.tech/c/c-input) | `2026-11-04` |
+| 104 | **C Input Code Challenge** | [Read Full Lesson →](https://a1lab.tech/c/c-input-code-challenge) | `2026-11-04` |
+| 105 | **C Input Validation** | [Read Full Lesson →](https://a1lab.tech/c/c-input-validation) | `2026-11-04` |
+| 106 | **C Int** | [Read Full Lesson →](https://a1lab.tech/c/c-int) | `2026-11-04` |
+| 107 | **C Introduction** | [Read Full Lesson →](https://a1lab.tech/c/c-introduction) | `2026-11-04` |
+| 108 | **C Isalpha** | [Read Full Lesson →](https://a1lab.tech/c/c-isalpha) | `2026-11-10` |
+| 109 | **C Isdigit** | [Read Full Lesson →](https://a1lab.tech/c/c-isdigit) | `2026-11-10` |
+| 110 | **C Islower** | [Read Full Lesson →](https://a1lab.tech/c/c-islower) | `2026-11-10` |
+| 111 | **C Isupper** | [Read Full Lesson →](https://a1lab.tech/c/c-isupper) | `2026-11-10` |
+| 112 | **C Keywords** | [Read Full Lesson →](https://a1lab.tech/c/c-keywords) | `2026-11-04` |
+| 113 | **C Lifetime Of Variables** | [Read Full Lesson →](https://a1lab.tech/c/c-lifetime-of-variables) | `2026-11-04` |
+| 114 | **C Linking** | [Read Full Lesson →](https://a1lab.tech/c/c-linking) | `2026-11-10` |
+| 115 | **C Local Variables** | [Read Full Lesson →](https://a1lab.tech/c/c-local-variables) | `2026-11-04` |
+| 116 | **C Logical Operators** | [Read Full Lesson →](https://a1lab.tech/c/c-logical-operators) | `2026-11-04` |
+| 117 | **C Loops Introduction** | [Read Full Lesson →](https://a1lab.tech/c/c-loops-introduction) | `2026-11-04` |
+| 118 | **C Macros** | [Read Full Lesson →](https://a1lab.tech/c/c-macros) | `2026-11-08` |
+| 119 | **C Malloc** | [Read Full Lesson →](https://a1lab.tech/c/c-malloc) | `2026-11-08` |
+| 120 | **C Malloc Function** | [Read Full Lesson →](https://a1lab.tech/c/c-malloc-function) | `2026-11-10` |
+| 121 | **C Mathh** | [Read Full Lesson →](https://a1lab.tech/c/c-mathh) | `2026-11-10` |
+| 122 | **C Memcpy** | [Read Full Lesson →](https://a1lab.tech/c/c-memcpy) | `2026-11-10` |
+| 123 | **C Memory Layout** | [Read Full Lesson →](https://a1lab.tech/c/c-memory-layout) | `2026-11-10` |
+| 124 | **C Memory Leaks** | [Read Full Lesson →](https://a1lab.tech/c/c-memory-leaks) | `2026-11-08` |
+| 125 | **C Memset** | [Read Full Lesson →](https://a1lab.tech/c/c-memset) | `2026-11-10` |
+| 126 | **C Multi Dimensional Array** | [Read Full Lesson →](https://a1lab.tech/c/c-multi-dimensional-array) | `2026-11-04` |
+| 127 | **C Multiple Outputs** | [Read Full Lesson →](https://a1lab.tech/c/c-multiple-outputs) | `2026-11-04` |
+| 128 | **C Multiple Source Files** | [Read Full Lesson →](https://a1lab.tech/c/c-multiple-source-files) | `2026-11-10` |
+| 129 | **C Multiple Variables** | [Read Full Lesson →](https://a1lab.tech/c/c-multiple-variables) | `2026-11-04` |
+| 130 | **C Nested Functions Gcc Extension** | [Read Full Lesson →](https://a1lab.tech/c/c-nested-functions-gcc-extension) | `2026-11-10` |
+| 131 | **C Nested If** | [Read Full Lesson →](https://a1lab.tech/c/c-nested-if) | `2026-11-04` |
+| 132 | **C Nested Loops** | [Read Full Lesson →](https://a1lab.tech/c/c-nested-loops) | `2026-11-04` |
+| 133 | **C Nested Structures** | [Read Full Lesson →](https://a1lab.tech/c/c-nested-structures) | `2026-11-08` |
+| 134 | **C New Line** | [Read Full Lesson →](https://a1lab.tech/c/c-new-line) | `2026-11-04` |
+| 135 | **C Null Pointer** | [Read Full Lesson →](https://a1lab.tech/c/c-null-pointer) | `2026-11-08` |
+| 136 | **C One Dimensional Array** | [Read Full Lesson →](https://a1lab.tech/c/c-one-dimensional-array) | `2026-11-04` |
+| 137 | **C Operator Associativity** | [Read Full Lesson →](https://a1lab.tech/c/c-operator-associativity) | `2026-11-04` |
+| 138 | **C Operator Precedence** | [Read Full Lesson →](https://a1lab.tech/c/c-operator-precedence) | `2026-11-04` |
+| 139 | **C Operators** | [Read Full Lesson →](https://a1lab.tech/c/c-operators) | `2026-11-04` |
+| 140 | **C Output** | [Read Full Lesson →](https://a1lab.tech/c/c-output) | `2026-11-04` |
+| 141 | **C Output Code Challenge** | [Read Full Lesson →](https://a1lab.tech/c/c-output-code-challenge) | `2026-11-04` |
+| 142 | **C Passing Arrays To Functions** | [Read Full Lesson →](https://a1lab.tech/c/c-passing-arrays-to-functions) | `2026-11-04` |
+| 143 | **C Perror** | [Read Full Lesson →](https://a1lab.tech/c/c-perror) | `2026-11-10` |
+| 144 | **C Pointer Arithmetic** | [Read Full Lesson →](https://a1lab.tech/c/c-pointer-arithmetic) | `2026-11-08` |
+| 145 | **C Pointer Declaration** | [Read Full Lesson →](https://a1lab.tech/c/c-pointer-declaration) | `2026-11-08` |
+| 146 | **C Pointer Initialization** | [Read Full Lesson →](https://a1lab.tech/c/c-pointer-initialization) | `2026-11-08` |
+| 147 | **C Pointer Introduction** | [Read Full Lesson →](https://a1lab.tech/c/c-pointer-introduction) | `2026-11-08` |
+| 148 | **C Pointer To Function** | [Read Full Lesson →](https://a1lab.tech/c/c-pointer-to-function) | `2026-11-08` |
+| 149 | **C Pointer To Pointer** | [Read Full Lesson →](https://a1lab.tech/c/c-pointer-to-pointer) | `2026-11-08` |
+| 150 | **C Pointers And Arrays** | [Read Full Lesson →](https://a1lab.tech/c/c-pointers-and-arrays) | `2026-11-08` |
+| 151 | **C Pointers And Strings** | [Read Full Lesson →](https://a1lab.tech/c/c-pointers-and-strings) | `2026-11-08` |
+| 152 | **C Pow** | [Read Full Lesson →](https://a1lab.tech/c/c-pow) | `2026-11-10` |
+| 153 | **C Pragma** | [Read Full Lesson →](https://a1lab.tech/c/c-pragma) | `2026-11-10` |
+| 154 | **C Preprocessor Introduction** | [Read Full Lesson →](https://a1lab.tech/c/c-preprocessor-introduction) | `2026-11-08` |
+| 155 | **C Print Text** | [Read Full Lesson →](https://a1lab.tech/c/c-print-text) | `2026-11-04` |
+| 156 | **C Print Variables** | [Read Full Lesson →](https://a1lab.tech/c/c-print-variables) | `2026-11-04` |
+| 157 | **C Printf** | [Read Full Lesson →](https://a1lab.tech/c/c-printf) | `2026-11-04` |
+| 158 | **C Printf Function** | [Read Full Lesson →](https://a1lab.tech/c/c-printf-function) | `2026-11-10` |
+| 159 | **C Program Structure** | [Read Full Lesson →](https://a1lab.tech/c/c-program-structure) | `2026-11-04` |
+| 160 | **C Putchar** | [Read Full Lesson →](https://a1lab.tech/c/c-putchar) | `2026-11-10` |
+| 161 | **C Puts** | [Read Full Lesson →](https://a1lab.tech/c/c-puts) | `2026-11-10` |
+| 162 | **C Reading Characters** | [Read Full Lesson →](https://a1lab.tech/c/c-reading-characters) | `2026-11-04` |
+| 163 | **C Reading Multiple Inputs** | [Read Full Lesson →](https://a1lab.tech/c/c-reading-multiple-inputs) | `2026-11-04` |
+| 164 | **C Reading Strings** | [Read Full Lesson →](https://a1lab.tech/c/c-reading-strings) | `2026-11-04` |
+| 165 | **C Realloc** | [Read Full Lesson →](https://a1lab.tech/c/c-realloc) | `2026-11-08` |
+| 166 | **C Recursion** | [Read Full Lesson →](https://a1lab.tech/c/c-recursion) | `2026-11-04` |
+| 167 | **C Register Storage Class** | [Read Full Lesson →](https://a1lab.tech/c/c-register-storage-class) | `2026-11-04` |
+| 168 | **C Register Variables** | [Read Full Lesson →](https://a1lab.tech/c/c-register-variables) | `2026-11-04` |
+| 169 | **C Restrict Keyword** | [Read Full Lesson →](https://a1lab.tech/c/c-restrict-keyword) | `2026-11-10` |
+| 170 | **C Return Statement** | [Read Full Lesson →](https://a1lab.tech/c/c-return-statement) | `2026-11-04` |
+| 171 | **C Rewind** | [Read Full Lesson →](https://a1lab.tech/c/c-rewind) | `2026-11-08` |
+| 172 | **C Scanf** | [Read Full Lesson →](https://a1lab.tech/c/c-scanf) | `2026-11-04` |
+| 173 | **C Scanf Function** | [Read Full Lesson →](https://a1lab.tech/c/c-scanf-function) | `2026-11-10` |
+| 174 | **C Scope Rules** | [Read Full Lesson →](https://a1lab.tech/c/c-scope-rules) | `2026-11-04` |
+| 175 | **C Separate Compilation** | [Read Full Lesson →](https://a1lab.tech/c/c-separate-compilation) | `2026-11-10` |
+| 176 | **C Set Bit** | [Read Full Lesson →](https://a1lab.tech/c/c-set-bit) | `2026-11-10` |
+| 177 | **C Sizeof In Expressions** | [Read Full Lesson →](https://a1lab.tech/c/c-sizeof-in-expressions) | `2026-11-04` |
+| 178 | **C Sizeof Operator** | [Read Full Lesson →](https://a1lab.tech/c/c-sizeof-operator) | `2026-11-04` |
+| 179 | **C Smart Lost Amp Found Matcher Project** | [Read Full Lesson →](https://a1lab.tech/c/c-smart-lost-amp-found-matcher-project) | `2026-11-10` |
+| 180 | **C Sqrt** | [Read Full Lesson →](https://a1lab.tech/c/c-sqrt) | `2026-11-10` |
+| 181 | **C Statements** | [Read Full Lesson →](https://a1lab.tech/c/c-statements) | `2026-11-04` |
+| 182 | **C Static Storage Class** | [Read Full Lesson →](https://a1lab.tech/c/c-static-storage-class) | `2026-11-04` |
+| 183 | **C Static Variables** | [Read Full Lesson →](https://a1lab.tech/c/c-static-variables) | `2026-11-04` |
+| 184 | **C Stdioh** | [Read Full Lesson →](https://a1lab.tech/c/c-stdioh) | `2026-11-10` |
+| 185 | **C Stdlibh** | [Read Full Lesson →](https://a1lab.tech/c/c-stdlibh) | `2026-11-10` |
+| 186 | **C Storage Classes** | [Read Full Lesson →](https://a1lab.tech/c/c-storage-classes) | `2026-11-04` |
+| 187 | **C Storage Segments** | [Read Full Lesson →](https://a1lab.tech/c/c-storage-segments) | `2026-11-10` |
+| 188 | **C Strcat** | [Read Full Lesson →](https://a1lab.tech/c/c-strcat) | `2026-11-08` |
+| 189 | **C Strcat Function** | [Read Full Lesson →](https://a1lab.tech/c/c-strcat-function) | `2026-11-10` |
+| 190 | **C Strchr** | [Read Full Lesson →](https://a1lab.tech/c/c-strchr) | `2026-11-08` |
+| 191 | **C Strcmp** | [Read Full Lesson →](https://a1lab.tech/c/c-strcmp) | `2026-11-08` |
+| 192 | **C Strcmp Function** | [Read Full Lesson →](https://a1lab.tech/c/c-strcmp-function) | `2026-11-10` |
+| 193 | **C Strcpy** | [Read Full Lesson →](https://a1lab.tech/c/c-strcpy) | `2026-11-08` |
+| 194 | **C Strcpy Function** | [Read Full Lesson →](https://a1lab.tech/c/c-strcpy-function) | `2026-11-10` |
+| 195 | **C Strerror** | [Read Full Lesson →](https://a1lab.tech/c/c-strerror) | `2026-11-10` |
+| 196 | **C String Input** | [Read Full Lesson →](https://a1lab.tech/c/c-string-input) | `2026-11-04` |
+| 197 | **C String Output** | [Read Full Lesson →](https://a1lab.tech/c/c-string-output) | `2026-11-04` |
+| 198 | **C Stringh** | [Read Full Lesson →](https://a1lab.tech/c/c-stringh) | `2026-11-10` |
+| 199 | **C Strings Introduction** | [Read Full Lesson →](https://a1lab.tech/c/c-strings-introduction) | `2026-11-04` |
+| 200 | **C Strlen** | [Read Full Lesson →](https://a1lab.tech/c/c-strlen) | `2026-11-08` |
+| 201 | **C Strlen Function** | [Read Full Lesson →](https://a1lab.tech/c/c-strlen-function) | `2026-11-10` |
+| 202 | **C Strncat** | [Read Full Lesson →](https://a1lab.tech/c/c-strncat) | `2026-11-08` |
+| 203 | **C Strncpy** | [Read Full Lesson →](https://a1lab.tech/c/c-strncpy) | `2026-11-08` |
+| 204 | **C Strstr** | [Read Full Lesson →](https://a1lab.tech/c/c-strstr) | `2026-11-08` |
+| 205 | **C Strtok** | [Read Full Lesson →](https://a1lab.tech/c/c-strtok) | `2026-11-08` |
+| 206 | **C Structure And Function** | [Read Full Lesson →](https://a1lab.tech/c/c-structure-and-function) | `2026-11-08` |
+| 207 | **C Structure Pointer** | [Read Full Lesson →](https://a1lab.tech/c/c-structure-pointer) | `2026-11-08` |
+| 208 | **C Structures Introduction** | [Read Full Lesson →](https://a1lab.tech/c/c-structures-introduction) | `2026-11-08` |
+| 209 | **C Student Management System Project** | [Read Full Lesson →](https://a1lab.tech/c/c-student-management-system-project) | `2026-11-10` |
+| 210 | **C Switch Statement** | [Read Full Lesson →](https://a1lab.tech/c/c-switch-statement) | `2026-11-04` |
+| 211 | **C Syntax** | [Read Full Lesson →](https://a1lab.tech/c/c-syntax) | `2026-11-04` |
+| 212 | **C Time** | [Read Full Lesson →](https://a1lab.tech/c/c-time) | `2026-11-10` |
+| 213 | **C Timeh** | [Read Full Lesson →](https://a1lab.tech/c/c-timeh) | `2026-11-10` |
+| 214 | **C Toggle Bit** | [Read Full Lesson →](https://a1lab.tech/c/c-toggle-bit) | `2026-11-10` |
+| 215 | **C Tokens** | [Read Full Lesson →](https://a1lab.tech/c/c-tokens) | `2026-11-04` |
+| 216 | **C Tolower** | [Read Full Lesson →](https://a1lab.tech/c/c-tolower) | `2026-11-10` |
+| 217 | **C Toupper** | [Read Full Lesson →](https://a1lab.tech/c/c-toupper) | `2026-11-10` |
+| 218 | **C Two Dimensional Array** | [Read Full Lesson →](https://a1lab.tech/c/c-two-dimensional-array) | `2026-11-04` |
+| 219 | **C Type Casting** | [Read Full Lesson →](https://a1lab.tech/c/c-type-casting) | `2026-11-04` |
+| 220 | **C Type Conversion** | [Read Full Lesson →](https://a1lab.tech/c/c-type-conversion) | `2026-11-04` |
+| 221 | **C Typedef Examples** | [Read Full Lesson →](https://a1lab.tech/c/c-typedef-examples) | `2026-11-08` |
+| 222 | **C Typedef With Pointers** | [Read Full Lesson →](https://a1lab.tech/c/c-typedef-with-pointers) | `2026-11-08` |
+| 223 | **C Typedef With Structure** | [Read Full Lesson →](https://a1lab.tech/c/c-typedef-with-structure) | `2026-11-08` |
+| 224 | **C Typedef With Structures** | [Read Full Lesson →](https://a1lab.tech/c/c-typedef-with-structures) | `2026-11-08` |
+| 225 | **C Union Examples** | [Read Full Lesson →](https://a1lab.tech/c/c-union-examples) | `2026-11-08` |
+| 226 | **C Union Introduction** | [Read Full Lesson →](https://a1lab.tech/c/c-union-introduction) | `2026-11-08` |
+| 227 | **C Union Memory Sharing** | [Read Full Lesson →](https://a1lab.tech/c/c-union-memory-sharing) | `2026-11-08` |
+| 228 | **C Union Vs Structure** | [Read Full Lesson →](https://a1lab.tech/c/c-union-vs-structure) | `2026-11-08` |
+| 229 | **C Variable Declaration** | [Read Full Lesson →](https://a1lab.tech/c/c-variable-declaration) | `2026-11-04` |
+| 230 | **C Variable Initialization** | [Read Full Lesson →](https://a1lab.tech/c/c-variable-initialization) | `2026-11-04` |
+| 231 | **C Variable Names** | [Read Full Lesson →](https://a1lab.tech/c/c-variable-names) | `2026-11-04` |
+| 232 | **C Variable Scope** | [Read Full Lesson →](https://a1lab.tech/c/c-variable-scope) | `2026-11-04` |
+| 233 | **C Variable Values** | [Read Full Lesson →](https://a1lab.tech/c/c-variable-values) | `2026-11-04` |
+| 234 | **C Variables** | [Read Full Lesson →](https://a1lab.tech/c/c-variables) | `2026-11-04` |
+| 235 | **C Void Pointer** | [Read Full Lesson →](https://a1lab.tech/c/c-void-pointer) | `2026-11-08` |
+| 236 | **C Volatile Keyword** | [Read Full Lesson →](https://a1lab.tech/c/c-volatile-keyword) | `2026-11-10` |
+| 237 | **C While Loop** | [Read Full Lesson →](https://a1lab.tech/c/c-while-loop) | `2026-11-04` |
+| 238 | **C Wild Pointer** | [Read Full Lesson →](https://a1lab.tech/c/c-wild-pointer) | `2026-11-08` |
+| 239 | **Features Of C** | [Read Full Lesson →](https://a1lab.tech/c/features-of-c) | `2026-11-04` |
+| 240 | **First C Program** | [Read Full Lesson →](https://a1lab.tech/c/first-c-program) | `2026-11-04` |
+| 241 | **History Of C** | [Read Full Lesson →](https://a1lab.tech/c/history-of-c) | `2026-11-04` |
+| 242 | **Why Learn C** | [Read Full Lesson →](https://a1lab.tech/c/why-learn-c) | `2026-11-04` |
