@@ -247,19 +247,20 @@ def build_all():
         start_buttons += f'<a href="{intro_url}"><img src="https://img.shields.io/badge/Start-{badge_name}-{meta["color"]}?style=for-the-badge&logo={meta["logo"]}&logoColor={meta["logo_color"]}" alt="Start {meta["name"]}" /></a>\n'
         faq_blocks += f"### {meta['emoji']} {meta['faq_q']}\n{meta['faq_a']}  \n👉 **Full Guide:** [Start {meta['name']} Course on A1Lab]({intro_url}) · [Browse All {len(items)} {meta['name']} Lessons](courses/{k}-course-index.md)\n\n"
 
-    recent = sorted([u for u in all_urls if u[1]], key=lambda x: x[1], reverse=True)[:15]
+  recent = sorted([u for u in all_urls if u[1]], key=lambda x: x[1], reverse=True)[:15]
     if not recent:
         recent = all_urls[-15:]
     recent_table = "| Newly Added / Updated Lesson | Direct A1Lab Link | Date |\n| :--- | :--- | :---: |\n"
     for u, m in recent:
         recent_table += f"| **{slug_to_title(u)}** | [Open Tutorial →]({u}) | `{m or today}` |\n"
 
-    readme = f"""# A1Lab Learning Resources — Free Programming Courses, Roadmaps & Cheat Sheets
+    readme = f"""<meta name="google-site-verification" content="I873q6YVKPbmgKkXQG1ug4rdeE2LVQ706q5ihJm3LAg" />
+
+# A1Lab Learning Resources — Free Programming Courses, Roadmaps & Cheat Sheets
 
 <div align="center">
 
 # 🎓 Free Programming Roadmaps, Cheat Sheets & Developer Resources
-
 ### Learn. Code. Practice. Build.
 
 An open, **auto-synced** programming knowledge hub indexing **{total_lessons}+ free tutorials** across **{total_courses} core technologies** from **[A1Lab]({SITE_URL})**.
