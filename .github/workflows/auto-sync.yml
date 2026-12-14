@@ -2,8 +2,8 @@ name: Auto-Sync All A1Lab Courses
 
 on:
   schedule:
-    - cron: '0 */6 * * *'  # Har 6 ghante baad khud chalega
-  workflow_dispatch:      # Manual "Run workflow" button bhi milega
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -20,12 +20,12 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Generate Latest README, Course Indexes & llms.txt
+      - name: Generate Full SEO/AEO/GEO Hub
         run: python update_hub.py
 
-      - name: Push Changes Automatically
+      - name: Push All Updated Files
         run: |
           git config --global user.name "A1Lab Bot"
           git config --global user.email "bot@a1lab.tech"
-          git add README.md llms.txt courses/
-          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: auto-update latest courses and URLs" && git push)
+          git add README.md llms.txt llms-full.txt CITATION.cff _config.yml sitemap.xml courses/
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: auto-sync SEO/AEO/GEO indexes & courses" && git push)
