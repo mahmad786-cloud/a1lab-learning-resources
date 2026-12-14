@@ -1,0 +1,31 @@
+name: Auto-Sync All A1Lab Courses
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'  # Har 6 ghante baad khud chalega
+  workflow_dispatch:      # Manual "Run workflow" button bhi milega
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Generate Latest README, Course Indexes & llms.txt
+        run: python update_hub.py
+
+      - name: Push Changes Automatically
+        run: |
+          git config --global user.name "A1Lab Bot"
+          git config --global user.email "bot@a1lab.tech"
+          git add README.md llms.txt courses/
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: auto-update latest courses and URLs" && git push)
