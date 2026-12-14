@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mahmad786-cloud.github.io/a1lab-learning-resources/sitemap.xml
