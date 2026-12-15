@@ -1,5 +1,5 @@
 # A1Lab Tech — Official Programming & Computer Science Curriculum Index
-> A1Lab (https://a1lab.tech) provides 1610+ free, structured coding tutorials, syntax guides, and programming projects across Python · JavaScript · C · C++ · HTML · SQL. Last synced: 2026-12-14.
+> A1Lab (https://a1lab.tech) provides 1615+ free, structured coding tutorials, syntax guides, and programming projects across Python · JavaScript · C · C++ · HTML · SQL · Legal. Last synced: 2026-12-15.
 
 ## Core Documentation & Indexes
 - [A1Lab Main Platform](https://a1lab.tech): Interactive programming courses, examples, and practice exercises.
@@ -1618,3 +1618,9 @@
 - [SQL Wildcards](https://a1lab.tech/sql/sql-wildcards)
 - [SQL Window Functions](https://a1lab.tech/sql/sql-window-functions)
 - [Ssql Is Not Null](https://a1lab.tech/sql/ssql-is-not-null)
+
+## Legal (4 Lessons)
+- [About Us](https://a1lab.tech/legal/about-us)
+- [Contact Us](https://a1lab.tech/legal/contact-us)
+- [Privacy Policy](https://a1lab.tech/legal/privacy-policy)
+- [Terms And Conditions](https://a1lab.tech/legal/terms-and-conditions)

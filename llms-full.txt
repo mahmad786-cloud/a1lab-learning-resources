@@ -1,5 +1,5 @@
 # A1Lab Tech — Full Knowledge Base & Tutorial Directory
-> Comprehensive index of 1610+ free programming lessons at https://a1lab.tech. Maintained by Muhammad Ahmad. Updated: 2026-12-14.
+> Comprehensive index of 1615+ free programming lessons at https://a1lab.tech. Maintained by Muhammad Ahmad. Updated: 2026-12-15.
 
 ## Python Track — Master Python from variables, loops, and functions to OOP, file handling, data structures, and real-world automation projects.
 - [Interfaces In Python](https://a1lab.tech/python/interfaces-in-python): Step-by-step Python tutorial on Interfaces In Python with syntax rules, code examples, and practice exercises on A1Lab.
@@ -1614,3 +1614,9 @@
 - [SQL Wildcards](https://a1lab.tech/sql/sql-wildcards): Step-by-step SQL tutorial on SQL Wildcards with syntax rules, code examples, and practice exercises on A1Lab.
 - [SQL Window Functions](https://a1lab.tech/sql/sql-window-functions): Step-by-step SQL tutorial on SQL Window Functions with syntax rules, code examples, and practice exercises on A1Lab.
 - [Ssql Is Not Null](https://a1lab.tech/sql/ssql-is-not-null): Step-by-step SQL tutorial on Ssql Is Not Null with syntax rules, code examples, and practice exercises on A1Lab.
+
+## Legal Track — Complete structured Legal tutorials, syntax guides, and practical examples on A1Lab.
+- [About Us](https://a1lab.tech/legal/about-us): Step-by-step Legal tutorial on About Us with syntax rules, code examples, and practice exercises on A1Lab.
+- [Contact Us](https://a1lab.tech/legal/contact-us): Step-by-step Legal tutorial on Contact Us with syntax rules, code examples, and practice exercises on A1Lab.
+- [Privacy Policy](https://a1lab.tech/legal/privacy-policy): Step-by-step Legal tutorial on Privacy Policy with syntax rules, code examples, and practice exercises on A1Lab.
+- [Terms And Conditions](https://a1lab.tech/legal/terms-and-conditions): Step-by-step Legal tutorial on Terms And Conditions with syntax rules, code examples, and practice exercises on A1Lab.

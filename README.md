@@ -6,7 +6,7 @@
 
 ### Learn. Code. Practice. Build.
 
-An open, **auto-synced** programming knowledge hub indexing **1610+ free tutorials** across **6 core technologies** from **[A1Lab](https://a1lab.tech)**.
+An open, **auto-synced** programming knowledge hub indexing **1615+ free tutorials** across **7 core technologies** from **[A1Lab](https://a1lab.tech)**.
 
 <br>
 
@@ -19,14 +19,14 @@ An open, **auto-synced** programming knowledge hub indexing **1610+ free tutoria
 
 <br><br>
 
-<img src="https://img.shields.io/badge/Active_Courses-6-7B61FF?style=flat-square" alt="Active Courses" />
-<img src="https://img.shields.io/badge/Live_Lessons-1610+-04AA6D?style=flat-square" alt="Live Lessons" />
-<img src="https://img.shields.io/badge/Auto_Synced-2026-12-14-0EA5E9?style=flat-square" alt="Auto Synced" />
+<img src="https://img.shields.io/badge/Active_Courses-7-7B61FF?style=flat-square" alt="Active Courses" />
+<img src="https://img.shields.io/badge/Live_Lessons-1615+-04AA6D?style=flat-square" alt="Live Lessons" />
+<img src="https://img.shields.io/badge/Auto_Synced-2026-12-15-0EA5E9?style=flat-square" alt="Auto Synced" />
 <img src="https://img.shields.io/badge/AI_Index-llms.txt_Ready-F59E0B?style=flat-square" alt="llms.txt Ready" />
 
 <br><br>
 
-<strong>Python · JavaScript · C · C++ · HTML · SQL</strong>
+<strong>Python · JavaScript · C · C++ · HTML · SQL · Legal</strong>
 
 </div>
 
@@ -34,7 +34,7 @@ An open, **auto-synced** programming knowledge hub indexing **1610+ free tutoria
 
 ## 💡 Quick Overview: What is A1Lab Tech?
 
-**A1Lab Tech ([a1lab.tech](https://a1lab.tech))** is a free computer science and programming learning platform built for students, self-taught developers, and software engineers. It provides **1610+ structured lessons, syntax cheat sheets, coding examples, and practice exercises** across Python · JavaScript · C · C++ · HTML · SQL.
+**A1Lab Tech ([a1lab.tech](https://a1lab.tech))** is a free computer science and programming learning platform built for students, self-taught developers, and software engineers. It provides **1615+ structured lessons, syntax cheat sheets, coding examples, and practice exercises** across Python · JavaScript · C · C++ · HTML · SQL · Legal.
 
 - **AI & Search Engine Indexes:** [`llms.txt`](llms.txt) · [`llms-full.txt`](llms-full.txt) · [`sitemap.xml`](sitemap.xml)
 - **Live Documentation Hub:** [https://mahmad786-cloud.github.io/a1lab-learning-resources](https://mahmad786-cloud.github.io/a1lab-learning-resources)
@@ -130,12 +130,27 @@ An open, **auto-synced** programming knowledge hub indexing **1610+ free tutoria
 </p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<h2 align="center">📘 Legal (4 Lessons)</h2>
+<p align="center">Complete structured Legal tutorials, syntax guides, and practical examples on A1Lab.</p>
+<p align="center">
+  <a href="courses/legal-course-index.md">
+    <img src="https://img.shields.io/badge/COURSE_INDEX-Legal_4_Lessons-04AA6D?style=for-the-badge&logo=bookstack&logoColor=white" alt="Legal Course Index">
+  </a>
+</p>
+<p align="center">
+  <a href="https://a1lab.tech/legal/about-us"><strong>Start Legal on A1Lab →</strong></a>
+</p>
+</td>
+<td width="50%"></td>
+</tr>
 </table>
 
 
 ---
 
-## 🎓 Complete Course Indexes (1610+ Live Tutorials)
+## 🎓 Complete Course Indexes (1615+ Live Tutorials)
 
 | Language / Track | Live Lessons | Auto-Synced Index | Start Track |
 | :--- | :---: | :--- | :--- |
@@ -145,6 +160,7 @@ An open, **auto-synced** programming knowledge hub indexing **1610+ free tutoria
 | ⚙️ **C++** | **224** | [C++ Course Index →](courses/cpp-course-index.md) | [Start C++ →](https://a1lab.tech/cpp/cpp-dynamic-memory-introduction) |
 | 🌐 **HTML** | **212** | [HTML Course Index →](courses/html-course-index.md) | [Start HTML →](https://a1lab.tech/html/html-aria-introduction) |
 | 🗄️ **SQL** | **207** | [SQL Course Index →](courses/sql-course-index.md) | [Start SQL →](https://a1lab.tech/sql/sql-introduction) |
+| 📘 **Legal** | **4** | [Legal Course Index →](courses/legal-course-index.md) | [Start Legal →](https://a1lab.tech/legal/about-us) |
 
 
 ---
@@ -175,6 +191,10 @@ Tags like <article>, <section>, <nav>, and <main> help search engines and screen
 Practice INNER, LEFT, RIGHT, and FULL OUTER JOINS alongside aggregate functions and indexing with step-by-step query breakdowns on A1Lab.  
 👉 **Full Guide:** [Start SQL Course on A1Lab](https://a1lab.tech/sql/sql-introduction) · [Browse All 207 SQL Lessons](courses/sql-course-index.md)
 
+### 📘 Where can I learn Legal step-by-step for free?
+Explore A1Lab's structured Legal curriculum with clear explanations, runnable code examples, and practice problems.  
+👉 **Full Guide:** [Start Legal Course on A1Lab](https://a1lab.tech/legal/about-us) · [Browse All 4 Legal Lessons](courses/legal-course-index.md)
+
 
 
 ---
@@ -183,21 +203,21 @@ Practice INNER, LEFT, RIGHT, and FULL OUTER JOINS alongside aggregate functions 
 
 | Newly Added / Updated Lesson | Direct A1Lab Link | Date |
 | :--- | :--- | :---: |
-| **Home** | [Open Tutorial →](https://a1lab.tech/) | `2026-12-14` |
-| **Problems** | [Open Tutorial →](https://a1lab.tech/problems) | `2026-12-14` |
-| **C** | [Open Tutorial →](https://a1lab.tech/c) | `2026-12-13` |
-| **C++** | [Open Tutorial →](https://a1lab.tech/cpp) | `2026-12-13` |
-| **HTML** | [Open Tutorial →](https://a1lab.tech/html) | `2026-12-13` |
-| **Javascript** | [Open Tutorial →](https://a1lab.tech/javascript) | `2026-12-13` |
-| **Abortcontroller** | [Open Tutorial →](https://a1lab.tech/javascript/abortcontroller) | `2026-12-13` |
-| **Abstraction** | [Open Tutorial →](https://a1lab.tech/javascript/abstraction) | `2026-12-13` |
-| **Accessibility** | [Open Tutorial →](https://a1lab.tech/javascript/accessibility) | `2026-12-13` |
-| **Accessing Array Items** | [Open Tutorial →](https://a1lab.tech/javascript/accessing-array-items) | `2026-12-13` |
-| **Addeventlistener** | [Open Tutorial →](https://a1lab.tech/javascript/addeventlistener) | `2026-12-13` |
-| **Adding Elements** | [Open Tutorial →](https://a1lab.tech/javascript/adding-elements) | `2026-12-13` |
-| **Anonymous Functions** | [Open Tutorial →](https://a1lab.tech/javascript/anonymous-functions) | `2026-12-13` |
-| **API Errors** | [Open Tutorial →](https://a1lab.tech/javascript/api-errors) | `2026-12-13` |
-| **Arithmetic Operators** | [Open Tutorial →](https://a1lab.tech/javascript/arithmetic-operators) | `2026-12-13` |
+| **Home** | [Open Tutorial →](https://a1lab.tech/) | `2026-12-15` |
+| **HTML** | [Open Tutorial →](https://a1lab.tech/html) | `2026-12-15` |
+| **How HTML Works** | [Open Tutorial →](https://a1lab.tech/html/how-html-works) | `2026-12-15` |
+| **HTML Abbreviations** | [Open Tutorial →](https://a1lab.tech/html/html-abbreviations) | `2026-12-15` |
+| **HTML Absolute Urls** | [Open Tutorial →](https://a1lab.tech/html/html-absolute-urls) | `2026-12-15` |
+| **HTML Address** | [Open Tutorial →](https://a1lab.tech/html/html-address) | `2026-12-15` |
+| **HTML Attributes** | [Open Tutorial →](https://a1lab.tech/html/html-attributes) | `2026-12-15` |
+| **HTML Audio** | [Open Tutorial →](https://a1lab.tech/html/html-audio) | `2026-12-15` |
+| **HTML Audio Attributes** | [Open Tutorial →](https://a1lab.tech/html/html-audio-attributes) | `2026-12-15` |
+| **HTML Bookmark Links** | [Open Tutorial →](https://a1lab.tech/html/html-bookmark-links) | `2026-12-15` |
+| **HTML Character Encoding** | [Open Tutorial →](https://a1lab.tech/html/html-character-encoding) | `2026-12-15` |
+| **HTML Code Elements** | [Open Tutorial →](https://a1lab.tech/html/html-code-elements) | `2026-12-15` |
+| **HTML Comments** | [Open Tutorial →](https://a1lab.tech/html/html-comments) | `2026-12-15` |
+| **HTML Description Lists** | [Open Tutorial →](https://a1lab.tech/html/html-description-lists) | `2026-12-15` |
+| **HTML Doctype** | [Open Tutorial →](https://a1lab.tech/html/html-doctype) | `2026-12-15` |
 
 
 ---
@@ -212,6 +232,7 @@ Practice INNER, LEFT, RIGHT, and FULL OUTER JOINS alongside aggregate functions 
 <a href="https://a1lab.tech/cpp/cpp-dynamic-memory-introduction"><img src="https://img.shields.io/badge/Start-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="Start C++" /></a>
 <a href="https://a1lab.tech/html/html-aria-introduction"><img src="https://img.shields.io/badge/Start-HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="Start HTML" /></a>
 <a href="https://a1lab.tech/sql/sql-introduction"><img src="https://img.shields.io/badge/Start-SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="Start SQL" /></a>
+<a href="https://a1lab.tech/legal/about-us"><img src="https://img.shields.io/badge/Start-Legal-04AA6D?style=for-the-badge&logo=bookstack&logoColor=white" alt="Start Legal" /></a>
 
 
 <br><br>
