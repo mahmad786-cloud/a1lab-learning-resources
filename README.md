@@ -21,7 +21,7 @@ An open, **auto-synced** programming knowledge hub indexing **1615+ free tutoria
 
 <img src="https://img.shields.io/badge/Active_Courses-7-7B61FF?style=flat-square" alt="Active Courses" />
 <img src="https://img.shields.io/badge/Live_Lessons-1615+-04AA6D?style=flat-square" alt="Live Lessons" />
-<img src="https://img.shields.io/badge/Auto_Synced-2026-12-15-0EA5E9?style=flat-square" alt="Auto Synced" />
+<img src="https://img.shields.io/badge/Auto_Synced-2026-12-16-0EA5E9?style=flat-square" alt="Auto Synced" />
 <img src="https://img.shields.io/badge/AI_Index-llms.txt_Ready-F59E0B?style=flat-square" alt="llms.txt Ready" />
 
 <br><br>
@@ -203,21 +203,21 @@ Explore A1Lab's structured Legal curriculum with clear explanations, runnable co
 
 | Newly Added / Updated Lesson | Direct A1Lab Link | Date |
 | :--- | :--- | :---: |
-| **Home** | [Open Tutorial →](https://a1lab.tech/) | `2026-12-15` |
+| **Home** | [Open Tutorial →](https://a1lab.tech/) | `2026-12-16` |
+| **Problems** | [Open Tutorial →](https://a1lab.tech/problems) | `2026-12-16` |
 | **HTML** | [Open Tutorial →](https://a1lab.tech/html) | `2026-12-15` |
+| **Block Vs Inline Elements** | [Open Tutorial →](https://a1lab.tech/html/block-vs-inline-elements) | `2026-12-15` |
+| **Clean HTML Code** | [Open Tutorial →](https://a1lab.tech/html/clean-html-code) | `2026-12-15` |
+| **Get And Post Methods** | [Open Tutorial →](https://a1lab.tech/html/get-and-post-methods) | `2026-12-15` |
 | **How HTML Works** | [Open Tutorial →](https://a1lab.tech/html/how-html-works) | `2026-12-15` |
 | **HTML Abbreviations** | [Open Tutorial →](https://a1lab.tech/html/html-abbreviations) | `2026-12-15` |
 | **HTML Absolute Urls** | [Open Tutorial →](https://a1lab.tech/html/html-absolute-urls) | `2026-12-15` |
-| **HTML Address** | [Open Tutorial →](https://a1lab.tech/html/html-address) | `2026-12-15` |
-| **HTML Attributes** | [Open Tutorial →](https://a1lab.tech/html/html-attributes) | `2026-12-15` |
-| **HTML Audio** | [Open Tutorial →](https://a1lab.tech/html/html-audio) | `2026-12-15` |
-| **HTML Audio Attributes** | [Open Tutorial →](https://a1lab.tech/html/html-audio-attributes) | `2026-12-15` |
-| **HTML Bookmark Links** | [Open Tutorial →](https://a1lab.tech/html/html-bookmark-links) | `2026-12-15` |
-| **HTML Character Encoding** | [Open Tutorial →](https://a1lab.tech/html/html-character-encoding) | `2026-12-15` |
-| **HTML Code Elements** | [Open Tutorial →](https://a1lab.tech/html/html-code-elements) | `2026-12-15` |
-| **HTML Comments** | [Open Tutorial →](https://a1lab.tech/html/html-comments) | `2026-12-15` |
-| **HTML Description Lists** | [Open Tutorial →](https://a1lab.tech/html/html-description-lists) | `2026-12-15` |
-| **HTML Doctype** | [Open Tutorial →](https://a1lab.tech/html/html-doctype) | `2026-12-15` |
+| **HTML Accessibility Testing** | [Open Tutorial →](https://a1lab.tech/html/html-accessibility-testing) | `2026-12-15` |
+| **HTML Accessible Forms** | [Open Tutorial →](https://a1lab.tech/html/html-accessible-forms) | `2026-12-15` |
+| **HTML Accessible Headings** | [Open Tutorial →](https://a1lab.tech/html/html-accessible-headings) | `2026-12-15` |
+| **HTML Accessible Images** | [Open Tutorial →](https://a1lab.tech/html/html-accessible-images) | `2026-12-15` |
+| **HTML Accessible Links** | [Open Tutorial →](https://a1lab.tech/html/html-accessible-links) | `2026-12-15` |
+| **HTML Accessible Tables** | [Open Tutorial →](https://a1lab.tech/html/html-accessible-tables) | `2026-12-15` |
 
 
 ---
