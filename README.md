@@ -204,20 +204,20 @@ Explore A1Lab's structured Legal curriculum with clear explanations, runnable co
 | Newly Added / Updated Lesson | Direct A1Lab Link | Date |
 | :--- | :--- | :---: |
 | **Home** | [Open Tutorial →](https://a1lab.tech/) | `2026-12-16` |
+| **About Us** | [Open Tutorial →](https://a1lab.tech/legal/about-us) | `2026-12-16` |
+| **Contact Us** | [Open Tutorial →](https://a1lab.tech/legal/contact-us) | `2026-12-16` |
+| **Terms And Conditions** | [Open Tutorial →](https://a1lab.tech/legal/terms-and-conditions) | `2026-12-16` |
 | **Problems** | [Open Tutorial →](https://a1lab.tech/problems) | `2026-12-16` |
-| **HTML** | [Open Tutorial →](https://a1lab.tech/html) | `2026-12-15` |
-| **Block Vs Inline Elements** | [Open Tutorial →](https://a1lab.tech/html/block-vs-inline-elements) | `2026-12-15` |
-| **Clean HTML Code** | [Open Tutorial →](https://a1lab.tech/html/clean-html-code) | `2026-12-15` |
-| **Get And Post Methods** | [Open Tutorial →](https://a1lab.tech/html/get-and-post-methods) | `2026-12-15` |
-| **How HTML Works** | [Open Tutorial →](https://a1lab.tech/html/how-html-works) | `2026-12-15` |
-| **HTML Abbreviations** | [Open Tutorial →](https://a1lab.tech/html/html-abbreviations) | `2026-12-15` |
-| **HTML Absolute Urls** | [Open Tutorial →](https://a1lab.tech/html/html-absolute-urls) | `2026-12-15` |
-| **HTML Accessibility Testing** | [Open Tutorial →](https://a1lab.tech/html/html-accessibility-testing) | `2026-12-15` |
-| **HTML Accessible Forms** | [Open Tutorial →](https://a1lab.tech/html/html-accessible-forms) | `2026-12-15` |
-| **HTML Accessible Headings** | [Open Tutorial →](https://a1lab.tech/html/html-accessible-headings) | `2026-12-15` |
-| **HTML Accessible Images** | [Open Tutorial →](https://a1lab.tech/html/html-accessible-images) | `2026-12-15` |
-| **HTML Accessible Links** | [Open Tutorial →](https://a1lab.tech/html/html-accessible-links) | `2026-12-15` |
-| **HTML Accessible Tables** | [Open Tutorial →](https://a1lab.tech/html/html-accessible-tables) | `2026-12-15` |
+| **Interfaces In Python** | [Open Tutorial →](https://a1lab.tech/python/interfaces-in-python) | `2026-12-16` |
+| **Python Abc Module** | [Open Tutorial →](https://a1lab.tech/python/python-abc-module) | `2026-12-16` |
+| **Python Absolute Imports** | [Open Tutorial →](https://a1lab.tech/python/python-absolute-imports) | `2026-12-16` |
+| **Python Abstract Classes** | [Open Tutorial →](https://a1lab.tech/python/python-abstract-classes) | `2026-12-16` |
+| **Python Abstraction** | [Open Tutorial →](https://a1lab.tech/python/python-abstraction) | `2026-12-16` |
+| **Python Abstractmethod** | [Open Tutorial →](https://a1lab.tech/python/python-abstractmethod) | `2026-12-16` |
+| **Python Access Dictionary Items** | [Open Tutorial →](https://a1lab.tech/python/python-access-dictionary-items) | `2026-12-16` |
+| **Python Access List Items** | [Open Tutorial →](https://a1lab.tech/python/python-access-list-items) | `2026-12-16` |
+| **Python Access Tuple Items** | [Open Tutorial →](https://a1lab.tech/python/python-access-tuple-items) | `2026-12-16` |
+| **Python Add Dictionary Items** | [Open Tutorial →](https://a1lab.tech/python/python-add-dictionary-items) | `2026-12-16` |
 
 
 ---

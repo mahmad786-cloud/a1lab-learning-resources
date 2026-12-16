@@ -13,10 +13,10 @@ Complete structured Legal tutorials, syntax guides, and practical examples on A1
 
 | # | Lesson Topic | Summary & Focus | Direct A1Lab Link | Updated |
 | :--- | :--- | :--- | :--- | :---: |
-| 1 | **About Us** | Legal syntax & examples for About Us | [Study on A1Lab →](https://a1lab.tech/legal/about-us) | `2026-12-14` |
-| 2 | **Contact Us** | Legal syntax & examples for Contact Us | [Study on A1Lab →](https://a1lab.tech/legal/contact-us) | `2026-12-14` |
+| 1 | **About Us** | Legal syntax & examples for About Us | [Study on A1Lab →](https://a1lab.tech/legal/about-us) | `2026-12-16` |
+| 2 | **Contact Us** | Legal syntax & examples for Contact Us | [Study on A1Lab →](https://a1lab.tech/legal/contact-us) | `2026-12-16` |
 | 3 | **Privacy Policy** | Legal syntax & examples for Privacy Policy | [Study on A1Lab →](https://a1lab.tech/legal/privacy-policy) | `2026-12-14` |
-| 4 | **Terms And Conditions** | Legal syntax & examples for Terms And Conditions | [Study on A1Lab →](https://a1lab.tech/legal/terms-and-conditions) | `2026-12-14` |
+| 4 | **Terms And Conditions** | Legal syntax & examples for Terms And Conditions | [Study on A1Lab →](https://a1lab.tech/legal/terms-and-conditions) | `2026-12-16` |
 
 ---
 
