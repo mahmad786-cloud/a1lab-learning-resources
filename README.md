@@ -204,20 +204,20 @@ Explore A1Lab's structured Legal curriculum with clear explanations, runnable co
 | Newly Added / Updated Lesson | Direct A1Lab Link | Date |
 | :--- | :--- | :---: |
 | **Home** | [Open Tutorial →](https://a1lab.tech/) | `2026-12-17` |
-| **C Vs C++** | [Open Tutorial →](https://a1lab.tech/cpp/c-vs-cpp) | `2026-12-17` |
-| **C++ Abstract Classes** | [Open Tutorial →](https://a1lab.tech/cpp/cpp-abstract-classes) | `2026-12-17` |
-| **C++ Abstraction** | [Open Tutorial →](https://a1lab.tech/cpp/cpp-abstraction) | `2026-12-17` |
-| **C++ Access Control** | [Open Tutorial →](https://a1lab.tech/cpp/cpp-access-control) | `2026-12-17` |
-| **C++ Access Specifiers** | [Open Tutorial →](https://a1lab.tech/cpp/cpp-access-specifiers) | `2026-12-17` |
-| **C++ Appending Files** | [Open Tutorial →](https://a1lab.tech/cpp/cpp-appending-files) | `2026-12-17` |
-| **C++ Arguments** | [Open Tutorial →](https://a1lab.tech/cpp/cpp-arguments) | `2026-12-17` |
-| **C++ Arithmetic Operators** | [Open Tutorial →](https://a1lab.tech/cpp/cpp-arithmetic-operators) | `2026-12-17` |
-| **C++ Array Initialization** | [Open Tutorial →](https://a1lab.tech/cpp/cpp-array-initialization) | `2026-12-17` |
-| **C++ Array Of Objects** | [Open Tutorial →](https://a1lab.tech/cpp/cpp-array-of-objects) | `2026-12-17` |
-| **C++ Arrays** | [Open Tutorial →](https://a1lab.tech/cpp/cpp-arrays) | `2026-12-17` |
-| **C++ Assignment Operators** | [Open Tutorial →](https://a1lab.tech/cpp/cpp-assignment-operators) | `2026-12-17` |
-| **C++ Associativity** | [Open Tutorial →](https://a1lab.tech/cpp/cpp-associativity) | `2026-12-17` |
-| **C++ Auto Keyword** | [Open Tutorial →](https://a1lab.tech/cpp/cpp-auto-keyword) | `2026-12-17` |
+| **Applications Of C** | [Open Tutorial →](https://a1lab.tech/c/applications-of-c) | `2026-12-17` |
+| **C Abs** | [Open Tutorial →](https://a1lab.tech/c/c-abs) | `2026-12-17` |
+| **C Access Array Elements** | [Open Tutorial →](https://a1lab.tech/c/c-access-array-elements) | `2026-12-17` |
+| **C Access Structure Members** | [Open Tutorial →](https://a1lab.tech/c/c-access-structure-members) | `2026-12-17` |
+| **C Argc** | [Open Tutorial →](https://a1lab.tech/c/c-argc) | `2026-12-17` |
+| **C Argv** | [Open Tutorial →](https://a1lab.tech/c/c-argv) | `2026-12-17` |
+| **C Arithmetic Operators** | [Open Tutorial →](https://a1lab.tech/c/c-arithmetic-operators) | `2026-12-17` |
+| **C Array Of Strings** | [Open Tutorial →](https://a1lab.tech/c/c-array-of-strings) | `2026-12-17` |
+| **C Assignment Operators** | [Open Tutorial →](https://a1lab.tech/c/c-assignment-operators) | `2026-12-17` |
+| **C Atof** | [Open Tutorial →](https://a1lab.tech/c/c-atof) | `2026-12-17` |
+| **C Atoi** | [Open Tutorial →](https://a1lab.tech/c/c-atoi) | `2026-12-17` |
+| **C Auto Storage Class** | [Open Tutorial →](https://a1lab.tech/c/c-auto-storage-class) | `2026-12-17` |
+| **C Bit Masking** | [Open Tutorial →](https://a1lab.tech/c/c-bit-masking) | `2026-12-17` |
+| **C Bitwise Operators** | [Open Tutorial →](https://a1lab.tech/c/c-bitwise-operators) | `2026-12-17` |
 
 
 ---
