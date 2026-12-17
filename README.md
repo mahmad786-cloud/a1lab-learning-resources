@@ -21,7 +21,7 @@ An open, **auto-synced** programming knowledge hub indexing **1615+ free tutoria
 
 <img src="https://img.shields.io/badge/Active_Courses-7-7B61FF?style=flat-square" alt="Active Courses" />
 <img src="https://img.shields.io/badge/Live_Lessons-1615+-04AA6D?style=flat-square" alt="Live Lessons" />
-<img src="https://img.shields.io/badge/Auto_Synced-2026-12-16-0EA5E9?style=flat-square" alt="Auto Synced" />
+<img src="https://img.shields.io/badge/Auto_Synced-2026-12-17-0EA5E9?style=flat-square" alt="Auto Synced" />
 <img src="https://img.shields.io/badge/AI_Index-llms.txt_Ready-F59E0B?style=flat-square" alt="llms.txt Ready" />
 
 <br><br>
@@ -203,21 +203,21 @@ Explore A1Lab's structured Legal curriculum with clear explanations, runnable co
 
 | Newly Added / Updated Lesson | Direct A1Lab Link | Date |
 | :--- | :--- | :---: |
-| **Home** | [Open Tutorial →](https://a1lab.tech/) | `2026-12-16` |
-| **About Us** | [Open Tutorial →](https://a1lab.tech/legal/about-us) | `2026-12-16` |
-| **Contact Us** | [Open Tutorial →](https://a1lab.tech/legal/contact-us) | `2026-12-16` |
-| **Terms And Conditions** | [Open Tutorial →](https://a1lab.tech/legal/terms-and-conditions) | `2026-12-16` |
-| **Problems** | [Open Tutorial →](https://a1lab.tech/problems) | `2026-12-16` |
-| **Interfaces In Python** | [Open Tutorial →](https://a1lab.tech/python/interfaces-in-python) | `2026-12-16` |
-| **Python Abc Module** | [Open Tutorial →](https://a1lab.tech/python/python-abc-module) | `2026-12-16` |
-| **Python Absolute Imports** | [Open Tutorial →](https://a1lab.tech/python/python-absolute-imports) | `2026-12-16` |
-| **Python Abstract Classes** | [Open Tutorial →](https://a1lab.tech/python/python-abstract-classes) | `2026-12-16` |
-| **Python Abstraction** | [Open Tutorial →](https://a1lab.tech/python/python-abstraction) | `2026-12-16` |
-| **Python Abstractmethod** | [Open Tutorial →](https://a1lab.tech/python/python-abstractmethod) | `2026-12-16` |
-| **Python Access Dictionary Items** | [Open Tutorial →](https://a1lab.tech/python/python-access-dictionary-items) | `2026-12-16` |
-| **Python Access List Items** | [Open Tutorial →](https://a1lab.tech/python/python-access-list-items) | `2026-12-16` |
-| **Python Access Tuple Items** | [Open Tutorial →](https://a1lab.tech/python/python-access-tuple-items) | `2026-12-16` |
-| **Python Add Dictionary Items** | [Open Tutorial →](https://a1lab.tech/python/python-add-dictionary-items) | `2026-12-16` |
+| **Home** | [Open Tutorial →](https://a1lab.tech/) | `2026-12-17` |
+| **C Vs C++** | [Open Tutorial →](https://a1lab.tech/cpp/c-vs-cpp) | `2026-12-17` |
+| **C++ Abstract Classes** | [Open Tutorial →](https://a1lab.tech/cpp/cpp-abstract-classes) | `2026-12-17` |
+| **C++ Abstraction** | [Open Tutorial →](https://a1lab.tech/cpp/cpp-abstraction) | `2026-12-17` |
+| **C++ Access Control** | [Open Tutorial →](https://a1lab.tech/cpp/cpp-access-control) | `2026-12-17` |
+| **C++ Access Specifiers** | [Open Tutorial →](https://a1lab.tech/cpp/cpp-access-specifiers) | `2026-12-17` |
+| **C++ Appending Files** | [Open Tutorial →](https://a1lab.tech/cpp/cpp-appending-files) | `2026-12-17` |
+| **C++ Arguments** | [Open Tutorial →](https://a1lab.tech/cpp/cpp-arguments) | `2026-12-17` |
+| **C++ Arithmetic Operators** | [Open Tutorial →](https://a1lab.tech/cpp/cpp-arithmetic-operators) | `2026-12-17` |
+| **C++ Array Initialization** | [Open Tutorial →](https://a1lab.tech/cpp/cpp-array-initialization) | `2026-12-17` |
+| **C++ Array Of Objects** | [Open Tutorial →](https://a1lab.tech/cpp/cpp-array-of-objects) | `2026-12-17` |
+| **C++ Arrays** | [Open Tutorial →](https://a1lab.tech/cpp/cpp-arrays) | `2026-12-17` |
+| **C++ Assignment Operators** | [Open Tutorial →](https://a1lab.tech/cpp/cpp-assignment-operators) | `2026-12-17` |
+| **C++ Associativity** | [Open Tutorial →](https://a1lab.tech/cpp/cpp-associativity) | `2026-12-17` |
+| **C++ Auto Keyword** | [Open Tutorial →](https://a1lab.tech/cpp/cpp-auto-keyword) | `2026-12-17` |
 
 
 ---
