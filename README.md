@@ -21,7 +21,7 @@ An open, **auto-synced** programming knowledge hub indexing **1615+ free tutoria
 
 <img src="https://img.shields.io/badge/Active_Courses-7-7B61FF?style=flat-square" alt="Active Courses" />
 <img src="https://img.shields.io/badge/Live_Lessons-1615+-04AA6D?style=flat-square" alt="Live Lessons" />
-<img src="https://img.shields.io/badge/Auto_Synced-2026-12-18-0EA5E9?style=flat-square" alt="Auto Synced" />
+<img src="https://img.shields.io/badge/Auto_Synced-2026-12-19-0EA5E9?style=flat-square" alt="Auto Synced" />
 <img src="https://img.shields.io/badge/AI_Index-llms.txt_Ready-F59E0B?style=flat-square" alt="llms.txt Ready" />
 
 <br><br>
@@ -203,8 +203,8 @@ Explore A1Lab's structured Legal curriculum with clear explanations, runnable co
 
 | Newly Added / Updated Lesson | Direct A1Lab Link | Date |
 | :--- | :--- | :---: |
-| **Home** | [Open Tutorial →](https://a1lab.tech/) | `2026-12-18` |
-| **Problems** | [Open Tutorial →](https://a1lab.tech/problems) | `2026-12-18` |
+| **Home** | [Open Tutorial →](https://a1lab.tech/) | `2026-12-19` |
+| **Problems** | [Open Tutorial →](https://a1lab.tech/problems) | `2026-12-19` |
 | **Applications Of C** | [Open Tutorial →](https://a1lab.tech/c/applications-of-c) | `2026-12-17` |
 | **C Abs** | [Open Tutorial →](https://a1lab.tech/c/c-abs) | `2026-12-17` |
 | **C Access Array Elements** | [Open Tutorial →](https://a1lab.tech/c/c-access-array-elements) | `2026-12-17` |
