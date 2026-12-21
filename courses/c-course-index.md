@@ -1,6 +1,6 @@
 # 🔵 C Complete Course Index (242 Free Tutorials & Code Examples)
 
-> **Official Directory:** [A1Lab C Track](https://a1lab.tech/c/c-dynamic-memory-introduction) · **Last Synced:** `2026-12-20` · **Total Lessons:** `242`
+> **Official Directory:** [A1Lab C Track](https://a1lab.tech/c/c-dynamic-memory-introduction) · **Last Synced:** `2026-12-21` · **Total Lessons:** `242`
 
 ## Quick Answer: What does the A1Lab C Course Cover?
 Foundational C programming tutorials covering memory management, arrays, strings, pointers, structs, unions, and low-level file operations. Every tutorial includes beginner-friendly explanations, syntax breakdowns, and practical code examples.

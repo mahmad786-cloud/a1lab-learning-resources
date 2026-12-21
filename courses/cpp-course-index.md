@@ -1,6 +1,6 @@
 # ⚙️ C++ Complete Course Index (224 Free Tutorials & Code Examples)
 
-> **Official Directory:** [A1Lab C++ Track](https://a1lab.tech/cpp/cpp-dynamic-memory-introduction) · **Last Synced:** `2026-12-20` · **Total Lessons:** `224`
+> **Official Directory:** [A1Lab C++ Track](https://a1lab.tech/cpp/cpp-dynamic-memory-introduction) · **Last Synced:** `2026-12-21` · **Total Lessons:** `224`
 
 ## Quick Answer: What does the A1Lab C++ Course Cover?
 Comprehensive C++ guide covering pointers, dynamic memory, classes, inheritance, polymorphism, templates, and the Standard Template Library (STL). Every tutorial includes beginner-friendly explanations, syntax breakdowns, and practical code examples.
