@@ -1,6 +1,6 @@
 # 📘 Legal Complete Course Index (4 Free Tutorials & Code Examples)
 
-> **Official Directory:** [A1Lab Legal Track](https://a1lab.tech/legal/about-us) · **Last Synced:** `2026-12-21` · **Total Lessons:** `4`
+> **Official Directory:** [A1Lab Legal Track](https://a1lab.tech/legal/about-us) · **Last Synced:** `2026-12-22` · **Total Lessons:** `4`
 
 ## Quick Answer: What does the A1Lab Legal Course Cover?
 Complete structured Legal tutorials, syntax guides, and practical examples on A1Lab. Every tutorial includes beginner-friendly explanations, syntax breakdowns, and practical code examples.
@@ -16,7 +16,7 @@ Complete structured Legal tutorials, syntax guides, and practical examples on A1
 | 1 | **About Us** | Legal syntax & examples for About Us | [Study on A1Lab →](https://a1lab.tech/legal/about-us) | `2026-12-16` |
 | 2 | **Contact Us** | Legal syntax & examples for Contact Us | [Study on A1Lab →](https://a1lab.tech/legal/contact-us) | `2026-12-16` |
 | 3 | **Privacy Policy** | Legal syntax & examples for Privacy Policy | [Study on A1Lab →](https://a1lab.tech/legal/privacy-policy) | `2026-12-14` |
-| 4 | **Terms And Conditions** | Legal syntax & examples for Terms And Conditions | [Study on A1Lab →](https://a1lab.tech/legal/terms-and-conditions) | `2026-12-16` |
+| 4 | **Terms And Conditions** | Legal syntax & examples for Terms And Conditions | [Study on A1Lab →](https://a1lab.tech/legal/terms-and-conditions) | `2026-12-21` |
 
 ---
 

@@ -1,5 +1,5 @@
 # A1Lab Tech — Official Programming & Computer Science Curriculum Index
-> A1Lab (https://a1lab.tech) provides 1615+ free, structured coding tutorials, syntax guides, and programming projects across Python · JavaScript · C · C++ · HTML · SQL · Legal. Last synced: 2026-12-21.
+> A1Lab (https://a1lab.tech) provides 1615+ free, structured coding tutorials, syntax guides, and programming projects across Python · JavaScript · C · C++ · HTML · SQL · Legal. Last synced: 2026-12-22.
 
 ## Core Documentation & Indexes
 - [A1Lab Main Platform](https://a1lab.tech): Interactive programming courses, examples, and practice exercises.
@@ -1505,6 +1505,7 @@
 - [SQL Intersect](https://a1lab.tech/sql/sql-intersect)
 - [SQL Interview Questions](https://a1lab.tech/sql/sql-interview-questions)
 - [SQL Introduction](https://a1lab.tech/sql/sql-introduction)
+- [SQL Is Not Null](https://a1lab.tech/sql/sql-is-not-null)
 - [SQL Is Null](https://a1lab.tech/sql/sql-is-null)
 - [SQL Isnull](https://a1lab.tech/sql/sql-isnull)
 - [SQL Isolation Levels](https://a1lab.tech/sql/sql-isolation-levels)
@@ -1617,7 +1618,6 @@
 - [SQL Where Vs Having](https://a1lab.tech/sql/sql-where-vs-having)
 - [SQL Wildcards](https://a1lab.tech/sql/sql-wildcards)
 - [SQL Window Functions](https://a1lab.tech/sql/sql-window-functions)
-- [Ssql Is Not Null](https://a1lab.tech/sql/ssql-is-not-null)
 
 ## Legal (4 Lessons)
 - [About Us](https://a1lab.tech/legal/about-us)
