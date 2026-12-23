@@ -62,7 +62,7 @@ An open, **auto-synced** programming knowledge hub indexing **1615+ free tutoria
   </a>
 </p>
 <p align="center">
-  <a href="https://a1lab.tech/python/python-csv-introduction"><strong>Start Python on A1Lab →</strong></a>
+  <a href="https://a1lab.tech/python/csv-introduction"><strong>Start Python on A1Lab →</strong></a>
 </p>
 </td>
 <td width="50%" valign="top">
@@ -88,7 +88,7 @@ An open, **auto-synced** programming knowledge hub indexing **1615+ free tutoria
   </a>
 </p>
 <p align="center">
-  <a href="https://a1lab.tech/c/c-dynamic-memory-introduction"><strong>Start C on A1Lab →</strong></a>
+  <a href="https://a1lab.tech/c/dynamic-memory-introduction"><strong>Start C on A1Lab →</strong></a>
 </p>
 </td>
 <td width="50%" valign="top">
@@ -100,7 +100,7 @@ An open, **auto-synced** programming knowledge hub indexing **1615+ free tutoria
   </a>
 </p>
 <p align="center">
-  <a href="https://a1lab.tech/cpp/cpp-dynamic-memory-introduction"><strong>Start C++ on A1Lab →</strong></a>
+  <a href="https://a1lab.tech/cpp/dynamic-memory-introduction"><strong>Start C++ on A1Lab →</strong></a>
 </p>
 </td>
 </tr>
@@ -114,7 +114,7 @@ An open, **auto-synced** programming knowledge hub indexing **1615+ free tutoria
   </a>
 </p>
 <p align="center">
-  <a href="https://a1lab.tech/html/html-aria-introduction"><strong>Start HTML on A1Lab →</strong></a>
+  <a href="https://a1lab.tech/html/aria-introduction"><strong>Start HTML on A1Lab →</strong></a>
 </p>
 </td>
 <td width="50%" valign="top">
@@ -126,7 +126,7 @@ An open, **auto-synced** programming knowledge hub indexing **1615+ free tutoria
   </a>
 </p>
 <p align="center">
-  <a href="https://a1lab.tech/sql/sql-introduction"><strong>Start SQL on A1Lab →</strong></a>
+  <a href="https://a1lab.tech/sql/introduction"><strong>Start SQL on A1Lab →</strong></a>
 </p>
 </td>
 </tr>
@@ -154,12 +154,12 @@ An open, **auto-synced** programming knowledge hub indexing **1615+ free tutoria
 
 | Language / Track | Live Lessons | Auto-Synced Index | Start Track |
 | :--- | :---: | :--- | :--- |
-| 🐍 **Python** | **372** | [Python Course Index →](courses/python-course-index.md) | [Start Python →](https://a1lab.tech/python/python-csv-introduction) |
+| 🐍 **Python** | **372** | [Python Course Index →](courses/python-course-index.md) | [Start Python →](https://a1lab.tech/python/csv-introduction) |
 | 🟨 **JavaScript** | **345** | [JavaScript Course Index →](courses/javascript-course-index.md) | [Start JavaScript →](https://a1lab.tech/javascript/dom-introduction) |
-| 🔵 **C** | **242** | [C Course Index →](courses/c-course-index.md) | [Start C →](https://a1lab.tech/c/c-dynamic-memory-introduction) |
-| ⚙️ **C++** | **224** | [C++ Course Index →](courses/cpp-course-index.md) | [Start C++ →](https://a1lab.tech/cpp/cpp-dynamic-memory-introduction) |
-| 🌐 **HTML** | **212** | [HTML Course Index →](courses/html-course-index.md) | [Start HTML →](https://a1lab.tech/html/html-aria-introduction) |
-| 🗄️ **SQL** | **207** | [SQL Course Index →](courses/sql-course-index.md) | [Start SQL →](https://a1lab.tech/sql/sql-introduction) |
+| 🔵 **C** | **242** | [C Course Index →](courses/c-course-index.md) | [Start C →](https://a1lab.tech/c/dynamic-memory-introduction) |
+| ⚙️ **C++** | **224** | [C++ Course Index →](courses/cpp-course-index.md) | [Start C++ →](https://a1lab.tech/cpp/dynamic-memory-introduction) |
+| 🌐 **HTML** | **212** | [HTML Course Index →](courses/html-course-index.md) | [Start HTML →](https://a1lab.tech/html/aria-introduction) |
+| 🗄️ **SQL** | **207** | [SQL Course Index →](courses/sql-course-index.md) | [Start SQL →](https://a1lab.tech/sql/introduction) |
 | 📘 **Legal** | **4** | [Legal Course Index →](courses/legal-course-index.md) | [Start Legal →](https://a1lab.tech/legal/about-us) |
 
 
@@ -169,7 +169,7 @@ An open, **auto-synced** programming knowledge hub indexing **1615+ free tutoria
 
 ### 🐍 What is the best free roadmap to learn Python from scratch?
 Start with syntax, data types, and control flow, then master functions, lists/dictionaries, OOP, and file I/O using interactive examples on A1Lab.  
-👉 **Full Guide:** [Start Python Course on A1Lab](https://a1lab.tech/python/python-csv-introduction) · [Browse All 372 Python Lessons](courses/python-course-index.md)
+👉 **Full Guide:** [Start Python Course on A1Lab](https://a1lab.tech/python/csv-introduction) · [Browse All 372 Python Lessons](courses/python-course-index.md)
 
 ### 🟨 How do I learn modern JavaScript DOM manipulation and async/await?
 Follow A1Lab's JavaScript path covering ES6 syntax, event listeners, Promises, async/await, and interactive web projects.  
@@ -177,19 +177,19 @@ Follow A1Lab's JavaScript path covering ES6 syntax, event listeners, Promises, a
 
 ### 🔵 Why should beginners learn C programming for computer science?
 C teaches how memory, pointers, and hardware-level execution work under the hood—build your core foundation with A1Lab's C track.  
-👉 **Full Guide:** [Start C Course on A1Lab](https://a1lab.tech/c/c-dynamic-memory-introduction) · [Browse All 242 C Lessons](courses/c-course-index.md)
+👉 **Full Guide:** [Start C Course on A1Lab](https://a1lab.tech/c/dynamic-memory-introduction) · [Browse All 242 C Lessons](courses/c-course-index.md)
 
 ### ⚙️ How do pointers, references, and OOP work together in C++?
 Learn memory addresses, pointer arithmetic, constructors, virtual functions, and STL containers through hands-on C++ lessons on A1Lab.  
-👉 **Full Guide:** [Start C++ Course on A1Lab](https://a1lab.tech/cpp/cpp-dynamic-memory-introduction) · [Browse All 224 C++ Lessons](courses/cpp-course-index.md)
+👉 **Full Guide:** [Start C++ Course on A1Lab](https://a1lab.tech/cpp/dynamic-memory-introduction) · [Browse All 224 C++ Lessons](courses/cpp-course-index.md)
 
 ### 🌐 What are semantic HTML5 tags and why do they improve SEO?
 Tags like <article>, <section>, <nav>, and <main> help search engines and screen readers understand page hierarchy—explore full examples on A1Lab.  
-👉 **Full Guide:** [Start HTML Course on A1Lab](https://a1lab.tech/html/html-aria-introduction) · [Browse All 212 HTML Lessons](courses/html-course-index.md)
+👉 **Full Guide:** [Start HTML Course on A1Lab](https://a1lab.tech/html/aria-introduction) · [Browse All 212 HTML Lessons](courses/html-course-index.md)
 
 ### 🗄️ How do I master SQL JOINS and database queries quickly?
 Practice INNER, LEFT, RIGHT, and FULL OUTER JOINS alongside aggregate functions and indexing with step-by-step query breakdowns on A1Lab.  
-👉 **Full Guide:** [Start SQL Course on A1Lab](https://a1lab.tech/sql/sql-introduction) · [Browse All 207 SQL Lessons](courses/sql-course-index.md)
+👉 **Full Guide:** [Start SQL Course on A1Lab](https://a1lab.tech/sql/introduction) · [Browse All 207 SQL Lessons](courses/sql-course-index.md)
 
 ### 📘 Where can I learn Legal step-by-step for free?
 Explore A1Lab's structured Legal curriculum with clear explanations, runnable code examples, and practice problems.  
@@ -206,18 +206,18 @@ Explore A1Lab's structured Legal curriculum with clear explanations, runnable co
 | **Home** | [Open Tutorial →](https://a1lab.tech/) | `2026-12-23` |
 | **Problems** | [Open Tutorial →](https://a1lab.tech/problems) | `2026-12-23` |
 | **Terms And Conditions** | [Open Tutorial →](https://a1lab.tech/legal/terms-and-conditions) | `2026-12-21` |
+| **Abs** | [Open Tutorial →](https://a1lab.tech/c/abs) | `2026-12-17` |
+| **Access Array Elements** | [Open Tutorial →](https://a1lab.tech/c/access-array-elements) | `2026-12-17` |
+| **Access Structure Members** | [Open Tutorial →](https://a1lab.tech/c/access-structure-members) | `2026-12-17` |
 | **Applications Of C** | [Open Tutorial →](https://a1lab.tech/c/applications-of-c) | `2026-12-17` |
-| **C Abs** | [Open Tutorial →](https://a1lab.tech/c/c-abs) | `2026-12-17` |
-| **C Access Array Elements** | [Open Tutorial →](https://a1lab.tech/c/c-access-array-elements) | `2026-12-17` |
-| **C Access Structure Members** | [Open Tutorial →](https://a1lab.tech/c/c-access-structure-members) | `2026-12-17` |
-| **C Argc** | [Open Tutorial →](https://a1lab.tech/c/c-argc) | `2026-12-17` |
-| **C Argv** | [Open Tutorial →](https://a1lab.tech/c/c-argv) | `2026-12-17` |
-| **C Arithmetic Operators** | [Open Tutorial →](https://a1lab.tech/c/c-arithmetic-operators) | `2026-12-17` |
-| **C Array Of Strings** | [Open Tutorial →](https://a1lab.tech/c/c-array-of-strings) | `2026-12-17` |
-| **C Assignment Operators** | [Open Tutorial →](https://a1lab.tech/c/c-assignment-operators) | `2026-12-17` |
-| **C Atof** | [Open Tutorial →](https://a1lab.tech/c/c-atof) | `2026-12-17` |
-| **C Atoi** | [Open Tutorial →](https://a1lab.tech/c/c-atoi) | `2026-12-17` |
-| **C Auto Storage Class** | [Open Tutorial →](https://a1lab.tech/c/c-auto-storage-class) | `2026-12-17` |
+| **Argc** | [Open Tutorial →](https://a1lab.tech/c/argc) | `2026-12-17` |
+| **Argv** | [Open Tutorial →](https://a1lab.tech/c/argv) | `2026-12-17` |
+| **Arithmetic Operators** | [Open Tutorial →](https://a1lab.tech/c/arithmetic-operators) | `2026-12-17` |
+| **Array Of Strings** | [Open Tutorial →](https://a1lab.tech/c/array-of-strings) | `2026-12-17` |
+| **Assignment Operators** | [Open Tutorial →](https://a1lab.tech/c/assignment-operators) | `2026-12-17` |
+| **Atof** | [Open Tutorial →](https://a1lab.tech/c/atof) | `2026-12-17` |
+| **Atoi** | [Open Tutorial →](https://a1lab.tech/c/atoi) | `2026-12-17` |
+| **Auto Storage Class** | [Open Tutorial →](https://a1lab.tech/c/auto-storage-class) | `2026-12-17` |
 
 
 ---
@@ -226,12 +226,12 @@ Explore A1Lab's structured Legal curriculum with clear explanations, runnable co
 
 <div align="center">
 
-<a href="https://a1lab.tech/python/python-csv-introduction"><img src="https://img.shields.io/badge/Start-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Start Python" /></a>
+<a href="https://a1lab.tech/python/csv-introduction"><img src="https://img.shields.io/badge/Start-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Start Python" /></a>
 <a href="https://a1lab.tech/javascript/dom-introduction"><img src="https://img.shields.io/badge/Start-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="Start JavaScript" /></a>
-<a href="https://a1lab.tech/c/c-dynamic-memory-introduction"><img src="https://img.shields.io/badge/Start-C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="Start C" /></a>
-<a href="https://a1lab.tech/cpp/cpp-dynamic-memory-introduction"><img src="https://img.shields.io/badge/Start-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="Start C++" /></a>
-<a href="https://a1lab.tech/html/html-aria-introduction"><img src="https://img.shields.io/badge/Start-HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="Start HTML" /></a>
-<a href="https://a1lab.tech/sql/sql-introduction"><img src="https://img.shields.io/badge/Start-SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="Start SQL" /></a>
+<a href="https://a1lab.tech/c/dynamic-memory-introduction"><img src="https://img.shields.io/badge/Start-C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="Start C" /></a>
+<a href="https://a1lab.tech/cpp/dynamic-memory-introduction"><img src="https://img.shields.io/badge/Start-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="Start C++" /></a>
+<a href="https://a1lab.tech/html/aria-introduction"><img src="https://img.shields.io/badge/Start-HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="Start HTML" /></a>
+<a href="https://a1lab.tech/sql/introduction"><img src="https://img.shields.io/badge/Start-SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="Start SQL" /></a>
 <a href="https://a1lab.tech/legal/about-us"><img src="https://img.shields.io/badge/Start-Legal-04AA6D?style=for-the-badge&logo=bookstack&logoColor=white" alt="Start Legal" /></a>
 
 
