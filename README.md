@@ -26,7 +26,7 @@ An open, **auto-synced** programming knowledge hub indexing **1615+ free tutoria
 
 <br><br>
 
-<strong>Python · JavaScript · C · C++ · HTML · SQL · Legal</strong>
+<strong>Python · JavaScript · C · C++ · HTML · SQL</strong>
 
 </div>
 
@@ -130,15 +130,7 @@ An open, **auto-synced** programming knowledge hub indexing **1615+ free tutoria
 </p>
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-<h2 align="center">📘 Legal (4 Lessons)</h2>
-<p align="center">Complete structured Legal tutorials, syntax guides, and practical examples on A1Lab.</p>
-<p align="center">
-  <a href="courses/legal-course-index.md">
-    <img src="https://img.shields.io/badge/COURSE_INDEX-Legal_4_Lessons-04AA6D?style=for-the-badge&logo=bookstack&logoColor=white" alt="Legal Course Index">
-  </a>
-</p>
+
 <p align="center">
   <a href="https://a1lab.tech/legal/about-us"><strong>Start Legal on A1Lab →</strong></a>
 </p>
