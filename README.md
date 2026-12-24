@@ -232,7 +232,7 @@ Explore A1Lab's structured Legal curriculum with clear explanations, runnable co
 <a href="https://a1lab.tech/cpp/dynamic-memory-introduction"><img src="https://img.shields.io/badge/Start-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="Start C++" /></a>
 <a href="https://a1lab.tech/html/aria-introduction"><img src="https://img.shields.io/badge/Start-HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="Start HTML" /></a>
 <a href="https://a1lab.tech/sql/introduction"><img src="https://img.shields.io/badge/Start-SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="Start SQL" /></a>
-<a href="https://a1lab.tech/legal/about-us"><img src="https://img.shields.io/badge/Start-Legal-04AA6D?style=for-the-badge&logo=bookstack&logoColor=white" alt="Start Legal" /></a>
+
 
 
 <br><br>
