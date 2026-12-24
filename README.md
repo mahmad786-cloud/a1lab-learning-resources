@@ -23,13 +23,10 @@ An open, **auto-synced** programming knowledge hub indexing **1615+ free tutoria
 <img src="https://img.shields.io/badge/Live_Lessons-1615+-04AA6D?style=flat-square" alt="Live Lessons" />
 <img src="https://img.shields.io/badge/Auto_Synced-2026-12-24-0EA5E9?style=flat-square" alt="Auto Synced" />
 <img src="https://img.shields.io/badge/AI_Index-llms.txt_Ready-F59E0B?style=flat-square" alt="llms.txt Ready" />
-<a href="https://doi.org/10.5281/zenodo.25614250">
-  <img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25614250.svg" alt="DOI" />
-</a>
 
 <br><br>
 
-<strong>Python · JavaScript · C · C++ · HTML · SQL</strong>
+<strong>Python · JavaScript · C · C++ · HTML · SQL · Legal</strong>
 
 </div>
 
@@ -41,7 +38,6 @@ An open, **auto-synced** programming knowledge hub indexing **1615+ free tutoria
 
 - **AI & Search Engine Indexes:** [`llms.txt`](llms.txt) · [`llms-full.txt`](llms-full.txt) · [`sitemap.xml`](sitemap.xml)
 - **Live Documentation Hub:** [https://mahmad786-cloud.github.io/a1lab-learning-resources](https://mahmad786-cloud.github.io/a1lab-learning-resources)
-- **Zenodo Archive (Permanent DOI):** [https://doi.org/10.5281/zenodo.25614250](https://doi.org/10.5281/zenodo.25614250)
 
 ---
 
@@ -134,8 +130,21 @@ An open, **auto-synced** programming knowledge hub indexing **1615+ free tutoria
 </p>
 </td>
 </tr>
-
-
+<tr>
+<td width="50%" valign="top">
+<h2 align="center">📘 Legal (4 Lessons)</h2>
+<p align="center">Complete structured Legal tutorials, syntax guides, and practical examples on A1Lab.</p>
+<p align="center">
+  <a href="courses/legal-course-index.md">
+    <img src="https://img.shields.io/badge/COURSE_INDEX-Legal_4_Lessons-04AA6D?style=for-the-badge&logo=bookstack&logoColor=white" alt="Legal Course Index">
+  </a>
+</p>
+<p align="center">
+  <a href="https://a1lab.tech/legal/about-us"><strong>Start Legal on A1Lab →</strong></a>
+</p>
+</td>
+<td width="50%"></td>
+</tr>
 </table>
 
 
@@ -151,7 +160,7 @@ An open, **auto-synced** programming knowledge hub indexing **1615+ free tutoria
 | ⚙️ **C++** | **224** | [C++ Course Index →](courses/cpp-course-index.md) | [Start C++ →](https://a1lab.tech/cpp/dynamic-memory-introduction) |
 | 🌐 **HTML** | **212** | [HTML Course Index →](courses/html-course-index.md) | [Start HTML →](https://a1lab.tech/html/aria-introduction) |
 | 🗄️ **SQL** | **207** | [SQL Course Index →](courses/sql-course-index.md) | [Start SQL →](https://a1lab.tech/sql/introduction) |
-
+| 📘 **Legal** | **4** | [Legal Course Index →](courses/legal-course-index.md) | [Start Legal →](https://a1lab.tech/legal/about-us) |
 
 
 ---
@@ -182,7 +191,9 @@ Tags like <article>, <section>, <nav>, and <main> help search engines and screen
 Practice INNER, LEFT, RIGHT, and FULL OUTER JOINS alongside aggregate functions and indexing with step-by-step query breakdowns on A1Lab.  
 👉 **Full Guide:** [Start SQL Course on A1Lab](https://a1lab.tech/sql/introduction) · [Browse All 207 SQL Lessons](courses/sql-course-index.md)
 
-
+### 📘 Where can I learn Legal step-by-step for free?
+Explore A1Lab's structured Legal curriculum with clear explanations, runnable code examples, and practice problems.  
+👉 **Full Guide:** [Start Legal Course on A1Lab](https://a1lab.tech/legal/about-us) · [Browse All 4 Legal Lessons](courses/legal-course-index.md)
 
 
 
@@ -221,7 +232,7 @@ Practice INNER, LEFT, RIGHT, and FULL OUTER JOINS alongside aggregate functions 
 <a href="https://a1lab.tech/cpp/dynamic-memory-introduction"><img src="https://img.shields.io/badge/Start-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="Start C++" /></a>
 <a href="https://a1lab.tech/html/aria-introduction"><img src="https://img.shields.io/badge/Start-HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="Start HTML" /></a>
 <a href="https://a1lab.tech/sql/introduction"><img src="https://img.shields.io/badge/Start-SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="Start SQL" /></a>
-
+<a href="https://a1lab.tech/legal/about-us"><img src="https://img.shields.io/badge/Start-Legal-04AA6D?style=for-the-badge&logo=bookstack&logoColor=white" alt="Start Legal" /></a>
 
 
 <br><br>
