@@ -21,7 +21,7 @@ An open, **auto-synced** programming knowledge hub indexing **1615+ free tutoria
 
 <img src="https://img.shields.io/badge/Active_Courses-7-7B61FF?style=flat-square" alt="Active Courses" />
 <img src="https://img.shields.io/badge/Live_Lessons-1615+-04AA6D?style=flat-square" alt="Live Lessons" />
-<img src="https://img.shields.io/badge/Auto_Synced-2026-12-23-0EA5E9?style=flat-square" alt="Auto Synced" />
+<img src="https://img.shields.io/badge/Auto_Synced-2026-12-24-0EA5E9?style=flat-square" alt="Auto Synced" />
 <img src="https://img.shields.io/badge/AI_Index-llms.txt_Ready-F59E0B?style=flat-square" alt="llms.txt Ready" />
 
 <br><br>
@@ -203,8 +203,8 @@ Explore A1Lab's structured Legal curriculum with clear explanations, runnable co
 
 | Newly Added / Updated Lesson | Direct A1Lab Link | Date |
 | :--- | :--- | :---: |
-| **Home** | [Open Tutorial →](https://a1lab.tech/) | `2026-12-23` |
-| **Problems** | [Open Tutorial →](https://a1lab.tech/problems) | `2026-12-23` |
+| **Home** | [Open Tutorial →](https://a1lab.tech/) | `2026-12-24` |
+| **Problems** | [Open Tutorial →](https://a1lab.tech/problems) | `2026-12-24` |
 | **Terms And Conditions** | [Open Tutorial →](https://a1lab.tech/legal/terms-and-conditions) | `2026-12-21` |
 | **Abs** | [Open Tutorial →](https://a1lab.tech/c/abs) | `2026-12-17` |
 | **Access Array Elements** | [Open Tutorial →](https://a1lab.tech/c/access-array-elements) | `2026-12-17` |
