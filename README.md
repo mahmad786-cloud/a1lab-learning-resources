@@ -131,12 +131,7 @@ An open, **auto-synced** programming knowledge hub indexing **1615+ free tutoria
 </td>
 </tr>
 
-<p align="center">
-  <a href="https://a1lab.tech/legal/about-us"><strong>Start Legal on A1Lab →</strong></a>
-</p>
-</td>
-<td width="50%"></td>
-</tr>
+
 </table>
 
 
@@ -152,7 +147,7 @@ An open, **auto-synced** programming knowledge hub indexing **1615+ free tutoria
 | ⚙️ **C++** | **224** | [C++ Course Index →](courses/cpp-course-index.md) | [Start C++ →](https://a1lab.tech/cpp/dynamic-memory-introduction) |
 | 🌐 **HTML** | **212** | [HTML Course Index →](courses/html-course-index.md) | [Start HTML →](https://a1lab.tech/html/aria-introduction) |
 | 🗄️ **SQL** | **207** | [SQL Course Index →](courses/sql-course-index.md) | [Start SQL →](https://a1lab.tech/sql/introduction) |
-| 📘 **Legal** | **4** | [Legal Course Index →](courses/legal-course-index.md) | [Start Legal →](https://a1lab.tech/legal/about-us) |
+
 
 
 ---
@@ -183,9 +178,7 @@ Tags like <article>, <section>, <nav>, and <main> help search engines and screen
 Practice INNER, LEFT, RIGHT, and FULL OUTER JOINS alongside aggregate functions and indexing with step-by-step query breakdowns on A1Lab.  
 👉 **Full Guide:** [Start SQL Course on A1Lab](https://a1lab.tech/sql/introduction) · [Browse All 207 SQL Lessons](courses/sql-course-index.md)
 
-### 📘 Where can I learn Legal step-by-step for free?
-Explore A1Lab's structured Legal curriculum with clear explanations, runnable code examples, and practice problems.  
-👉 **Full Guide:** [Start Legal Course on A1Lab](https://a1lab.tech/legal/about-us) · [Browse All 4 Legal Lessons](courses/legal-course-index.md)
+
 
 
 
