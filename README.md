@@ -23,6 +23,9 @@ An open, **auto-synced** programming knowledge hub indexing **1615+ free tutoria
 <img src="https://img.shields.io/badge/Live_Lessons-1615+-04AA6D?style=flat-square" alt="Live Lessons" />
 <img src="https://img.shields.io/badge/Auto_Synced-2026-12-24-0EA5E9?style=flat-square" alt="Auto Synced" />
 <img src="https://img.shields.io/badge/AI_Index-llms.txt_Ready-F59E0B?style=flat-square" alt="llms.txt Ready" />
+<a href="https://doi.org/10.5281/zenodo.25614250">
+  <img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25614250.svg" alt="DOI" />
+</a>
 
 <br><br>
 
@@ -38,6 +41,7 @@ An open, **auto-synced** programming knowledge hub indexing **1615+ free tutoria
 
 - **AI & Search Engine Indexes:** [`llms.txt`](llms.txt) · [`llms-full.txt`](llms-full.txt) · [`sitemap.xml`](sitemap.xml)
 - **Live Documentation Hub:** [https://mahmad786-cloud.github.io/a1lab-learning-resources](https://mahmad786-cloud.github.io/a1lab-learning-resources)
+- **Zenodo Archive (Permanent DOI):** [https://doi.org/10.5281/zenodo.25614250](https://doi.org/10.5281/zenodo.25614250)
 
 ---
 
