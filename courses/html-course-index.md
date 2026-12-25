@@ -1,6 +1,6 @@
 # 🌐 HTML Complete Course Index (212 Free Tutorials & Code Examples)
 
-> **Official Directory:** [A1Lab HTML Track](https://a1lab.tech/html/aria-introduction) · **Last Synced:** `2026-12-24` · **Total Lessons:** `212`
+> **Official Directory:** [A1Lab HTML Track](https://a1lab.tech/html/aria-introduction) · **Last Synced:** `2026-12-25` · **Total Lessons:** `212`
 
 ## Quick Answer: What does the A1Lab HTML Course Cover?
 Semantic HTML5 course covering tags, forms, tables, multimedia, accessibility best practices, and SEO-friendly document structure. Every tutorial includes beginner-friendly explanations, syntax breakdowns, and practical code examples.
