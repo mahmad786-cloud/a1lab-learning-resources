@@ -1,5 +1,5 @@
 # A1Lab Tech — Full Knowledge Base & Tutorial Directory
-> Comprehensive index of 3841+ free programming lessons at https://a1lab.tech. Maintained by Muhammad Ahmad. Updated: 2026-12-25.
+> Comprehensive index of 3838+ free programming lessons at https://a1lab.tech. Maintained by Muhammad Ahmad. Updated: 2026-12-25.
 
 ## CSS Track — Modern CSS styling guide covering box model, Flexbox, CSS Grid, responsive media queries, variables, transitions, and animations.
 - [Unit](https://a1lab.tech/css/-unit): Step-by-step CSS tutorial on Unit with syntax rules, code examples, and practice exercises on A1Lab.
@@ -1576,7 +1576,6 @@
 - [Google Fonts](https://a1lab.tech/nextjs/google-fonts): Step-by-step Nextjs tutorial on Google Fonts with syntax rules, code examples, and practice exercises on A1Lab.
 - [Head Component](https://a1lab.tech/nextjs/head-component): Step-by-step Nextjs tutorial on Head Component with syntax rules, code examples, and practice exercises on A1Lab.
 - [Headers In Handlers](https://a1lab.tech/nextjs/headers-in-handlers): Step-by-step Nextjs tutorial on Headers In Handlers with syntax rules, code examples, and practice exercises on A1Lab.
-- [History Of Nextjs](https://a1lab.tech/nextjs/history-of-nextjs): Step-by-step Nextjs tutorial on History Of Nextjs with syntax rules, code examples, and practice exercises on A1Lab.
 - [How Nextjs Works](https://a1lab.tech/nextjs/how-nextjs-works): Step-by-step Nextjs tutorial on How Nextjs Works with syntax rules, code examples, and practice exercises on A1Lab.
 - [Hydration](https://a1lab.tech/nextjs/hydration): Step-by-step Nextjs tutorial on Hydration with syntax rules, code examples, and practice exercises on A1Lab.
 - [I18N Overview](https://a1lab.tech/nextjs/i18n-overview): Step-by-step Nextjs tutorial on I18N Overview with syntax rules, code examples, and practice exercises on A1Lab.
@@ -1824,11 +1823,9 @@
 - [What Are Client Components](https://a1lab.tech/nextjs/what-are-client-components): Step-by-step Nextjs tutorial on What Are Client Components with syntax rules, code examples, and practice exercises on A1Lab.
 - [What Are Server Actions](https://a1lab.tech/nextjs/what-are-server-actions): Step-by-step Nextjs tutorial on What Are Server Actions with syntax rules, code examples, and practice exercises on A1Lab.
 - [What Are Server Components](https://a1lab.tech/nextjs/what-are-server-components): Step-by-step Nextjs tutorial on What Are Server Components with syntax rules, code examples, and practice exercises on A1Lab.
-- [What Is Nextjs](https://a1lab.tech/nextjs/what-is-nextjs): Step-by-step Nextjs tutorial on What Is Nextjs with syntax rules, code examples, and practice exercises on A1Lab.
 - [What Is Proxy](https://a1lab.tech/nextjs/what-is-proxy): Step-by-step Nextjs tutorial on What Is Proxy with syntax rules, code examples, and practice exercises on A1Lab.
 - [When To Use Pages Router](https://a1lab.tech/nextjs/when-to-use-pages-router): Step-by-step Nextjs tutorial on When To Use Pages Router with syntax rules, code examples, and practice exercises on A1Lab.
 - [Why Caching Matters](https://a1lab.tech/nextjs/why-caching-matters): Step-by-step Nextjs tutorial on Why Caching Matters with syntax rules, code examples, and practice exercises on A1Lab.
-- [Why Use Nextjs](https://a1lab.tech/nextjs/why-use-nextjs): Step-by-step Nextjs tutorial on Why Use Nextjs with syntax rules, code examples, and practice exercises on A1Lab.
 - [Xss Protection](https://a1lab.tech/nextjs/xss-protection): Step-by-step Nextjs tutorial on Xss Protection with syntax rules, code examples, and practice exercises on A1Lab.
 - [Zod And Types](https://a1lab.tech/nextjs/zod-and-types): Step-by-step Nextjs tutorial on Zod And Types with syntax rules, code examples, and practice exercises on A1Lab.
 - [Zod Schemas](https://a1lab.tech/nextjs/zod-schemas): Step-by-step Nextjs tutorial on Zod Schemas with syntax rules, code examples, and practice exercises on A1Lab.
