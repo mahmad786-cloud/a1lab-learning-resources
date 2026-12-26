@@ -1,6 +1,6 @@
 # ☕ Java Complete Course Index (510 Free Tutorials & Code Examples)
 
-> **Official Directory:** [A1Lab Java Track](https://a1lab.tech/java/introduction-to-annotations) · **Last Synced:** `2026-12-25` · **Total Lessons:** `510`
+> **Official Directory:** [A1Lab Java Track](https://a1lab.tech/java/introduction-to-annotations) · **Last Synced:** `2026-12-26` · **Total Lessons:** `510`
 
 ## Quick Answer: What does the A1Lab Java Course Cover?
 Enterprise Java programming covering JVM architecture, OOP, exception handling, Collections framework, streams, and multithreading. Every tutorial includes beginner-friendly explanations, syntax breakdowns, and practical code examples.

@@ -1,6 +1,6 @@
 # 📘 Nextjs Complete Course Index (395 Free Tutorials & Code Examples)
 
-> **Official Directory:** [A1Lab Nextjs Track](https://a1lab.tech/nextjs/authjs-introduction) · **Last Synced:** `2026-12-25` · **Total Lessons:** `395`
+> **Official Directory:** [A1Lab Nextjs Track](https://a1lab.tech/nextjs/authjs-introduction) · **Last Synced:** `2026-12-26` · **Total Lessons:** `395`
 
 ## Quick Answer: What does the A1Lab Nextjs Course Cover?
 Complete structured Nextjs tutorials, syntax guides, and practical examples on A1Lab. Every tutorial includes beginner-friendly explanations, syntax breakdowns, and practical code examples.

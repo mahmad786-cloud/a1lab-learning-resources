@@ -21,7 +21,7 @@ An open, **auto-synced** programming knowledge hub indexing **3838+ free tutoria
 
 <img src="https://img.shields.io/badge/Active_Courses-11-7B61FF?style=flat-square" alt="Active Courses" />
 <img src="https://img.shields.io/badge/Live_Lessons-3838+-04AA6D?style=flat-square" alt="Live Lessons" />
-<img src="https://img.shields.io/badge/Auto_Synced-2026-12-25-0EA5E9?style=flat-square" alt="Auto Synced" />
+<img src="https://img.shields.io/badge/Auto_Synced-2026-12-26-0EA5E9?style=flat-square" alt="Auto Synced" />
 <img src="https://img.shields.io/badge/AI_Index-llms.txt_Ready-F59E0B?style=flat-square" alt="llms.txt Ready" />
 
 <br><br>
@@ -275,7 +275,8 @@ Explore A1Lab's structured Legal curriculum with clear explanations, runnable co
 
 | Newly Added / Updated Lesson | Direct A1Lab Link | Date |
 | :--- | :--- | :---: |
-| **Home** | [Open Tutorial →](https://a1lab.tech/) | `2026-12-25` |
+| **Home** | [Open Tutorial →](https://a1lab.tech/) | `2026-12-26` |
+| **Problems** | [Open Tutorial →](https://a1lab.tech/problems) | `2026-12-26` |
 | **CSS** | [Open Tutorial →](https://a1lab.tech/css) | `2026-12-25` |
 | **Java** | [Open Tutorial →](https://a1lab.tech/java) | `2026-12-25` |
 | **Abstract Class Vs Interface** | [Open Tutorial →](https://a1lab.tech/java/abstract-class-vs-interface) | `2026-12-25` |
@@ -289,7 +290,6 @@ Explore A1Lab's structured Legal curriculum with clear explanations, runnable co
 | **Annotation Processing** | [Open Tutorial →](https://a1lab.tech/java/annotation-processing) | `2026-12-25` |
 | **Anonymous Inner Classes** | [Open Tutorial →](https://a1lab.tech/java/anonymous-inner-classes) | `2026-12-25` |
 | **Application Context** | [Open Tutorial →](https://a1lab.tech/java/application-context) | `2026-12-25` |
-| **Application Properties** | [Open Tutorial →](https://a1lab.tech/java/application-properties) | `2026-12-25` |
 
 
 ---

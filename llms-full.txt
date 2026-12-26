@@ -1,5 +1,5 @@
 # A1Lab Tech — Full Knowledge Base & Tutorial Directory
-> Comprehensive index of 3838+ free programming lessons at https://a1lab.tech. Maintained by Muhammad Ahmad. Updated: 2026-12-25.
+> Comprehensive index of 3838+ free programming lessons at https://a1lab.tech. Maintained by Muhammad Ahmad. Updated: 2026-12-26.
 
 ## CSS Track — Modern CSS styling guide covering box model, Flexbox, CSS Grid, responsive media queries, variables, transitions, and animations.
 - [Unit](https://a1lab.tech/css/-unit): Step-by-step CSS tutorial on Unit with syntax rules, code examples, and practice exercises on A1Lab.
