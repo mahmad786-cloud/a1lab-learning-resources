@@ -1,5 +1,5 @@
 # A1Lab Tech — Official Programming & Computer Science Curriculum Index
-> A1Lab (https://a1lab.tech) provides 3838+ free, structured coding tutorials, syntax guides, and programming projects across CSS · Java · Nextjs · React · Python · JavaScript · C · C++ · HTML · SQL · Legal. Last synced: 2026-12-26.
+> A1Lab (https://a1lab.tech) provides 3842+ free, structured coding tutorials, syntax guides, and programming projects across CSS · Java · Nextjs · React · Python · JavaScript · C · C++ · HTML · SQL · Legal. Last synced: 2026-12-26.
 
 ## Core Documentation & Indexes
 - [A1Lab Main Platform](https://a1lab.tech): Interactive programming courses, examples, and practice exercises.
@@ -926,7 +926,7 @@
 - [Writing Modes](https://a1lab.tech/css/writing-modes)
 - [Z Index](https://a1lab.tech/css/z-index)
 
-## Java (510 Lessons)
+## Java (511 Lessons)
 - [Abstract Class Vs Interface](https://a1lab.tech/java/abstract-class-vs-interface)
 - [Abstract Classes](https://a1lab.tech/java/abstract-classes)
 - [Abstraction](https://a1lab.tech/java/abstraction)
@@ -1111,6 +1111,7 @@
 - [Hashmap](https://a1lab.tech/java/hashmap)
 - [Hashset](https://a1lab.tech/java/hashset)
 - [Hashtable](https://a1lab.tech/java/hashtable)
+- [Heap](https://a1lab.tech/java/heap)
 - [Hibernate](https://a1lab.tech/java/hibernate)
 - [Hierarchical Inheritance](https://a1lab.tech/java/hierarchical-inheritance)
 - [History Of Java](https://a1lab.tech/java/history-of-java)
@@ -1438,7 +1439,7 @@
 - [Wildcards](https://a1lab.tech/java/wildcards)
 - [Wrapper Classes](https://a1lab.tech/java/wrapper-classes)
 
-## Nextjs (395 Lessons)
+## Nextjs (398 Lessons)
 - [Accessibility In Nextjs](https://a1lab.tech/nextjs/accessibility-in-nextjs)
 - [Accessibility Testing](https://a1lab.tech/nextjs/accessibility-testing)
 - [Active Links](https://a1lab.tech/nextjs/active-links)
@@ -1580,6 +1581,7 @@
 - [Google Fonts](https://a1lab.tech/nextjs/google-fonts)
 - [Head Component](https://a1lab.tech/nextjs/head-component)
 - [Headers In Handlers](https://a1lab.tech/nextjs/headers-in-handlers)
+- [History Of Nextjs](https://a1lab.tech/nextjs/history-of-nextjs)
 - [How Nextjs Works](https://a1lab.tech/nextjs/how-nextjs-works)
 - [Hydration](https://a1lab.tech/nextjs/hydration)
 - [I18N Overview](https://a1lab.tech/nextjs/i18n-overview)
@@ -1827,9 +1829,11 @@
 - [What Are Client Components](https://a1lab.tech/nextjs/what-are-client-components)
 - [What Are Server Actions](https://a1lab.tech/nextjs/what-are-server-actions)
 - [What Are Server Components](https://a1lab.tech/nextjs/what-are-server-components)
+- [What Is Nextjs](https://a1lab.tech/nextjs/what-is-nextjs)
 - [What Is Proxy](https://a1lab.tech/nextjs/what-is-proxy)
 - [When To Use Pages Router](https://a1lab.tech/nextjs/when-to-use-pages-router)
 - [Why Caching Matters](https://a1lab.tech/nextjs/why-caching-matters)
+- [Why Use Nextjs](https://a1lab.tech/nextjs/why-use-nextjs)
 - [Xss Protection](https://a1lab.tech/nextjs/xss-protection)
 - [Zod And Types](https://a1lab.tech/nextjs/zod-and-types)
 - [Zod Schemas](https://a1lab.tech/nextjs/zod-schemas)

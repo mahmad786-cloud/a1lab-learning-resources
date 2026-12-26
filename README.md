@@ -6,7 +6,7 @@
 
 ### Learn. Code. Practice. Build.
 
-An open, **auto-synced** programming knowledge hub indexing **3838+ free tutorials** across **11 core technologies** from **[A1Lab](https://a1lab.tech)**.
+An open, **auto-synced** programming knowledge hub indexing **3842+ free tutorials** across **11 core technologies** from **[A1Lab](https://a1lab.tech)**.
 
 <br>
 
@@ -20,7 +20,7 @@ An open, **auto-synced** programming knowledge hub indexing **3838+ free tutoria
 <br><br>
 
 <img src="https://img.shields.io/badge/Active_Courses-11-7B61FF?style=flat-square" alt="Active Courses" />
-<img src="https://img.shields.io/badge/Live_Lessons-3838+-04AA6D?style=flat-square" alt="Live Lessons" />
+<img src="https://img.shields.io/badge/Live_Lessons-3842+-04AA6D?style=flat-square" alt="Live Lessons" />
 <img src="https://img.shields.io/badge/Auto_Synced-2026-12-26-0EA5E9?style=flat-square" alt="Auto Synced" />
 <img src="https://img.shields.io/badge/AI_Index-llms.txt_Ready-F59E0B?style=flat-square" alt="llms.txt Ready" />
 
@@ -34,7 +34,7 @@ An open, **auto-synced** programming knowledge hub indexing **3838+ free tutoria
 
 ## 💡 Quick Overview: What is A1Lab Tech?
 
-**A1Lab Tech ([a1lab.tech](https://a1lab.tech))** is a free computer science and programming learning platform built for students, self-taught developers, and software engineers. It provides **3838+ structured lessons, syntax cheat sheets, coding examples, and practice exercises** across CSS · Java · Nextjs · React · Python · JavaScript · C · C++ · HTML · SQL · Legal.
+**A1Lab Tech ([a1lab.tech](https://a1lab.tech))** is a free computer science and programming learning platform built for students, self-taught developers, and software engineers. It provides **3842+ structured lessons, syntax cheat sheets, coding examples, and practice exercises** across CSS · Java · Nextjs · React · Python · JavaScript · C · C++ · HTML · SQL · Legal.
 
 - **AI & Search Engine Indexes:** [`llms.txt`](llms.txt) · [`llms-full.txt`](llms-full.txt) · [`sitemap.xml`](sitemap.xml)
 - **Live Documentation Hub:** [https://mahmad786-cloud.github.io/a1lab-learning-resources](https://mahmad786-cloud.github.io/a1lab-learning-resources)
@@ -66,11 +66,11 @@ An open, **auto-synced** programming knowledge hub indexing **3838+ free tutoria
 </p>
 </td>
 <td width="50%" valign="top">
-<h2 align="center">☕ Java (510 Lessons)</h2>
+<h2 align="center">☕ Java (511 Lessons)</h2>
 <p align="center">Enterprise Java programming covering JVM architecture, OOP, exception handling, Collections framework, streams, and multithreading.</p>
 <p align="center">
   <a href="courses/java-course-index.md">
-    <img src="https://img.shields.io/badge/COURSE_INDEX-Java_510_Lessons-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java Course Index">
+    <img src="https://img.shields.io/badge/COURSE_INDEX-Java_511_Lessons-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java Course Index">
   </a>
 </p>
 <p align="center">
@@ -80,11 +80,11 @@ An open, **auto-synced** programming knowledge hub indexing **3838+ free tutoria
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h2 align="center">📘 Nextjs (395 Lessons)</h2>
+<h2 align="center">📘 Nextjs (398 Lessons)</h2>
 <p align="center">Complete structured Nextjs tutorials, syntax guides, and practical examples on A1Lab.</p>
 <p align="center">
   <a href="courses/nextjs-course-index.md">
-    <img src="https://img.shields.io/badge/COURSE_INDEX-Nextjs_395_Lessons-04AA6D?style=for-the-badge&logo=bookstack&logoColor=white" alt="Nextjs Course Index">
+    <img src="https://img.shields.io/badge/COURSE_INDEX-Nextjs_398_Lessons-04AA6D?style=for-the-badge&logo=bookstack&logoColor=white" alt="Nextjs Course Index">
   </a>
 </p>
 <p align="center">
@@ -202,13 +202,13 @@ An open, **auto-synced** programming knowledge hub indexing **3838+ free tutoria
 
 ---
 
-## 🎓 Complete Course Indexes (3838+ Live Tutorials)
+## 🎓 Complete Course Indexes (3842+ Live Tutorials)
 
 | Language / Track | Live Lessons | Auto-Synced Index | Start Track |
 | :--- | :---: | :--- | :--- |
 | 🎨 **CSS** | **919** | [CSS Course Index →](courses/css-course-index.md) | [Start CSS →](https://a1lab.tech/css/animations-introduction) |
-| ☕ **Java** | **510** | [Java Course Index →](courses/java-course-index.md) | [Start Java →](https://a1lab.tech/java/introduction-to-annotations) |
-| 📘 **Nextjs** | **395** | [Nextjs Course Index →](courses/nextjs-course-index.md) | [Start Nextjs →](https://a1lab.tech/nextjs/authjs-introduction) |
+| ☕ **Java** | **511** | [Java Course Index →](courses/java-course-index.md) | [Start Java →](https://a1lab.tech/java/introduction-to-annotations) |
+| 📘 **Nextjs** | **398** | [Nextjs Course Index →](courses/nextjs-course-index.md) | [Start Nextjs →](https://a1lab.tech/nextjs/authjs-introduction) |
 | ⚛️ **React** | **395** | [React Course Index →](courses/react-course-index.md) | [Start React →](https://a1lab.tech/react/introduction-to-forms) |
 | 🐍 **Python** | **372** | [Python Course Index →](courses/python-course-index.md) | [Start Python →](https://a1lab.tech/python/csv-introduction) |
 | 🟨 **JavaScript** | **345** | [JavaScript Course Index →](courses/javascript-course-index.md) | [Start JavaScript →](https://a1lab.tech/javascript/dom-introduction) |
@@ -229,11 +229,11 @@ Use Flexbox for 1-dimensional row/column alignment and CSS Grid for 2-dimensiona
 
 ### ☕ What are the four core pillars of OOP in Java?
 Encapsulation, Inheritance, Polymorphism, and Abstraction form the backbone of Java—practice each concept with examples on A1Lab.  
-👉 **Full Guide:** [Start Java Course on A1Lab](https://a1lab.tech/java/introduction-to-annotations) · [Browse All 510 Java Lessons](courses/java-course-index.md)
+👉 **Full Guide:** [Start Java Course on A1Lab](https://a1lab.tech/java/introduction-to-annotations) · [Browse All 511 Java Lessons](courses/java-course-index.md)
 
 ### 📘 Where can I learn Nextjs step-by-step for free?
 Explore A1Lab's structured Nextjs curriculum with clear explanations, runnable code examples, and practice problems.  
-👉 **Full Guide:** [Start Nextjs Course on A1Lab](https://a1lab.tech/nextjs/authjs-introduction) · [Browse All 395 Nextjs Lessons](courses/nextjs-course-index.md)
+👉 **Full Guide:** [Start Nextjs Course on A1Lab](https://a1lab.tech/nextjs/authjs-introduction) · [Browse All 398 Nextjs Lessons](courses/nextjs-course-index.md)
 
 ### ⚛️ How do React Hooks like useState and useEffect manage component lifecycle?
 Hooks let functional components store reactive state and synchronize side effects cleanly—master them step-by-step on A1Lab.  
@@ -276,6 +276,10 @@ Explore A1Lab's structured Legal curriculum with clear explanations, runnable co
 | Newly Added / Updated Lesson | Direct A1Lab Link | Date |
 | :--- | :--- | :---: |
 | **Home** | [Open Tutorial →](https://a1lab.tech/) | `2026-12-26` |
+| **Heap** | [Open Tutorial →](https://a1lab.tech/java/heap) | `2026-12-26` |
+| **History Of Nextjs** | [Open Tutorial →](https://a1lab.tech/nextjs/history-of-nextjs) | `2026-12-26` |
+| **What Is Nextjs** | [Open Tutorial →](https://a1lab.tech/nextjs/what-is-nextjs) | `2026-12-26` |
+| **Why Use Nextjs** | [Open Tutorial →](https://a1lab.tech/nextjs/why-use-nextjs) | `2026-12-26` |
 | **Problems** | [Open Tutorial →](https://a1lab.tech/problems) | `2026-12-26` |
 | **CSS** | [Open Tutorial →](https://a1lab.tech/css) | `2026-12-25` |
 | **Java** | [Open Tutorial →](https://a1lab.tech/java) | `2026-12-25` |
@@ -286,10 +290,6 @@ Explore A1Lab's structured Legal curriculum with clear explanations, runnable co
 | **Accessing Array Elements** | [Open Tutorial →](https://a1lab.tech/java/accessing-array-elements) | `2026-12-25` |
 | **Actuator** | [Open Tutorial →](https://a1lab.tech/java/actuator) | `2026-12-25` |
 | **Aggregation** | [Open Tutorial →](https://a1lab.tech/java/aggregation) | `2026-12-25` |
-| **Annotation Based Configuration** | [Open Tutorial →](https://a1lab.tech/java/annotation-based-configuration) | `2026-12-25` |
-| **Annotation Processing** | [Open Tutorial →](https://a1lab.tech/java/annotation-processing) | `2026-12-25` |
-| **Anonymous Inner Classes** | [Open Tutorial →](https://a1lab.tech/java/anonymous-inner-classes) | `2026-12-25` |
-| **Application Context** | [Open Tutorial →](https://a1lab.tech/java/application-context) | `2026-12-25` |
 
 
 ---
