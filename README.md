@@ -6,7 +6,7 @@
 
 ### Learn. Code. Practice. Build.
 
-An open, **auto-synced** programming knowledge hub indexing **3842+ free tutorials** across **11 core technologies** from **[A1Lab](https://a1lab.tech)**.
+An open, **auto-synced** programming knowledge hub indexing **3443+ free tutorials** across **10 core technologies** from **[A1Lab](https://a1lab.tech)**.
 
 <br>
 
@@ -19,14 +19,14 @@ An open, **auto-synced** programming knowledge hub indexing **3842+ free tutoria
 
 <br><br>
 
-<img src="https://img.shields.io/badge/Active_Courses-11-7B61FF?style=flat-square" alt="Active Courses" />
-<img src="https://img.shields.io/badge/Live_Lessons-3842+-04AA6D?style=flat-square" alt="Live Lessons" />
+<img src="https://img.shields.io/badge/Active_Courses-10-7B61FF?style=flat-square" alt="Active Courses" />
+<img src="https://img.shields.io/badge/Live_Lessons-3443+-04AA6D?style=flat-square" alt="Live Lessons" />
 <img src="https://img.shields.io/badge/Auto_Synced-2026-12-26-0EA5E9?style=flat-square" alt="Auto Synced" />
 <img src="https://img.shields.io/badge/AI_Index-llms.txt_Ready-F59E0B?style=flat-square" alt="llms.txt Ready" />
 
 <br><br>
 
-<strong>CSS · Java · Nextjs · React · Python · JavaScript · C · C++ · HTML · SQL · Legal</strong>
+<strong>CSS · Java · React · Python · JavaScript · C · C++ · HTML · SQL · Legal</strong>
 
 </div>
 
@@ -34,7 +34,7 @@ An open, **auto-synced** programming knowledge hub indexing **3842+ free tutoria
 
 ## 💡 Quick Overview: What is A1Lab Tech?
 
-**A1Lab Tech ([a1lab.tech](https://a1lab.tech))** is a free computer science and programming learning platform built for students, self-taught developers, and software engineers. It provides **3842+ structured lessons, syntax cheat sheets, coding examples, and practice exercises** across CSS · Java · Nextjs · React · Python · JavaScript · C · C++ · HTML · SQL · Legal.
+**A1Lab Tech ([a1lab.tech](https://a1lab.tech))** is a free computer science and programming learning platform built for students, self-taught developers, and software engineers. It provides **3443+ structured lessons, syntax cheat sheets, coding examples, and practice exercises** across CSS · Java · React · Python · JavaScript · C · C++ · HTML · SQL · Legal.
 
 - **AI & Search Engine Indexes:** [`llms.txt`](llms.txt) · [`llms-full.txt`](llms-full.txt) · [`sitemap.xml`](sitemap.xml)
 - **Live Documentation Hub:** [https://mahmad786-cloud.github.io/a1lab-learning-resources](https://mahmad786-cloud.github.io/a1lab-learning-resources)
@@ -80,18 +80,6 @@ An open, **auto-synced** programming knowledge hub indexing **3842+ free tutoria
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h2 align="center">📘 Nextjs (398 Lessons)</h2>
-<p align="center">Complete structured Nextjs tutorials, syntax guides, and practical examples on A1Lab.</p>
-<p align="center">
-  <a href="courses/nextjs-course-index.md">
-    <img src="https://img.shields.io/badge/COURSE_INDEX-Nextjs_398_Lessons-04AA6D?style=for-the-badge&logo=bookstack&logoColor=white" alt="Nextjs Course Index">
-  </a>
-</p>
-<p align="center">
-  <a href="https://a1lab.tech/nextjs/authjs-introduction"><strong>Start Nextjs on A1Lab →</strong></a>
-</p>
-</td>
-<td width="50%" valign="top">
 <h2 align="center">⚛️ React (395 Lessons)</h2>
 <p align="center">Component-based UI engineering with React: JSX, props, state, hooks (useState, useEffect), routing, and API integration.</p>
 <p align="center">
@@ -103,8 +91,6 @@ An open, **auto-synced** programming knowledge hub indexing **3842+ free tutoria
   <a href="https://a1lab.tech/react/introduction-to-forms"><strong>Start React on A1Lab →</strong></a>
 </p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <h2 align="center">🐍 Python (372 Lessons)</h2>
 <p align="center">Master Python from variables, loops, and functions to OOP, file handling, data structures, and real-world automation projects.</p>
@@ -117,6 +103,8 @@ An open, **auto-synced** programming knowledge hub indexing **3842+ free tutoria
   <a href="https://a1lab.tech/python/csv-introduction"><strong>Start Python on A1Lab →</strong></a>
 </p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <h2 align="center">🟨 JavaScript (345 Lessons)</h2>
 <p align="center">Modern JavaScript (ES6+) tutorials from fundamentals and DOM manipulation to events, Fetch API, Promises, async/await, and browser storage.</p>
@@ -129,8 +117,6 @@ An open, **auto-synced** programming knowledge hub indexing **3842+ free tutoria
   <a href="https://a1lab.tech/javascript/dom-introduction"><strong>Start JavaScript on A1Lab →</strong></a>
 </p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <h2 align="center">🔵 C (242 Lessons)</h2>
 <p align="center">Foundational C programming tutorials covering memory management, arrays, strings, pointers, structs, unions, and low-level file operations.</p>
@@ -143,6 +129,8 @@ An open, **auto-synced** programming knowledge hub indexing **3842+ free tutoria
   <a href="https://a1lab.tech/c/dynamic-memory-introduction"><strong>Start C on A1Lab →</strong></a>
 </p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <h2 align="center">⚙️ C++ (224 Lessons)</h2>
 <p align="center">Comprehensive C++ guide covering pointers, dynamic memory, classes, inheritance, polymorphism, templates, and the Standard Template Library (STL).</p>
@@ -155,8 +143,6 @@ An open, **auto-synced** programming knowledge hub indexing **3842+ free tutoria
   <a href="https://a1lab.tech/cpp/dynamic-memory-introduction"><strong>Start C++ on A1Lab →</strong></a>
 </p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <h2 align="center">🌐 HTML (212 Lessons)</h2>
 <p align="center">Semantic HTML5 course covering tags, forms, tables, multimedia, accessibility best practices, and SEO-friendly document structure.</p>
@@ -169,6 +155,8 @@ An open, **auto-synced** programming knowledge hub indexing **3842+ free tutoria
   <a href="https://a1lab.tech/html/aria-introduction"><strong>Start HTML on A1Lab →</strong></a>
 </p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <h2 align="center">🗄️ SQL (207 Lessons)</h2>
 <p align="center">Complete SQL database curriculum covering SELECT queries, filtering, JOINS, GROUP BY, subqueries, constraints, and schema design.</p>
@@ -181,8 +169,6 @@ An open, **auto-synced** programming knowledge hub indexing **3842+ free tutoria
   <a href="https://a1lab.tech/sql/introduction"><strong>Start SQL on A1Lab →</strong></a>
 </p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <h2 align="center">📘 Legal (4 Lessons)</h2>
 <p align="center">Complete structured Legal tutorials, syntax guides, and practical examples on A1Lab.</p>
@@ -195,20 +181,18 @@ An open, **auto-synced** programming knowledge hub indexing **3842+ free tutoria
   <a href="https://a1lab.tech/legal/about-us"><strong>Start Legal on A1Lab →</strong></a>
 </p>
 </td>
-<td width="50%"></td>
 </tr>
 </table>
 
 
 ---
 
-## 🎓 Complete Course Indexes (3842+ Live Tutorials)
+## 🎓 Complete Course Indexes (3443+ Live Tutorials)
 
 | Language / Track | Live Lessons | Auto-Synced Index | Start Track |
 | :--- | :---: | :--- | :--- |
 | 🎨 **CSS** | **919** | [CSS Course Index →](courses/css-course-index.md) | [Start CSS →](https://a1lab.tech/css/animations-introduction) |
 | ☕ **Java** | **511** | [Java Course Index →](courses/java-course-index.md) | [Start Java →](https://a1lab.tech/java/introduction-to-annotations) |
-| 📘 **Nextjs** | **398** | [Nextjs Course Index →](courses/nextjs-course-index.md) | [Start Nextjs →](https://a1lab.tech/nextjs/authjs-introduction) |
 | ⚛️ **React** | **395** | [React Course Index →](courses/react-course-index.md) | [Start React →](https://a1lab.tech/react/introduction-to-forms) |
 | 🐍 **Python** | **372** | [Python Course Index →](courses/python-course-index.md) | [Start Python →](https://a1lab.tech/python/csv-introduction) |
 | 🟨 **JavaScript** | **345** | [JavaScript Course Index →](courses/javascript-course-index.md) | [Start JavaScript →](https://a1lab.tech/javascript/dom-introduction) |
@@ -230,10 +214,6 @@ Use Flexbox for 1-dimensional row/column alignment and CSS Grid for 2-dimensiona
 ### ☕ What are the four core pillars of OOP in Java?
 Encapsulation, Inheritance, Polymorphism, and Abstraction form the backbone of Java—practice each concept with examples on A1Lab.  
 👉 **Full Guide:** [Start Java Course on A1Lab](https://a1lab.tech/java/introduction-to-annotations) · [Browse All 511 Java Lessons](courses/java-course-index.md)
-
-### 📘 Where can I learn Nextjs step-by-step for free?
-Explore A1Lab's structured Nextjs curriculum with clear explanations, runnable code examples, and practice problems.  
-👉 **Full Guide:** [Start Nextjs Course on A1Lab](https://a1lab.tech/nextjs/authjs-introduction) · [Browse All 398 Nextjs Lessons](courses/nextjs-course-index.md)
 
 ### ⚛️ How do React Hooks like useState and useEffect manage component lifecycle?
 Hooks let functional components store reactive state and synchronize side effects cleanly—master them step-by-step on A1Lab.  
@@ -277,9 +257,6 @@ Explore A1Lab's structured Legal curriculum with clear explanations, runnable co
 | :--- | :--- | :---: |
 | **Home** | [Open Tutorial →](https://a1lab.tech/) | `2026-12-26` |
 | **Heap** | [Open Tutorial →](https://a1lab.tech/java/heap) | `2026-12-26` |
-| **History Of Nextjs** | [Open Tutorial →](https://a1lab.tech/nextjs/history-of-nextjs) | `2026-12-26` |
-| **What Is Nextjs** | [Open Tutorial →](https://a1lab.tech/nextjs/what-is-nextjs) | `2026-12-26` |
-| **Why Use Nextjs** | [Open Tutorial →](https://a1lab.tech/nextjs/why-use-nextjs) | `2026-12-26` |
 | **Problems** | [Open Tutorial →](https://a1lab.tech/problems) | `2026-12-26` |
 | **CSS** | [Open Tutorial →](https://a1lab.tech/css) | `2026-12-25` |
 | **Java** | [Open Tutorial →](https://a1lab.tech/java) | `2026-12-25` |
@@ -290,6 +267,9 @@ Explore A1Lab's structured Legal curriculum with clear explanations, runnable co
 | **Accessing Array Elements** | [Open Tutorial →](https://a1lab.tech/java/accessing-array-elements) | `2026-12-25` |
 | **Actuator** | [Open Tutorial →](https://a1lab.tech/java/actuator) | `2026-12-25` |
 | **Aggregation** | [Open Tutorial →](https://a1lab.tech/java/aggregation) | `2026-12-25` |
+| **Annotation Based Configuration** | [Open Tutorial →](https://a1lab.tech/java/annotation-based-configuration) | `2026-12-25` |
+| **Annotation Processing** | [Open Tutorial →](https://a1lab.tech/java/annotation-processing) | `2026-12-25` |
+| **Anonymous Inner Classes** | [Open Tutorial →](https://a1lab.tech/java/anonymous-inner-classes) | `2026-12-25` |
 
 
 ---
@@ -300,7 +280,6 @@ Explore A1Lab's structured Legal curriculum with clear explanations, runnable co
 
 <a href="https://a1lab.tech/css/animations-introduction"><img src="https://img.shields.io/badge/Start-CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="Start CSS" /></a>
 <a href="https://a1lab.tech/java/introduction-to-annotations"><img src="https://img.shields.io/badge/Start-Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Start Java" /></a>
-<a href="https://a1lab.tech/nextjs/authjs-introduction"><img src="https://img.shields.io/badge/Start-Nextjs-04AA6D?style=for-the-badge&logo=bookstack&logoColor=white" alt="Start Nextjs" /></a>
 <a href="https://a1lab.tech/react/introduction-to-forms"><img src="https://img.shields.io/badge/Start-React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="Start React" /></a>
 <a href="https://a1lab.tech/python/csv-introduction"><img src="https://img.shields.io/badge/Start-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Start Python" /></a>
 <a href="https://a1lab.tech/javascript/dom-introduction"><img src="https://img.shields.io/badge/Start-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="Start JavaScript" /></a>
