@@ -6,7 +6,7 @@
 
 ### Learn. Code. Practice. Build.
 
-An open, **auto-synced** programming knowledge hub indexing **3443+ free tutorials** across **10 core technologies** from **[A1Lab](https://a1lab.tech)**.
+An open, **auto-synced** programming knowledge hub indexing **4370+ free tutorials** across **12 core technologies** from **[A1Lab](https://a1lab.tech)**.
 
 <br>
 
@@ -19,14 +19,14 @@ An open, **auto-synced** programming knowledge hub indexing **3443+ free tutoria
 
 <br><br>
 
-<img src="https://img.shields.io/badge/Active_Courses-10-7B61FF?style=flat-square" alt="Active Courses" />
-<img src="https://img.shields.io/badge/Live_Lessons-3443+-04AA6D?style=flat-square" alt="Live Lessons" />
+<img src="https://img.shields.io/badge/Active_Courses-12-7B61FF?style=flat-square" alt="Active Courses" />
+<img src="https://img.shields.io/badge/Live_Lessons-4370+-04AA6D?style=flat-square" alt="Live Lessons" />
 <img src="https://img.shields.io/badge/Auto_Synced-2026-12-27-0EA5E9?style=flat-square" alt="Auto Synced" />
 <img src="https://img.shields.io/badge/AI_Index-llms.txt_Ready-F59E0B?style=flat-square" alt="llms.txt Ready" />
 
 <br><br>
 
-<strong>CSS · Java · React · Python · JavaScript · C · C++ · HTML · SQL · Legal</strong>
+<strong>CSS · Java · PHP · Dsa · React · Python · JavaScript · C · C++ · HTML · SQL · Legal</strong>
 
 </div>
 
@@ -34,7 +34,7 @@ An open, **auto-synced** programming knowledge hub indexing **3443+ free tutoria
 
 ## 💡 Quick Overview: What is A1Lab Tech?
 
-**A1Lab Tech ([a1lab.tech](https://a1lab.tech))** is a free computer science and programming learning platform built for students, self-taught developers, and software engineers. It provides **3443+ structured lessons, syntax cheat sheets, coding examples, and practice exercises** across CSS · Java · React · Python · JavaScript · C · C++ · HTML · SQL · Legal.
+**A1Lab Tech ([a1lab.tech](https://a1lab.tech))** is a free computer science and programming learning platform built for students, self-taught developers, and software engineers. It provides **4370+ structured lessons, syntax cheat sheets, coding examples, and practice exercises** across CSS · Java · PHP · Dsa · React · Python · JavaScript · C · C++ · HTML · SQL · Legal.
 
 - **AI & Search Engine Indexes:** [`llms.txt`](llms.txt) · [`llms-full.txt`](llms-full.txt) · [`sitemap.xml`](sitemap.xml)
 - **Live Documentation Hub:** [https://mahmad786-cloud.github.io/a1lab-learning-resources](https://mahmad786-cloud.github.io/a1lab-learning-resources)
@@ -66,15 +66,41 @@ An open, **auto-synced** programming knowledge hub indexing **3443+ free tutoria
 </p>
 </td>
 <td width="50%" valign="top">
-<h2 align="center">☕ Java (511 Lessons)</h2>
+<h2 align="center">☕ Java (509 Lessons)</h2>
 <p align="center">Enterprise Java programming covering JVM architecture, OOP, exception handling, Collections framework, streams, and multithreading.</p>
 <p align="center">
   <a href="courses/java-course-index.md">
-    <img src="https://img.shields.io/badge/COURSE_INDEX-Java_511_Lessons-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java Course Index">
+    <img src="https://img.shields.io/badge/COURSE_INDEX-Java_509_Lessons-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java Course Index">
   </a>
 </p>
 <p align="center">
   <a href="https://a1lab.tech/java/introduction-to-annotations"><strong>Start Java on A1Lab →</strong></a>
+</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h2 align="center">🐘 PHP (468 Lessons)</h2>
+<p align="center">Server-side PHP web development covering form handling, sessions, cookies, OOP PHP, and secure MySQL database connectivity.</p>
+<p align="center">
+  <a href="courses/php-course-index.md">
+    <img src="https://img.shields.io/badge/COURSE_INDEX-PHP_468_Lessons-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP Course Index">
+  </a>
+</p>
+<p align="center">
+  <a href="https://a1lab.tech/php/2d-arrays-as-a-matrix"><strong>Start PHP on A1Lab →</strong></a>
+</p>
+</td>
+<td width="50%" valign="top">
+<h2 align="center">📘 Dsa (459 Lessons)</h2>
+<p align="center">Complete structured Dsa tutorials, syntax guides, and practical examples on A1Lab.</p>
+<p align="center">
+  <a href="courses/dsa-course-index.md">
+    <img src="https://img.shields.io/badge/COURSE_INDEX-Dsa_459_Lessons-04AA6D?style=for-the-badge&logo=bookstack&logoColor=white" alt="Dsa Course Index">
+  </a>
+</p>
+<p align="center">
+  <a href="https://a1lab.tech/dsa/branch-and-bound-introduction"><strong>Start Dsa on A1Lab →</strong></a>
 </p>
 </td>
 </tr>
@@ -187,12 +213,14 @@ An open, **auto-synced** programming knowledge hub indexing **3443+ free tutoria
 
 ---
 
-## 🎓 Complete Course Indexes (3443+ Live Tutorials)
+## 🎓 Complete Course Indexes (4370+ Live Tutorials)
 
 | Language / Track | Live Lessons | Auto-Synced Index | Start Track |
 | :--- | :---: | :--- | :--- |
 | 🎨 **CSS** | **919** | [CSS Course Index →](courses/css-course-index.md) | [Start CSS →](https://a1lab.tech/css/animations-introduction) |
-| ☕ **Java** | **511** | [Java Course Index →](courses/java-course-index.md) | [Start Java →](https://a1lab.tech/java/introduction-to-annotations) |
+| ☕ **Java** | **509** | [Java Course Index →](courses/java-course-index.md) | [Start Java →](https://a1lab.tech/java/introduction-to-annotations) |
+| 🐘 **PHP** | **468** | [PHP Course Index →](courses/php-course-index.md) | [Start PHP →](https://a1lab.tech/php/2d-arrays-as-a-matrix) |
+| 📘 **Dsa** | **459** | [Dsa Course Index →](courses/dsa-course-index.md) | [Start Dsa →](https://a1lab.tech/dsa/branch-and-bound-introduction) |
 | ⚛️ **React** | **395** | [React Course Index →](courses/react-course-index.md) | [Start React →](https://a1lab.tech/react/introduction-to-forms) |
 | 🐍 **Python** | **372** | [Python Course Index →](courses/python-course-index.md) | [Start Python →](https://a1lab.tech/python/csv-introduction) |
 | 🟨 **JavaScript** | **345** | [JavaScript Course Index →](courses/javascript-course-index.md) | [Start JavaScript →](https://a1lab.tech/javascript/dom-introduction) |
@@ -213,7 +241,15 @@ Use Flexbox for 1-dimensional row/column alignment and CSS Grid for 2-dimensiona
 
 ### ☕ What are the four core pillars of OOP in Java?
 Encapsulation, Inheritance, Polymorphism, and Abstraction form the backbone of Java—practice each concept with examples on A1Lab.  
-👉 **Full Guide:** [Start Java Course on A1Lab](https://a1lab.tech/java/introduction-to-annotations) · [Browse All 511 Java Lessons](courses/java-course-index.md)
+👉 **Full Guide:** [Start Java Course on A1Lab](https://a1lab.tech/java/introduction-to-annotations) · [Browse All 509 Java Lessons](courses/java-course-index.md)
+
+### 🐘 How do I connect PHP securely to a MySQL database?
+Use PDO or MySQLi prepared statements to prevent SQL injection—follow A1Lab's complete backend PHP tutorials.  
+👉 **Full Guide:** [Start PHP Course on A1Lab](https://a1lab.tech/php/2d-arrays-as-a-matrix) · [Browse All 468 PHP Lessons](courses/php-course-index.md)
+
+### 📘 Where can I learn Dsa step-by-step for free?
+Explore A1Lab's structured Dsa curriculum with clear explanations, runnable code examples, and practice problems.  
+👉 **Full Guide:** [Start Dsa Course on A1Lab](https://a1lab.tech/dsa/branch-and-bound-introduction) · [Browse All 459 Dsa Lessons](courses/dsa-course-index.md)
 
 ### ⚛️ How do React Hooks like useState and useEffect manage component lifecycle?
 Hooks let functional components store reactive state and synchronize side effects cleanly—master them step-by-step on A1Lab.  
@@ -256,20 +292,20 @@ Explore A1Lab's structured Legal curriculum with clear explanations, runnable co
 | Newly Added / Updated Lesson | Direct A1Lab Link | Date |
 | :--- | :--- | :---: |
 | **Home** | [Open Tutorial →](https://a1lab.tech/) | `2026-12-27` |
-| **Problems** | [Open Tutorial →](https://a1lab.tech/problems) | `2026-12-27` |
-| **404 Not Found Pages** | [Open Tutorial →](https://a1lab.tech/react/404-not-found-pages) | `2026-12-27` |
-| **Accessibility A11Y** | [Open Tutorial →](https://a1lab.tech/react/accessibility-a11y) | `2026-12-27` |
-| **Accessing Props** | [Open Tutorial →](https://a1lab.tech/react/accessing-props) | `2026-12-27` |
-| **Actions** | [Open Tutorial →](https://a1lab.tech/react/actions) | `2026-12-27` |
-| **Advanced Admin Dashboard Advanced** | [Open Tutorial →](https://a1lab.tech/react/advanced-admin-dashboard-advanced) | `2026-12-27` |
-| **Advantages And Disadvantages** | [Open Tutorial →](https://a1lab.tech/react/advantages-and-disadvantages) | `2026-12-27` |
-| **API Authentication** | [Open Tutorial →](https://a1lab.tech/react/api-authentication) | `2026-12-27` |
-| **API Integration** | [Open Tutorial →](https://a1lab.tech/react/api-integration) | `2026-12-27` |
-| **API Response Handling** | [Open Tutorial →](https://a1lab.tech/react/api-response-handling) | `2026-12-27` |
-| **API Service Files** | [Open Tutorial →](https://a1lab.tech/react/api-service-files) | `2026-12-27` |
-| **Async Thunks** | [Open Tutorial →](https://a1lab.tech/react/async-thunks) | `2026-12-27` |
-| **Asyncawait In React** | [Open Tutorial →](https://a1lab.tech/react/asyncawait-in-react) | `2026-12-27` |
-| **Authentication** | [Open Tutorial →](https://a1lab.tech/react/authentication) | `2026-12-27` |
+| **Unit** | [Open Tutorial →](https://a1lab.tech/css/-unit) | `2026-12-27` |
+| **2D Transforms** | [Open Tutorial →](https://a1lab.tech/css/2d-transforms) | `2026-12-27` |
+| **3D Animations** | [Open Tutorial →](https://a1lab.tech/css/3d-animations) | `2026-12-27` |
+| **3D Transforms** | [Open Tutorial →](https://a1lab.tech/css/3d-transforms) | `2026-12-27` |
+| **Abs** | [Open Tutorial →](https://a1lab.tech/css/abs) | `2026-12-27` |
+| **Absolute Positioning** | [Open Tutorial →](https://a1lab.tech/css/absolute-positioning) | `2026-12-27` |
+| **Absolute Units** | [Open Tutorial →](https://a1lab.tech/css/absolute-units) | `2026-12-27` |
+| **Accent Color** | [Open Tutorial →](https://a1lab.tech/css/accent-color) | `2026-12-27` |
+| **Accessibility Testing** | [Open Tutorial →](https://a1lab.tech/css/accessibility-testing) | `2026-12-27` |
+| **Accessible Buttons** | [Open Tutorial →](https://a1lab.tech/css/accessible-buttons) | `2026-12-27` |
+| **Accessible Color Contrast** | [Open Tutorial →](https://a1lab.tech/css/accessible-color-contrast) | `2026-12-27` |
+| **Accessible Forms** | [Open Tutorial →](https://a1lab.tech/css/accessible-forms) | `2026-12-27` |
+| **Accessible Links** | [Open Tutorial →](https://a1lab.tech/css/accessible-links) | `2026-12-27` |
+| **Accessible Tables** | [Open Tutorial →](https://a1lab.tech/css/accessible-tables) | `2026-12-27` |
 
 
 ---
@@ -280,6 +316,8 @@ Explore A1Lab's structured Legal curriculum with clear explanations, runnable co
 
 <a href="https://a1lab.tech/css/animations-introduction"><img src="https://img.shields.io/badge/Start-CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="Start CSS" /></a>
 <a href="https://a1lab.tech/java/introduction-to-annotations"><img src="https://img.shields.io/badge/Start-Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Start Java" /></a>
+<a href="https://a1lab.tech/php/2d-arrays-as-a-matrix"><img src="https://img.shields.io/badge/Start-PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="Start PHP" /></a>
+<a href="https://a1lab.tech/dsa/branch-and-bound-introduction"><img src="https://img.shields.io/badge/Start-Dsa-04AA6D?style=for-the-badge&logo=bookstack&logoColor=white" alt="Start Dsa" /></a>
 <a href="https://a1lab.tech/react/introduction-to-forms"><img src="https://img.shields.io/badge/Start-React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="Start React" /></a>
 <a href="https://a1lab.tech/python/csv-introduction"><img src="https://img.shields.io/badge/Start-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Start Python" /></a>
 <a href="https://a1lab.tech/javascript/dom-introduction"><img src="https://img.shields.io/badge/Start-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="Start JavaScript" /></a>
