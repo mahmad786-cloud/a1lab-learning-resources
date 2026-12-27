@@ -257,19 +257,19 @@ Explore A1Lab's structured Legal curriculum with clear explanations, runnable co
 | :--- | :--- | :---: |
 | **Home** | [Open Tutorial →](https://a1lab.tech/) | `2026-12-27` |
 | **Problems** | [Open Tutorial →](https://a1lab.tech/problems) | `2026-12-27` |
-| **Heap** | [Open Tutorial →](https://a1lab.tech/java/heap) | `2026-12-26` |
-| **CSS** | [Open Tutorial →](https://a1lab.tech/css) | `2026-12-25` |
-| **Java** | [Open Tutorial →](https://a1lab.tech/java) | `2026-12-25` |
-| **Abstract Class Vs Interface** | [Open Tutorial →](https://a1lab.tech/java/abstract-class-vs-interface) | `2026-12-25` |
-| **Abstract Classes** | [Open Tutorial →](https://a1lab.tech/java/abstract-classes) | `2026-12-25` |
-| **Abstraction** | [Open Tutorial →](https://a1lab.tech/java/abstraction) | `2026-12-25` |
-| **Access Modifiers** | [Open Tutorial →](https://a1lab.tech/java/access-modifiers) | `2026-12-25` |
-| **Accessing Array Elements** | [Open Tutorial →](https://a1lab.tech/java/accessing-array-elements) | `2026-12-25` |
-| **Actuator** | [Open Tutorial →](https://a1lab.tech/java/actuator) | `2026-12-25` |
-| **Aggregation** | [Open Tutorial →](https://a1lab.tech/java/aggregation) | `2026-12-25` |
-| **Annotation Based Configuration** | [Open Tutorial →](https://a1lab.tech/java/annotation-based-configuration) | `2026-12-25` |
-| **Annotation Processing** | [Open Tutorial →](https://a1lab.tech/java/annotation-processing) | `2026-12-25` |
-| **Anonymous Inner Classes** | [Open Tutorial →](https://a1lab.tech/java/anonymous-inner-classes) | `2026-12-25` |
+| **404 Not Found Pages** | [Open Tutorial →](https://a1lab.tech/react/404-not-found-pages) | `2026-12-27` |
+| **Accessibility A11Y** | [Open Tutorial →](https://a1lab.tech/react/accessibility-a11y) | `2026-12-27` |
+| **Accessing Props** | [Open Tutorial →](https://a1lab.tech/react/accessing-props) | `2026-12-27` |
+| **Actions** | [Open Tutorial →](https://a1lab.tech/react/actions) | `2026-12-27` |
+| **Advanced Admin Dashboard Advanced** | [Open Tutorial →](https://a1lab.tech/react/advanced-admin-dashboard-advanced) | `2026-12-27` |
+| **Advantages And Disadvantages** | [Open Tutorial →](https://a1lab.tech/react/advantages-and-disadvantages) | `2026-12-27` |
+| **API Authentication** | [Open Tutorial →](https://a1lab.tech/react/api-authentication) | `2026-12-27` |
+| **API Integration** | [Open Tutorial →](https://a1lab.tech/react/api-integration) | `2026-12-27` |
+| **API Response Handling** | [Open Tutorial →](https://a1lab.tech/react/api-response-handling) | `2026-12-27` |
+| **API Service Files** | [Open Tutorial →](https://a1lab.tech/react/api-service-files) | `2026-12-27` |
+| **Async Thunks** | [Open Tutorial →](https://a1lab.tech/react/async-thunks) | `2026-12-27` |
+| **Asyncawait In React** | [Open Tutorial →](https://a1lab.tech/react/asyncawait-in-react) | `2026-12-27` |
+| **Authentication** | [Open Tutorial →](https://a1lab.tech/react/authentication) | `2026-12-27` |
 
 
 ---
