@@ -292,20 +292,20 @@ Explore A1Lab's structured Legal curriculum with clear explanations, runnable co
 | Newly Added / Updated Lesson | Direct A1Lab Link | Date |
 | :--- | :--- | :---: |
 | **Home** | [Open Tutorial →](https://a1lab.tech/) | `2026-12-28` |
-| **Problems** | [Open Tutorial →](https://a1lab.tech/problems) | `2026-12-28` |
-| **Unit** | [Open Tutorial →](https://a1lab.tech/css/-unit) | `2026-12-27` |
-| **2D Transforms** | [Open Tutorial →](https://a1lab.tech/css/2d-transforms) | `2026-12-27` |
-| **3D Animations** | [Open Tutorial →](https://a1lab.tech/css/3d-animations) | `2026-12-27` |
-| **3D Transforms** | [Open Tutorial →](https://a1lab.tech/css/3d-transforms) | `2026-12-27` |
-| **Abs** | [Open Tutorial →](https://a1lab.tech/css/abs) | `2026-12-27` |
-| **Absolute Positioning** | [Open Tutorial →](https://a1lab.tech/css/absolute-positioning) | `2026-12-27` |
-| **Absolute Units** | [Open Tutorial →](https://a1lab.tech/css/absolute-units) | `2026-12-27` |
-| **Accent Color** | [Open Tutorial →](https://a1lab.tech/css/accent-color) | `2026-12-27` |
-| **Accessibility Testing** | [Open Tutorial →](https://a1lab.tech/css/accessibility-testing) | `2026-12-27` |
-| **Accessible Buttons** | [Open Tutorial →](https://a1lab.tech/css/accessible-buttons) | `2026-12-27` |
-| **Accessible Color Contrast** | [Open Tutorial →](https://a1lab.tech/css/accessible-color-contrast) | `2026-12-27` |
-| **Accessible Forms** | [Open Tutorial →](https://a1lab.tech/css/accessible-forms) | `2026-12-27` |
-| **Accessible Links** | [Open Tutorial →](https://a1lab.tech/css/accessible-links) | `2026-12-27` |
+| **01 Knapsack** | [Open Tutorial →](https://a1lab.tech/dsa/01-knapsack) | `2026-12-28` |
+| **2 3 4 Trees** | [Open Tutorial →](https://a1lab.tech/dsa/2-3-4-trees) | `2026-12-28` |
+| **2 3 Trees** | [Open Tutorial →](https://a1lab.tech/dsa/2-3-trees) | `2026-12-28` |
+| **A Search Algorithm** | [Open Tutorial →](https://a1lab.tech/dsa/a-search-algorithm) | `2026-12-28` |
+| **Abstract Data Types Adt** | [Open Tutorial →](https://a1lab.tech/dsa/abstract-data-types-adt) | `2026-12-28` |
+| **Accessing Array Elements** | [Open Tutorial →](https://a1lab.tech/dsa/accessing-array-elements) | `2026-12-28` |
+| **Activity Selection Interval Scheduling** | [Open Tutorial →](https://a1lab.tech/dsa/activity-selection-interval-scheduling) | `2026-12-28` |
+| **Adaptable Priority Queues** | [Open Tutorial →](https://a1lab.tech/dsa/adaptable-priority-queues) | `2026-12-28` |
+| **Adjacency List** | [Open Tutorial →](https://a1lab.tech/dsa/adjacency-list) | `2026-12-28` |
+| **Adjacency Matrix** | [Open Tutorial →](https://a1lab.tech/dsa/adjacency-matrix) | `2026-12-28` |
+| **Advanced Pattern Matching** | [Open Tutorial →](https://a1lab.tech/dsa/advanced-pattern-matching) | `2026-12-28` |
+| **Advanced Text Processing** | [Open Tutorial →](https://a1lab.tech/dsa/advanced-text-processing) | `2026-12-28` |
+| **Aho Corasick Algorithm** | [Open Tutorial →](https://a1lab.tech/dsa/aho-corasick-algorithm) | `2026-12-28` |
+| **Algorithm Benchmarking** | [Open Tutorial →](https://a1lab.tech/dsa/algorithm-benchmarking) | `2026-12-28` |
 
 
 ---
