@@ -21,7 +21,7 @@ An open, **auto-synced** programming knowledge hub indexing **4370+ free tutoria
 
 <img src="https://img.shields.io/badge/Active_Courses-12-7B61FF?style=flat-square" alt="Active Courses" />
 <img src="https://img.shields.io/badge/Live_Lessons-4370+-04AA6D?style=flat-square" alt="Live Lessons" />
-<img src="https://img.shields.io/badge/Auto_Synced-2026-12-27-0EA5E9?style=flat-square" alt="Auto Synced" />
+<img src="https://img.shields.io/badge/Auto_Synced-2026-12-28-0EA5E9?style=flat-square" alt="Auto Synced" />
 <img src="https://img.shields.io/badge/AI_Index-llms.txt_Ready-F59E0B?style=flat-square" alt="llms.txt Ready" />
 
 <br><br>
@@ -291,7 +291,8 @@ Explore A1Lab's structured Legal curriculum with clear explanations, runnable co
 
 | Newly Added / Updated Lesson | Direct A1Lab Link | Date |
 | :--- | :--- | :---: |
-| **Home** | [Open Tutorial →](https://a1lab.tech/) | `2026-12-27` |
+| **Home** | [Open Tutorial →](https://a1lab.tech/) | `2026-12-28` |
+| **Problems** | [Open Tutorial →](https://a1lab.tech/problems) | `2026-12-28` |
 | **Unit** | [Open Tutorial →](https://a1lab.tech/css/-unit) | `2026-12-27` |
 | **2D Transforms** | [Open Tutorial →](https://a1lab.tech/css/2d-transforms) | `2026-12-27` |
 | **3D Animations** | [Open Tutorial →](https://a1lab.tech/css/3d-animations) | `2026-12-27` |
@@ -305,7 +306,6 @@ Explore A1Lab's structured Legal curriculum with clear explanations, runnable co
 | **Accessible Color Contrast** | [Open Tutorial →](https://a1lab.tech/css/accessible-color-contrast) | `2026-12-27` |
 | **Accessible Forms** | [Open Tutorial →](https://a1lab.tech/css/accessible-forms) | `2026-12-27` |
 | **Accessible Links** | [Open Tutorial →](https://a1lab.tech/css/accessible-links) | `2026-12-27` |
-| **Accessible Tables** | [Open Tutorial →](https://a1lab.tech/css/accessible-tables) | `2026-12-27` |
 
 
 ---
