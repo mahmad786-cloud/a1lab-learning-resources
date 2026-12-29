@@ -21,7 +21,7 @@ An open, **auto-synced** programming knowledge hub indexing **4370+ free tutoria
 
 <img src="https://img.shields.io/badge/Active_Courses-12-7B61FF?style=flat-square" alt="Active Courses" />
 <img src="https://img.shields.io/badge/Live_Lessons-4370+-04AA6D?style=flat-square" alt="Live Lessons" />
-<img src="https://img.shields.io/badge/Auto_Synced-2026-12-28-0EA5E9?style=flat-square" alt="Auto Synced" />
+<img src="https://img.shields.io/badge/Auto_Synced-2026-12-29-0EA5E9?style=flat-square" alt="Auto Synced" />
 <img src="https://img.shields.io/badge/AI_Index-llms.txt_Ready-F59E0B?style=flat-square" alt="llms.txt Ready" />
 
 <br><br>
@@ -291,7 +291,8 @@ Explore A1Lab's structured Legal curriculum with clear explanations, runnable co
 
 | Newly Added / Updated Lesson | Direct A1Lab Link | Date |
 | :--- | :--- | :---: |
-| **Home** | [Open Tutorial →](https://a1lab.tech/) | `2026-12-28` |
+| **Home** | [Open Tutorial →](https://a1lab.tech/) | `2026-12-29` |
+| **Problems** | [Open Tutorial →](https://a1lab.tech/problems) | `2026-12-29` |
 | **01 Knapsack** | [Open Tutorial →](https://a1lab.tech/dsa/01-knapsack) | `2026-12-28` |
 | **2 3 4 Trees** | [Open Tutorial →](https://a1lab.tech/dsa/2-3-4-trees) | `2026-12-28` |
 | **2 3 Trees** | [Open Tutorial →](https://a1lab.tech/dsa/2-3-trees) | `2026-12-28` |
@@ -305,7 +306,6 @@ Explore A1Lab's structured Legal curriculum with clear explanations, runnable co
 | **Advanced Pattern Matching** | [Open Tutorial →](https://a1lab.tech/dsa/advanced-pattern-matching) | `2026-12-28` |
 | **Advanced Text Processing** | [Open Tutorial →](https://a1lab.tech/dsa/advanced-text-processing) | `2026-12-28` |
 | **Aho Corasick Algorithm** | [Open Tutorial →](https://a1lab.tech/dsa/aho-corasick-algorithm) | `2026-12-28` |
-| **Algorithm Benchmarking** | [Open Tutorial →](https://a1lab.tech/dsa/algorithm-benchmarking) | `2026-12-28` |
 
 
 ---
